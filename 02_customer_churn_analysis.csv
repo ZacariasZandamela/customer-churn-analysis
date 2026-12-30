@@ -1,0 +1,3001 @@
+customer_id,tenure_months,monthly_charge,contract_type,support_plan,monthly_usage_hours,payment_method,churned
+C00000,37,254.07,Two year,Yes,51.2,E-wallet,0
+C00001,39,512.51,Two year,No,39.6,E-wallet,0
+C00002,48,595.33,Month-to-month,No,36.6,E-wallet,0
+C00003,10,755.1,Month-to-month,No,41.9,Card,0
+C00004,42,621.86,Month-to-month,Yes,27.2,E-wallet,1
+C00005,66,620.19,Month-to-month,No,25.7,Card,0
+C00006,11,1049.96,Two year,No,36.9,E-wallet,0
+C00007,6,471.23,One year,No,23.8,Debit order,1
+C00008,16,481.09,Month-to-month,Yes,40.9,Card,1
+C00009,39,565.55,Month-to-month,No,40.1,Debit order,1
+C00010,5,1053.56,Two year,No,18.9,Card,0
+C00011,12,620.55,One year,No,21.9,E-wallet,0
+C00012,33,462.73,Two year,Yes,13.8,Debit order,0
+C00013,46,315.78,One year,Yes,46.7,E-wallet,0
+C00014,49,759.7,Month-to-month,Yes,59.3,Card,0
+C00015,56,756.68,Two year,No,46.8,E-wallet,0
+C00016,58,678.51,Month-to-month,Yes,55.3,E-wallet,0
+C00017,28,743.48,One year,Yes,40.6,Debit order,0
+C00018,14,652.71,Two year,Yes,29.1,Debit order,0
+C00019,44,600.58,Month-to-month,No,38.1,Debit order,0
+C00020,62,650.47,One year,Yes,45.7,Card,0
+C00021,54,486.67,Month-to-month,Yes,36.2,E-wallet,0
+C00022,52,638.93,Two year,Yes,46.7,Debit order,0
+C00023,64,519.22,One year,Yes,40.0,Debit order,0
+C00024,22,638.17,Month-to-month,No,50.6,Debit order,0
+C00025,15,341.89,Month-to-month,No,39.7,Card,0
+C00026,70,536.51,Month-to-month,Yes,37.3,Card,1
+C00027,65,878.41,One year,Yes,57.1,Card,1
+C00028,37,589.8,Two year,No,25.7,Card,0
+C00029,64,406.68,Two year,No,34.0,Debit order,0
+C00030,60,1022.17,One year,No,2.0,Debit order,0
+C00031,65,952.56,Month-to-month,No,5.7,E-wallet,0
+C00032,25,763.32,One year,No,49.5,Card,0
+C00033,61,787.51,Month-to-month,Yes,45.8,E-wallet,0
+C00034,49,569.31,Two year,Yes,16.0,Debit order,0
+C00035,7,1100.62,Month-to-month,Yes,24.5,Debit order,0
+C00036,53,742.43,One year,No,38.2,E-wallet,1
+C00037,67,751.95,Month-to-month,No,36.0,Card,0
+C00038,32,511.21,Month-to-month,No,40.3,Debit order,1
+C00039,6,571.01,Month-to-month,No,33.3,Card,1
+C00040,63,771.45,Month-to-month,Yes,50.3,E-wallet,0
+C00041,5,348.21,Month-to-month,No,27.9,Card,1
+C00042,36,799.13,Month-to-month,Yes,21.8,E-wallet,0
+C00043,57,667.99,Two year,No,34.2,Debit order,0
+C00044,16,753.43,Two year,No,62.3,E-wallet,0
+C00045,17,632.69,Month-to-month,Yes,21.5,Debit order,1
+C00046,25,739.81,Two year,No,28.6,Card,1
+C00047,19,614.03,Month-to-month,No,21.5,Debit order,0
+C00048,61,628.9,Month-to-month,Yes,27.4,Card,1
+C00049,34,348.09,One year,Yes,58.2,E-wallet,1
+C00050,24,581.86,Month-to-month,Yes,33.5,E-wallet,0
+C00051,55,718.95,Month-to-month,Yes,35.9,Card,0
+C00052,12,516.96,Two year,No,18.9,E-wallet,0
+C00053,24,1009.62,Month-to-month,No,22.7,Debit order,0
+C00054,27,576.28,Month-to-month,Yes,25.0,Debit order,0
+C00055,61,783.7,Two year,No,42.6,Debit order,0
+C00056,58,460.12,Month-to-month,Yes,31.8,E-wallet,0
+C00057,28,766.34,Two year,Yes,22.4,Card,0
+C00058,46,640.3,One year,No,30.8,E-wallet,0
+C00059,45,528.64,Month-to-month,No,19.9,E-wallet,0
+C00060,42,751.16,Two year,No,48.7,Card,0
+C00061,50,665.51,Month-to-month,Yes,41.4,Card,1
+C00062,18,520.89,One year,No,47.0,Card,0
+C00063,19,817.8,Month-to-month,No,34.7,Debit order,0
+C00064,14,346.36,One year,No,41.3,Card,0
+C00065,7,675.91,Two year,Yes,24.6,Card,0
+C00066,49,635.68,One year,Yes,54.5,E-wallet,0
+C00067,54,446.79,Month-to-month,No,29.3,Card,1
+C00068,38,759.37,Two year,No,36.8,E-wallet,0
+C00069,28,350.7,One year,Yes,26.7,Debit order,1
+C00070,25,644.41,Two year,No,56.9,Card,0
+C00071,21,708.68,One year,No,18.6,Card,0
+C00072,38,503.47,Month-to-month,Yes,32.1,Debit order,0
+C00073,17,414.34,Month-to-month,No,33.6,Debit order,1
+C00074,42,696.52,Month-to-month,No,45.5,E-wallet,0
+C00075,67,619.79,Month-to-month,No,32.4,E-wallet,0
+C00076,69,750.26,One year,Yes,11.8,Debit order,0
+C00077,17,412.54,Month-to-month,No,20.7,E-wallet,0
+C00078,43,660.84,Month-to-month,No,48.4,E-wallet,0
+C00079,71,1060.09,Month-to-month,No,44.1,Debit order,0
+C00080,15,807.35,Month-to-month,Yes,32.0,E-wallet,1
+C00081,5,468.58,Month-to-month,Yes,29.4,E-wallet,0
+C00082,5,998.78,Month-to-month,Yes,45.0,E-wallet,1
+C00083,72,448.64,Month-to-month,No,17.8,Card,0
+C00084,47,310.87,Month-to-month,No,46.6,Debit order,0
+C00085,32,839.88,Month-to-month,Yes,36.3,Debit order,1
+C00086,45,723.55,Two year,No,25.8,Debit order,0
+C00087,12,445.46,Month-to-month,No,34.9,E-wallet,1
+C00088,8,536.24,Month-to-month,No,43.4,E-wallet,0
+C00089,16,722.59,One year,Yes,26.8,E-wallet,0
+C00090,53,496.16,Two year,No,21.9,Card,0
+C00091,53,557.87,Two year,Yes,38.3,E-wallet,0
+C00092,48,652.67,Month-to-month,Yes,53.0,E-wallet,0
+C00093,13,554.9,Month-to-month,No,28.2,Debit order,1
+C00094,67,681.66,Two year,Yes,34.1,E-wallet,0
+C00095,60,323.0,Two year,Yes,8.6,Debit order,0
+C00096,5,658.87,One year,Yes,22.9,Debit order,1
+C00097,15,519.51,Month-to-month,No,41.2,Card,1
+C00098,33,412.84,Two year,No,27.6,Card,0
+C00099,64,792.3,Two year,No,29.9,Debit order,0
+C00100,1,906.25,Month-to-month,No,41.7,E-wallet,1
+C00101,62,696.17,Two year,Yes,28.5,Card,0
+C00102,56,876.69,Two year,No,26.4,E-wallet,0
+C00103,3,838.25,Two year,No,37.6,E-wallet,0
+C00104,57,605.75,Month-to-month,No,19.3,Debit order,0
+C00105,71,618.25,Month-to-month,No,35.4,Debit order,0
+C00106,23,773.95,Month-to-month,Yes,33.4,Debit order,0
+C00107,71,700.77,One year,No,42.0,Debit order,0
+C00108,4,947.96,Month-to-month,No,49.8,Debit order,1
+C00109,62,508.54,Two year,Yes,13.6,Debit order,0
+C00110,15,289.94,One year,No,21.8,Card,0
+C00111,59,753.5,One year,No,28.0,Debit order,0
+C00112,2,555.13,Month-to-month,Yes,28.7,Debit order,0
+C00113,61,501.05,Two year,No,36.5,Debit order,0
+C00114,24,952.57,Month-to-month,No,23.2,E-wallet,0
+C00115,27,547.85,One year,Yes,42.7,E-wallet,0
+C00116,5,693.35,Month-to-month,Yes,18.3,Card,0
+C00117,30,737.67,One year,No,42.9,Card,0
+C00118,17,584.92,Month-to-month,No,28.3,Debit order,1
+C00119,22,718.61,Month-to-month,Yes,67.7,Card,0
+C00120,59,736.27,Month-to-month,Yes,26.0,Card,0
+C00121,29,504.03,Month-to-month,No,13.6,E-wallet,1
+C00122,21,864.91,Month-to-month,Yes,53.6,E-wallet,0
+C00123,32,598.27,Two year,Yes,24.9,Card,0
+C00124,48,953.06,Two year,Yes,19.6,Debit order,0
+C00125,49,833.73,Month-to-month,No,35.3,Debit order,0
+C00126,40,687.59,Month-to-month,Yes,28.2,Card,1
+C00127,59,1032.58,Month-to-month,Yes,31.1,Card,0
+C00128,43,696.22,Month-to-month,Yes,38.6,Debit order,1
+C00129,42,721.59,Month-to-month,Yes,38.2,Debit order,0
+C00130,35,257.9,Two year,No,25.1,E-wallet,0
+C00131,38,683.59,Two year,Yes,31.1,E-wallet,0
+C00132,17,647.33,Two year,No,26.5,Card,0
+C00133,67,378.55,Two year,Yes,36.0,E-wallet,0
+C00134,53,477.05,One year,Yes,43.3,E-wallet,1
+C00135,5,452.34,Month-to-month,No,43.3,Debit order,1
+C00136,25,793.46,Month-to-month,Yes,42.3,Card,0
+C00137,55,662.41,One year,Yes,47.0,Card,0
+C00138,69,572.08,Month-to-month,Yes,17.8,E-wallet,0
+C00139,33,557.99,Month-to-month,Yes,41.5,E-wallet,0
+C00140,17,716.02,Month-to-month,No,14.0,Debit order,0
+C00141,60,802.27,Month-to-month,No,33.8,E-wallet,0
+C00142,49,670.76,One year,Yes,43.0,E-wallet,0
+C00143,58,619.08,Month-to-month,No,40.5,Card,1
+C00144,30,904.12,Month-to-month,No,23.6,Card,0
+C00145,11,675.16,Month-to-month,No,9.7,Debit order,1
+C00146,3,586.03,One year,Yes,29.8,Debit order,1
+C00147,13,755.3,One year,No,50.0,Card,0
+C00148,14,582.03,Two year,No,29.4,Debit order,0
+C00149,54,376.01,Month-to-month,Yes,43.8,Card,0
+C00150,13,744.62,Two year,No,40.7,Debit order,1
+C00151,71,642.67,Month-to-month,No,21.1,E-wallet,1
+C00152,15,622.13,Month-to-month,Yes,22.5,E-wallet,1
+C00153,49,699.28,One year,No,43.2,E-wallet,0
+C00154,71,750.23,Month-to-month,Yes,28.9,Debit order,0
+C00155,65,1158.42,Month-to-month,Yes,23.9,Card,1
+C00156,18,992.2,Month-to-month,No,65.8,E-wallet,0
+C00157,4,341.73,Month-to-month,Yes,43.4,E-wallet,1
+C00158,18,811.46,Two year,No,49.2,Debit order,0
+C00159,21,341.33,One year,No,32.8,Card,0
+C00160,66,672.55,Two year,Yes,45.7,Debit order,0
+C00161,26,614.17,Two year,No,44.3,Card,0
+C00162,56,413.09,Month-to-month,No,39.8,Card,0
+C00163,4,351.93,Month-to-month,No,37.0,Card,0
+C00164,42,520.92,Month-to-month,Yes,50.7,Card,0
+C00165,45,678.53,Month-to-month,Yes,36.0,Card,0
+C00166,47,602.97,Month-to-month,Yes,15.3,E-wallet,1
+C00167,40,980.73,Month-to-month,Yes,30.3,Card,1
+C00168,36,745.77,Month-to-month,No,36.1,Card,0
+C00169,71,591.21,Two year,No,27.7,Card,0
+C00170,55,823.35,One year,Yes,21.2,E-wallet,0
+C00171,7,721.63,One year,No,40.0,Card,1
+C00172,49,702.18,Month-to-month,No,27.5,E-wallet,0
+C00173,21,774.4,Month-to-month,Yes,33.5,Card,0
+C00174,24,824.41,Two year,No,24.7,Card,1
+C00175,12,1000.98,Month-to-month,No,33.8,Debit order,1
+C00176,34,704.9,Month-to-month,No,41.3,E-wallet,1
+C00177,43,514.27,Month-to-month,No,52.2,Card,1
+C00178,22,828.41,Month-to-month,Yes,30.2,Card,0
+C00179,63,345.89,One year,Yes,41.5,Card,0
+C00180,42,556.27,Month-to-month,Yes,27.2,Debit order,1
+C00181,3,552.74,Month-to-month,Yes,28.9,Debit order,0
+C00182,62,801.52,One year,No,40.3,Card,1
+C00183,53,590.82,Month-to-month,No,51.8,Debit order,1
+C00184,48,724.5,Two year,No,18.8,Debit order,0
+C00185,42,705.43,One year,Yes,25.7,Card,0
+C00186,16,220.28,Month-to-month,Yes,19.4,E-wallet,0
+C00187,50,400.54,Month-to-month,Yes,55.0,E-wallet,0
+C00188,39,313.67,Two year,Yes,28.1,E-wallet,1
+C00189,33,620.17,Month-to-month,No,43.3,E-wallet,1
+C00190,27,785.57,Month-to-month,No,24.0,Debit order,1
+C00191,41,366.58,Two year,Yes,34.3,E-wallet,0
+C00192,45,768.9,Two year,No,37.2,E-wallet,0
+C00193,13,433.08,Month-to-month,Yes,25.7,Debit order,0
+C00194,31,729.91,Two year,No,41.1,Debit order,0
+C00195,52,629.45,One year,Yes,46.6,Debit order,0
+C00196,13,796.31,Month-to-month,No,37.6,Card,1
+C00197,59,150.0,Month-to-month,Yes,41.0,Debit order,0
+C00198,23,713.27,Month-to-month,Yes,33.3,Debit order,0
+C00199,72,972.43,Two year,No,31.6,Card,0
+C00200,38,826.64,Two year,No,14.5,Card,0
+C00201,43,899.34,Month-to-month,No,47.9,E-wallet,0
+C00202,43,705.72,Month-to-month,Yes,17.6,E-wallet,0
+C00203,59,496.85,One year,No,17.9,Card,1
+C00204,16,678.8,Month-to-month,No,60.1,Card,0
+C00205,25,748.38,One year,No,57.8,Debit order,0
+C00206,55,305.63,Two year,No,49.1,Debit order,0
+C00207,37,442.38,Month-to-month,No,51.8,Card,0
+C00208,11,398.67,One year,No,25.9,E-wallet,0
+C00209,70,654.05,Two year,Yes,40.5,Debit order,0
+C00210,15,757.22,One year,No,29.5,Debit order,0
+C00211,67,574.13,Two year,No,62.9,Debit order,0
+C00212,19,561.46,One year,Yes,32.8,E-wallet,0
+C00213,34,441.13,Two year,Yes,41.7,Debit order,0
+C00214,12,768.19,One year,No,27.3,E-wallet,1
+C00215,40,410.29,Month-to-month,No,22.7,Debit order,0
+C00216,65,482.4,Month-to-month,No,36.2,Card,1
+C00217,66,422.57,One year,No,33.5,Card,0
+C00218,71,542.25,Month-to-month,No,38.1,Debit order,0
+C00219,41,455.23,Month-to-month,No,21.0,Debit order,0
+C00220,2,952.0,Month-to-month,No,31.9,Card,0
+C00221,17,713.12,One year,Yes,52.6,Card,0
+C00222,28,677.7,One year,No,40.9,E-wallet,1
+C00223,15,531.64,Month-to-month,No,50.0,Card,1
+C00224,25,767.54,Two year,No,42.7,Debit order,0
+C00225,58,432.53,Two year,Yes,31.7,Debit order,0
+C00226,27,671.59,Month-to-month,No,22.4,E-wallet,1
+C00227,9,861.62,Two year,No,45.5,E-wallet,0
+C00228,26,537.15,Month-to-month,No,33.1,Card,0
+C00229,52,566.57,One year,No,39.5,Debit order,0
+C00230,39,524.04,Month-to-month,No,36.4,Debit order,1
+C00231,12,578.77,Month-to-month,No,45.9,E-wallet,1
+C00232,15,626.66,Two year,No,59.8,E-wallet,0
+C00233,56,814.75,One year,No,46.3,Card,0
+C00234,12,932.06,Month-to-month,Yes,28.0,Card,0
+C00235,42,516.45,Month-to-month,Yes,23.3,Card,0
+C00236,15,574.71,Month-to-month,No,42.8,Debit order,0
+C00237,8,928.35,Month-to-month,Yes,38.2,Debit order,0
+C00238,15,887.54,One year,Yes,55.5,Debit order,1
+C00239,43,357.47,Two year,No,41.3,E-wallet,0
+C00240,44,827.49,Two year,No,43.7,E-wallet,0
+C00241,14,770.55,Month-to-month,Yes,29.2,E-wallet,1
+C00242,4,592.27,Month-to-month,Yes,16.0,Debit order,0
+C00243,62,892.29,Month-to-month,Yes,37.6,Debit order,1
+C00244,1,737.34,Two year,Yes,42.3,Card,1
+C00245,15,675.94,One year,No,19.4,Debit order,1
+C00246,36,866.14,Month-to-month,Yes,19.7,E-wallet,1
+C00247,62,539.15,Month-to-month,No,66.3,E-wallet,0
+C00248,26,508.3,Month-to-month,No,39.0,Debit order,1
+C00249,12,723.97,Month-to-month,No,46.7,Card,0
+C00250,61,731.33,Month-to-month,Yes,34.6,Debit order,1
+C00251,46,679.62,One year,No,26.9,Debit order,0
+C00252,5,567.13,Month-to-month,Yes,39.5,E-wallet,1
+C00253,47,822.25,Two year,No,45.9,Debit order,0
+C00254,43,804.07,One year,No,34.4,Card,1
+C00255,48,708.58,Month-to-month,No,55.1,Debit order,0
+C00256,51,657.25,Month-to-month,Yes,25.5,E-wallet,0
+C00257,2,645.12,Two year,No,38.7,E-wallet,1
+C00258,54,1330.07,Month-to-month,Yes,25.6,Card,1
+C00259,64,938.5,Month-to-month,No,51.5,E-wallet,0
+C00260,1,714.98,One year,No,26.4,Card,0
+C00261,14,603.88,Month-to-month,No,23.6,Debit order,1
+C00262,3,928.39,One year,Yes,25.3,Debit order,1
+C00263,3,580.62,Month-to-month,Yes,9.4,E-wallet,0
+C00264,21,853.31,Two year,Yes,21.8,Card,1
+C00265,34,416.32,Month-to-month,Yes,36.2,E-wallet,0
+C00266,30,707.16,One year,No,52.5,E-wallet,0
+C00267,43,452.31,Two year,No,23.8,Debit order,0
+C00268,30,585.96,Month-to-month,No,27.7,Card,0
+C00269,60,542.84,One year,No,19.8,E-wallet,0
+C00270,45,922.05,Month-to-month,Yes,32.4,E-wallet,0
+C00271,16,654.35,Month-to-month,No,22.8,Debit order,1
+C00272,10,762.53,Month-to-month,No,39.4,E-wallet,1
+C00273,21,669.79,Month-to-month,No,19.5,Debit order,0
+C00274,44,418.17,Two year,No,55.9,E-wallet,0
+C00275,17,697.51,One year,Yes,32.1,Debit order,0
+C00276,64,617.0,Month-to-month,No,18.5,Card,0
+C00277,44,558.06,One year,No,30.8,Debit order,0
+C00278,56,520.26,Month-to-month,No,24.0,Card,0
+C00279,27,552.63,Month-to-month,No,18.2,Debit order,1
+C00280,49,425.49,Month-to-month,No,39.0,Debit order,0
+C00281,28,837.75,Month-to-month,Yes,29.2,E-wallet,1
+C00282,67,707.65,Month-to-month,No,22.6,Debit order,0
+C00283,10,660.38,Two year,No,20.4,Debit order,0
+C00284,44,678.05,Two year,No,38.1,Card,0
+C00285,52,802.38,One year,No,39.3,E-wallet,0
+C00286,70,571.57,Month-to-month,No,35.4,Card,0
+C00287,39,543.82,Month-to-month,Yes,29.8,E-wallet,0
+C00288,68,1010.2,One year,No,30.9,Debit order,0
+C00289,56,772.91,Two year,No,27.0,E-wallet,0
+C00290,26,622.52,One year,Yes,37.2,Debit order,0
+C00291,31,662.11,Month-to-month,Yes,27.9,E-wallet,0
+C00292,23,610.25,Month-to-month,Yes,17.8,Debit order,0
+C00293,21,592.84,Month-to-month,Yes,22.9,E-wallet,0
+C00294,25,470.88,One year,No,38.3,E-wallet,0
+C00295,29,428.16,One year,No,20.4,Card,0
+C00296,45,979.62,Month-to-month,No,4.1,E-wallet,0
+C00297,52,585.81,Month-to-month,Yes,36.6,E-wallet,0
+C00298,69,511.85,One year,Yes,60.3,Debit order,0
+C00299,11,619.46,Month-to-month,No,29.9,Card,0
+C00300,43,794.72,One year,No,24.1,E-wallet,0
+C00301,40,858.55,Two year,No,16.8,Card,0
+C00302,19,546.22,Two year,No,29.5,Debit order,0
+C00303,67,669.56,One year,Yes,38.4,Card,0
+C00304,66,631.05,Two year,Yes,42.4,Card,0
+C00305,11,802.79,Month-to-month,Yes,52.1,E-wallet,1
+C00306,31,721.36,Month-to-month,Yes,19.3,Debit order,0
+C00307,35,357.52,Month-to-month,No,35.2,E-wallet,1
+C00308,37,550.98,One year,No,48.7,Debit order,1
+C00309,38,964.42,Two year,No,45.3,Debit order,0
+C00310,48,555.73,Two year,No,37.6,E-wallet,1
+C00311,53,705.35,Two year,No,28.3,Card,0
+C00312,11,654.01,Month-to-month,Yes,38.1,E-wallet,0
+C00313,8,684.97,Two year,Yes,47.2,Debit order,0
+C00314,63,655.34,One year,No,62.9,E-wallet,0
+C00315,17,847.62,Month-to-month,No,29.6,Debit order,0
+C00316,39,787.21,Month-to-month,No,48.4,Debit order,0
+C00317,61,706.95,One year,No,53.9,Card,0
+C00318,65,298.79,One year,Yes,41.0,Card,0
+C00319,10,627.61,One year,Yes,24.8,E-wallet,0
+C00320,56,507.97,Month-to-month,No,39.2,Debit order,0
+C00321,58,545.0,Month-to-month,Yes,28.6,E-wallet,0
+C00322,57,679.89,One year,Yes,19.0,E-wallet,1
+C00323,68,880.85,Two year,Yes,31.1,Card,0
+C00324,64,825.23,Month-to-month,No,26.2,Card,0
+C00325,25,442.15,Month-to-month,Yes,45.0,Debit order,1
+C00326,67,591.53,Two year,No,34.2,Card,0
+C00327,62,853.68,Month-to-month,No,11.8,Debit order,0
+C00328,26,758.09,Two year,No,43.7,Card,1
+C00329,36,587.12,One year,Yes,43.0,E-wallet,0
+C00330,57,574.32,Two year,No,41.2,E-wallet,0
+C00331,24,507.28,Two year,No,39.8,E-wallet,0
+C00332,15,676.29,One year,No,23.0,Card,1
+C00333,29,1035.17,Month-to-month,Yes,43.9,Debit order,1
+C00334,26,678.29,One year,No,13.8,Card,1
+C00335,18,767.37,Two year,No,60.7,Card,0
+C00336,8,718.83,Month-to-month,No,14.5,E-wallet,1
+C00337,16,743.8,Two year,Yes,29.2,Card,1
+C00338,8,949.22,One year,No,52.8,Debit order,1
+C00339,63,497.64,Two year,No,28.9,Card,0
+C00340,3,753.92,One year,Yes,34.9,Debit order,1
+C00341,2,820.51,One year,Yes,41.4,Debit order,1
+C00342,6,542.14,Two year,No,25.7,Debit order,1
+C00343,3,751.2,Two year,Yes,38.1,Debit order,0
+C00344,54,715.98,One year,No,42.8,Card,0
+C00345,36,477.06,One year,No,50.4,Card,0
+C00346,6,706.64,One year,No,18.7,Card,0
+C00347,24,849.46,Month-to-month,No,42.5,Debit order,0
+C00348,5,670.88,Month-to-month,Yes,37.3,Debit order,1
+C00349,7,687.37,Month-to-month,No,38.1,Debit order,1
+C00350,50,277.8,Month-to-month,No,41.7,E-wallet,0
+C00351,12,625.36,One year,Yes,33.8,E-wallet,0
+C00352,8,739.1,One year,No,42.5,Debit order,0
+C00353,5,715.56,Two year,No,43.4,Card,1
+C00354,51,591.64,Month-to-month,No,18.2,Debit order,0
+C00355,14,622.48,Month-to-month,No,57.0,Card,1
+C00356,16,917.56,Month-to-month,Yes,40.4,Debit order,1
+C00357,36,400.55,Month-to-month,No,33.1,Debit order,1
+C00358,20,811.9,Month-to-month,No,31.7,E-wallet,0
+C00359,35,718.45,Two year,No,51.8,E-wallet,0
+C00360,56,700.36,One year,Yes,40.1,E-wallet,0
+C00361,6,525.29,Month-to-month,No,35.8,Card,0
+C00362,8,786.66,Two year,No,25.0,E-wallet,0
+C00363,64,746.34,Two year,Yes,29.9,Debit order,0
+C00364,69,796.22,Month-to-month,No,48.5,E-wallet,0
+C00365,54,815.49,Month-to-month,No,8.3,E-wallet,0
+C00366,32,876.87,Month-to-month,No,38.4,E-wallet,1
+C00367,26,519.31,Two year,Yes,35.6,E-wallet,0
+C00368,46,613.17,Two year,No,37.2,Debit order,0
+C00369,3,801.82,Month-to-month,No,34.7,E-wallet,1
+C00370,29,907.55,Month-to-month,No,48.7,Debit order,0
+C00371,9,208.37,Month-to-month,No,28.1,Debit order,1
+C00372,65,680.71,Month-to-month,Yes,25.1,Card,0
+C00373,44,654.0,Month-to-month,Yes,47.1,Debit order,0
+C00374,1,733.37,Two year,Yes,36.2,Debit order,0
+C00375,57,383.94,One year,No,51.1,E-wallet,0
+C00376,50,789.32,Two year,Yes,16.9,Debit order,1
+C00377,31,685.41,Two year,Yes,36.0,E-wallet,1
+C00378,55,670.99,One year,Yes,28.0,E-wallet,0
+C00379,5,893.7,Month-to-month,Yes,48.8,Debit order,0
+C00380,40,694.09,Two year,Yes,41.9,E-wallet,0
+C00381,6,742.42,Month-to-month,Yes,50.7,E-wallet,0
+C00382,8,774.16,Month-to-month,No,25.7,E-wallet,1
+C00383,63,290.44,Month-to-month,Yes,29.3,Debit order,0
+C00384,62,664.73,Month-to-month,Yes,32.5,Card,0
+C00385,5,353.26,One year,No,42.4,Debit order,0
+C00386,55,890.4,One year,No,48.2,E-wallet,1
+C00387,46,519.0,Two year,Yes,40.0,E-wallet,0
+C00388,37,718.02,One year,No,20.7,Debit order,0
+C00389,64,516.26,Month-to-month,No,17.8,Debit order,0
+C00390,58,645.39,One year,No,23.3,Card,0
+C00391,34,723.12,One year,No,34.0,Debit order,0
+C00392,35,633.78,Month-to-month,No,51.5,E-wallet,1
+C00393,14,474.61,One year,No,28.4,E-wallet,1
+C00394,29,691.27,Two year,No,29.9,Card,0
+C00395,9,720.07,Month-to-month,Yes,32.0,Card,1
+C00396,72,693.44,Month-to-month,No,41.8,Debit order,1
+C00397,14,731.26,Two year,Yes,32.9,Debit order,0
+C00398,23,682.77,Month-to-month,Yes,44.3,Card,0
+C00399,33,887.18,Month-to-month,No,45.0,Debit order,0
+C00400,58,956.18,Month-to-month,Yes,24.3,E-wallet,1
+C00401,1,680.07,One year,No,47.4,Debit order,1
+C00402,59,606.29,Month-to-month,No,28.3,Card,0
+C00403,69,593.06,Two year,No,45.3,E-wallet,0
+C00404,26,502.63,One year,No,31.8,Card,0
+C00405,72,737.51,Month-to-month,Yes,23.2,E-wallet,0
+C00406,52,570.07,Month-to-month,No,30.6,E-wallet,0
+C00407,43,691.23,Month-to-month,No,18.3,E-wallet,0
+C00408,52,685.8,One year,No,39.2,Card,0
+C00409,19,510.42,One year,Yes,12.9,Debit order,0
+C00410,51,581.83,One year,Yes,34.6,E-wallet,0
+C00411,10,449.86,Month-to-month,No,31.9,E-wallet,0
+C00412,22,927.51,Month-to-month,No,30.1,Card,1
+C00413,12,419.97,Month-to-month,Yes,47.5,Debit order,1
+C00414,42,832.38,Month-to-month,No,51.7,Card,0
+C00415,44,1135.38,One year,No,48.7,E-wallet,1
+C00416,36,376.05,Two year,Yes,26.4,Card,0
+C00417,33,637.93,One year,No,47.7,E-wallet,0
+C00418,2,664.65,One year,Yes,34.3,Debit order,1
+C00419,42,819.98,Month-to-month,No,39.1,Card,0
+C00420,1,718.25,One year,Yes,65.6,Debit order,0
+C00421,28,888.53,Two year,No,28.1,Card,0
+C00422,48,474.87,Month-to-month,Yes,40.0,Debit order,1
+C00423,48,799.49,Month-to-month,Yes,43.1,Card,0
+C00424,29,794.61,Month-to-month,No,24.2,Debit order,0
+C00425,63,402.81,Month-to-month,No,36.2,Card,1
+C00426,41,697.43,Month-to-month,Yes,36.1,E-wallet,1
+C00427,49,617.21,One year,No,14.4,Debit order,1
+C00428,71,586.42,Month-to-month,No,17.7,Card,0
+C00429,9,545.31,Month-to-month,Yes,42.8,E-wallet,1
+C00430,14,693.88,One year,Yes,33.8,Card,0
+C00431,70,584.59,Month-to-month,Yes,51.2,E-wallet,1
+C00432,48,735.82,Month-to-month,No,47.6,Debit order,0
+C00433,39,841.1,Month-to-month,No,40.5,Debit order,0
+C00434,29,366.66,Month-to-month,No,2.5,Card,0
+C00435,63,562.05,One year,No,51.8,E-wallet,0
+C00436,68,598.61,Month-to-month,No,10.1,E-wallet,0
+C00437,21,872.04,Month-to-month,No,42.8,Card,1
+C00438,63,489.35,Month-to-month,Yes,51.8,Debit order,0
+C00439,51,545.67,Month-to-month,Yes,13.4,E-wallet,1
+C00440,34,745.17,Month-to-month,Yes,35.1,E-wallet,0
+C00441,68,566.62,Two year,No,33.1,E-wallet,0
+C00442,44,569.61,Month-to-month,Yes,53.7,Card,1
+C00443,60,695.99,Month-to-month,No,38.8,Debit order,0
+C00444,27,265.48,One year,No,50.2,Debit order,0
+C00445,13,281.75,Two year,No,62.0,E-wallet,0
+C00446,11,667.0,One year,Yes,21.2,E-wallet,1
+C00447,43,891.17,Month-to-month,No,31.9,E-wallet,1
+C00448,46,849.31,Month-to-month,No,11.5,Debit order,0
+C00449,52,782.75,Month-to-month,No,17.3,E-wallet,0
+C00450,70,756.25,Month-to-month,No,6.8,E-wallet,1
+C00451,25,725.7,Two year,Yes,25.0,Debit order,0
+C00452,54,691.15,One year,No,48.0,Debit order,0
+C00453,6,818.1,Month-to-month,Yes,32.9,Debit order,0
+C00454,28,960.13,One year,No,35.5,Card,1
+C00455,45,722.79,Month-to-month,No,27.4,Debit order,1
+C00456,39,941.71,Month-to-month,Yes,27.6,Debit order,1
+C00457,41,598.16,Month-to-month,Yes,51.5,Debit order,0
+C00458,14,799.49,One year,Yes,38.1,Card,0
+C00459,6,648.68,Two year,Yes,17.2,Debit order,0
+C00460,17,784.49,Month-to-month,Yes,50.1,E-wallet,0
+C00461,19,703.2,Month-to-month,Yes,36.4,Card,0
+C00462,47,224.54,Month-to-month,Yes,34.4,E-wallet,0
+C00463,53,298.24,Two year,No,30.4,Card,0
+C00464,44,775.76,Month-to-month,No,29.5,Card,0
+C00465,2,806.12,Two year,Yes,36.4,Debit order,0
+C00466,20,574.97,Two year,No,18.9,E-wallet,0
+C00467,58,656.11,Month-to-month,No,27.0,E-wallet,0
+C00468,11,1033.28,Month-to-month,No,43.7,E-wallet,0
+C00469,30,749.07,Month-to-month,No,24.7,Debit order,0
+C00470,26,668.4,Month-to-month,No,31.4,Debit order,1
+C00471,39,504.46,Month-to-month,Yes,54.5,Debit order,0
+C00472,30,404.56,Month-to-month,Yes,37.5,Debit order,0
+C00473,26,719.33,Two year,No,31.4,Card,1
+C00474,1,756.39,Month-to-month,No,21.3,Card,1
+C00475,20,579.55,Month-to-month,No,40.2,Debit order,0
+C00476,8,726.14,Month-to-month,Yes,37.1,E-wallet,0
+C00477,40,369.63,One year,Yes,31.3,Card,0
+C00478,19,867.28,Month-to-month,Yes,39.9,Card,1
+C00479,34,744.32,Month-to-month,Yes,46.5,Debit order,1
+C00480,60,875.2,Month-to-month,No,23.3,E-wallet,0
+C00481,21,684.67,Month-to-month,No,53.5,Card,1
+C00482,35,757.34,One year,No,49.9,E-wallet,0
+C00483,24,684.87,Month-to-month,No,38.4,Card,0
+C00484,17,536.7,One year,No,36.0,Card,1
+C00485,25,1145.63,Month-to-month,No,25.5,Debit order,0
+C00486,46,813.88,Month-to-month,Yes,20.0,Card,1
+C00487,45,604.57,Month-to-month,Yes,24.3,Debit order,0
+C00488,22,486.01,One year,Yes,20.7,Card,0
+C00489,54,544.4,Month-to-month,No,44.8,Card,1
+C00490,8,486.07,One year,Yes,25.6,Debit order,0
+C00491,50,454.48,Month-to-month,No,47.5,Debit order,0
+C00492,29,488.45,Two year,No,37.1,Card,0
+C00493,46,711.15,One year,No,29.6,Debit order,0
+C00494,23,577.46,One year,No,46.3,E-wallet,1
+C00495,2,553.66,Month-to-month,No,40.2,Debit order,0
+C00496,29,695.9,Month-to-month,Yes,45.5,Debit order,1
+C00497,71,755.56,Month-to-month,No,29.3,E-wallet,0
+C00498,60,609.33,Two year,No,36.2,Card,0
+C00499,17,625.43,One year,Yes,69.5,E-wallet,0
+C00500,29,538.54,Month-to-month,Yes,35.6,Card,1
+C00501,55,429.44,Month-to-month,Yes,34.2,E-wallet,1
+C00502,37,406.0,Month-to-month,No,60.0,E-wallet,1
+C00503,72,639.1,Month-to-month,No,4.8,Debit order,1
+C00504,10,526.76,One year,Yes,45.0,Card,0
+C00505,55,607.13,Two year,Yes,15.5,Debit order,0
+C00506,15,841.8,Two year,No,32.1,Card,1
+C00507,56,738.09,One year,Yes,21.5,Card,0
+C00508,61,837.06,Month-to-month,No,12.1,E-wallet,0
+C00509,32,379.84,Two year,No,32.5,Debit order,0
+C00510,15,611.4,Month-to-month,Yes,36.5,E-wallet,1
+C00511,62,746.97,Two year,No,33.6,Card,0
+C00512,62,894.16,One year,Yes,16.7,E-wallet,0
+C00513,22,827.2,One year,No,33.8,Card,1
+C00514,10,524.49,One year,Yes,48.9,E-wallet,1
+C00515,43,422.41,Two year,No,40.7,Card,0
+C00516,10,554.89,One year,Yes,37.3,E-wallet,1
+C00517,27,617.47,Month-to-month,Yes,33.2,Debit order,0
+C00518,20,512.24,Two year,No,31.4,Card,0
+C00519,48,643.52,Month-to-month,No,33.9,Card,0
+C00520,42,669.05,Month-to-month,No,28.8,Debit order,0
+C00521,65,889.87,Month-to-month,Yes,27.4,E-wallet,0
+C00522,38,955.85,Two year,Yes,19.6,Debit order,0
+C00523,47,550.34,Month-to-month,Yes,43.8,Debit order,0
+C00524,60,591.3,Month-to-month,No,33.1,E-wallet,0
+C00525,6,422.83,Month-to-month,Yes,14.4,E-wallet,0
+C00526,66,773.17,Two year,Yes,63.0,E-wallet,0
+C00527,67,729.16,Two year,Yes,40.4,E-wallet,0
+C00528,35,704.26,Month-to-month,Yes,28.1,Debit order,0
+C00529,5,920.44,Month-to-month,Yes,23.2,Card,0
+C00530,19,512.49,Two year,No,39.8,Card,0
+C00531,1,352.95,Month-to-month,No,22.2,Debit order,1
+C00532,19,249.03,Two year,No,26.0,E-wallet,0
+C00533,33,994.13,Month-to-month,Yes,16.5,E-wallet,0
+C00534,36,386.67,One year,No,44.8,E-wallet,0
+C00535,68,587.62,One year,No,44.7,E-wallet,0
+C00536,15,700.77,Month-to-month,Yes,27.4,Debit order,0
+C00537,40,563.85,Month-to-month,No,72.2,Debit order,1
+C00538,42,461.83,One year,No,45.8,Card,0
+C00539,49,743.97,Month-to-month,Yes,28.7,Card,0
+C00540,71,905.26,Month-to-month,Yes,33.3,Card,0
+C00541,3,822.3,Month-to-month,Yes,22.0,Card,0
+C00542,63,704.05,Month-to-month,No,26.9,E-wallet,1
+C00543,11,686.7,One year,No,52.5,Debit order,0
+C00544,12,823.71,Two year,Yes,48.6,Debit order,0
+C00545,27,942.09,One year,Yes,47.3,Card,0
+C00546,40,706.26,Month-to-month,Yes,46.2,E-wallet,0
+C00547,67,561.2,Month-to-month,Yes,38.7,Card,0
+C00548,29,261.5,Month-to-month,Yes,36.0,E-wallet,0
+C00549,7,588.56,One year,Yes,20.3,Card,0
+C00550,5,931.07,Two year,No,46.2,Debit order,1
+C00551,19,710.68,Month-to-month,Yes,28.7,Debit order,0
+C00552,8,629.21,Two year,No,40.7,E-wallet,0
+C00553,44,380.33,Month-to-month,Yes,32.2,Card,0
+C00554,57,834.46,One year,Yes,9.7,Debit order,0
+C00555,60,617.28,Two year,No,43.0,Debit order,0
+C00556,54,799.73,One year,No,31.5,Debit order,0
+C00557,60,691.18,Month-to-month,Yes,33.2,Card,0
+C00558,9,745.52,One year,No,28.6,Card,1
+C00559,50,574.9,Month-to-month,No,62.9,Card,1
+C00560,57,752.61,Month-to-month,Yes,35.8,Card,0
+C00561,2,574.16,One year,No,43.4,Debit order,0
+C00562,11,429.2,Month-to-month,Yes,18.6,Card,0
+C00563,27,639.29,Two year,No,24.7,Card,1
+C00564,38,592.18,Month-to-month,No,39.6,Card,0
+C00565,49,890.77,Month-to-month,Yes,59.7,Debit order,1
+C00566,18,920.61,One year,Yes,51.2,E-wallet,0
+C00567,31,536.47,One year,No,36.2,Debit order,0
+C00568,28,507.52,Month-to-month,Yes,49.8,Debit order,0
+C00569,2,893.68,Month-to-month,No,49.2,Card,1
+C00570,33,481.03,Month-to-month,No,29.2,E-wallet,0
+C00571,48,452.34,One year,Yes,31.6,Card,0
+C00572,18,787.99,Month-to-month,No,37.5,E-wallet,0
+C00573,63,1020.13,Two year,No,17.9,Card,0
+C00574,57,757.43,One year,No,57.0,E-wallet,0
+C00575,43,655.99,Two year,No,34.3,E-wallet,0
+C00576,18,589.15,One year,No,21.7,E-wallet,1
+C00577,49,789.91,Month-to-month,No,42.6,Card,1
+C00578,70,351.66,Month-to-month,No,42.9,Card,0
+C00579,45,369.11,Month-to-month,Yes,30.6,Debit order,0
+C00580,14,562.15,Month-to-month,No,36.4,Card,0
+C00581,23,964.18,One year,Yes,27.3,Card,0
+C00582,25,748.49,Month-to-month,No,22.4,E-wallet,1
+C00583,14,556.07,One year,No,28.7,E-wallet,0
+C00584,68,397.35,Month-to-month,Yes,39.6,Debit order,1
+C00585,30,632.67,Two year,Yes,45.7,E-wallet,0
+C00586,53,471.5,One year,No,7.5,E-wallet,0
+C00587,32,854.88,Month-to-month,Yes,36.1,Debit order,0
+C00588,19,670.32,Month-to-month,No,33.7,Card,0
+C00589,63,764.51,One year,Yes,32.3,E-wallet,0
+C00590,35,801.91,One year,No,2.0,Card,0
+C00591,18,530.92,Two year,No,37.2,Card,0
+C00592,37,657.68,One year,No,33.7,Card,0
+C00593,42,604.4,Two year,No,44.3,Debit order,0
+C00594,37,635.43,Month-to-month,Yes,63.6,E-wallet,0
+C00595,44,876.0,Month-to-month,Yes,21.9,Debit order,1
+C00596,20,685.19,One year,Yes,45.7,Debit order,0
+C00597,41,785.14,One year,Yes,36.8,E-wallet,0
+C00598,5,595.78,Month-to-month,No,31.4,E-wallet,1
+C00599,37,257.1,Two year,Yes,35.7,Debit order,0
+C00600,23,641.76,Month-to-month,Yes,34.6,Card,1
+C00601,53,581.19,Month-to-month,Yes,27.7,E-wallet,0
+C00602,58,831.97,Month-to-month,No,38.1,Card,0
+C00603,29,586.82,Two year,No,44.6,Debit order,1
+C00604,3,424.73,Month-to-month,No,28.3,E-wallet,0
+C00605,30,709.7,Month-to-month,No,18.6,Debit order,0
+C00606,12,632.93,Month-to-month,Yes,53.9,Debit order,1
+C00607,57,788.91,Month-to-month,Yes,16.9,Debit order,0
+C00608,62,716.55,Two year,No,43.0,E-wallet,0
+C00609,14,523.37,Month-to-month,No,42.8,Card,1
+C00610,35,314.8,Two year,Yes,54.2,Debit order,0
+C00611,32,736.66,Two year,No,23.6,Debit order,0
+C00612,13,480.58,One year,Yes,38.8,E-wallet,1
+C00613,64,512.54,Month-to-month,Yes,19.6,E-wallet,0
+C00614,47,416.68,One year,Yes,35.8,Card,0
+C00615,40,792.22,Month-to-month,No,34.6,E-wallet,0
+C00616,65,545.3,One year,No,27.0,E-wallet,0
+C00617,30,904.42,Two year,Yes,12.8,Debit order,0
+C00618,50,501.57,Month-to-month,No,21.5,Card,0
+C00619,65,648.9,Month-to-month,No,62.1,Card,0
+C00620,3,536.11,Two year,Yes,26.9,Debit order,0
+C00621,37,671.64,Two year,No,32.7,Debit order,0
+C00622,18,896.9,Month-to-month,No,29.5,Card,1
+C00623,29,439.01,Two year,No,33.9,Card,0
+C00624,37,591.58,One year,No,39.7,Card,0
+C00625,71,449.49,Month-to-month,Yes,23.5,Card,0
+C00626,3,1119.6,One year,No,32.4,Card,0
+C00627,7,513.11,One year,Yes,17.6,Card,1
+C00628,13,721.05,One year,No,41.2,Debit order,0
+C00629,55,967.06,Month-to-month,No,2.0,Debit order,0
+C00630,44,804.75,Month-to-month,No,43.2,Card,1
+C00631,29,675.23,Two year,No,38.0,Card,0
+C00632,24,543.43,Month-to-month,Yes,36.6,Debit order,0
+C00633,48,823.96,Two year,Yes,29.2,Card,0
+C00634,3,772.58,Month-to-month,No,31.9,Card,0
+C00635,71,473.75,Two year,Yes,38.9,Card,0
+C00636,59,531.21,Month-to-month,No,25.8,Debit order,0
+C00637,67,492.96,Month-to-month,No,47.9,Debit order,0
+C00638,11,351.28,Month-to-month,No,36.7,E-wallet,0
+C00639,41,573.3,Month-to-month,No,41.5,E-wallet,0
+C00640,57,459.85,Two year,No,36.9,Card,0
+C00641,57,540.85,One year,No,47.4,Card,0
+C00642,69,1116.03,Month-to-month,No,44.6,Card,0
+C00643,9,729.89,One year,Yes,28.5,Card,0
+C00644,13,908.99,One year,Yes,51.7,Debit order,1
+C00645,38,729.34,Month-to-month,Yes,41.8,Card,0
+C00646,53,814.54,Month-to-month,No,47.1,Card,0
+C00647,44,708.83,Two year,No,33.8,E-wallet,0
+C00648,40,458.54,Month-to-month,Yes,49.5,E-wallet,0
+C00649,25,671.39,Month-to-month,No,41.0,Card,1
+C00650,29,859.74,One year,No,41.9,Card,0
+C00651,66,512.43,Month-to-month,No,24.1,E-wallet,0
+C00652,1,463.02,One year,Yes,30.7,Debit order,0
+C00653,51,364.87,One year,Yes,35.7,Card,1
+C00654,5,464.35,Two year,Yes,19.8,E-wallet,0
+C00655,51,931.2,Month-to-month,No,56.8,Debit order,1
+C00656,5,762.57,Month-to-month,No,52.9,E-wallet,1
+C00657,31,605.13,One year,Yes,48.2,Debit order,0
+C00658,46,670.97,Month-to-month,No,36.9,Card,1
+C00659,2,576.56,Month-to-month,No,45.5,Debit order,1
+C00660,31,543.2,Month-to-month,No,6.3,E-wallet,1
+C00661,26,513.33,One year,Yes,47.2,E-wallet,0
+C00662,59,735.1,Two year,Yes,19.6,Card,0
+C00663,28,590.98,One year,Yes,31.3,E-wallet,0
+C00664,49,754.3,One year,No,28.9,E-wallet,0
+C00665,48,866.48,One year,No,32.7,Debit order,1
+C00666,15,527.71,Two year,Yes,26.5,Card,0
+C00667,63,757.87,Month-to-month,No,39.5,Debit order,1
+C00668,15,770.02,Month-to-month,No,34.6,Debit order,1
+C00669,6,599.51,Month-to-month,No,25.7,E-wallet,1
+C00670,35,783.71,Month-to-month,Yes,36.7,Card,0
+C00671,46,690.0,Two year,No,39.6,Debit order,0
+C00672,2,876.7,Month-to-month,Yes,33.5,Card,1
+C00673,47,803.41,Month-to-month,Yes,35.2,Card,0
+C00674,22,827.19,Two year,No,28.2,Card,0
+C00675,15,506.84,Month-to-month,Yes,48.1,E-wallet,1
+C00676,59,771.8,One year,No,29.6,Card,0
+C00677,43,381.43,One year,No,31.0,Debit order,0
+C00678,28,753.75,Two year,No,26.6,E-wallet,1
+C00679,28,780.45,Month-to-month,Yes,45.7,Debit order,0
+C00680,69,627.86,Month-to-month,No,38.6,Card,0
+C00681,16,430.99,One year,No,40.5,Card,0
+C00682,48,705.82,One year,Yes,50.6,Debit order,0
+C00683,11,824.65,Two year,Yes,19.4,Debit order,0
+C00684,20,605.34,Month-to-month,No,50.5,E-wallet,0
+C00685,37,605.84,One year,Yes,29.5,E-wallet,0
+C00686,20,411.16,Two year,No,42.0,Debit order,0
+C00687,24,729.59,Month-to-month,No,48.5,Card,1
+C00688,63,988.84,Month-to-month,No,58.4,E-wallet,0
+C00689,51,619.13,Two year,No,26.8,Debit order,0
+C00690,44,635.76,Month-to-month,Yes,58.6,Debit order,0
+C00691,5,862.09,Month-to-month,No,58.5,Debit order,1
+C00692,1,841.28,Month-to-month,Yes,43.6,Debit order,1
+C00693,2,725.57,One year,No,28.3,Debit order,1
+C00694,3,566.12,Month-to-month,No,38.7,E-wallet,1
+C00695,30,678.83,Month-to-month,No,40.7,Debit order,1
+C00696,67,775.13,Month-to-month,Yes,36.8,Debit order,0
+C00697,57,676.22,Month-to-month,Yes,25.0,E-wallet,0
+C00698,25,544.38,Two year,No,36.8,Card,0
+C00699,40,613.42,One year,No,25.0,Card,0
+C00700,48,553.58,Two year,No,28.5,E-wallet,0
+C00701,24,1005.68,One year,No,37.2,Card,1
+C00702,58,777.8,Two year,No,44.1,E-wallet,0
+C00703,60,891.99,Month-to-month,Yes,35.9,Debit order,1
+C00704,55,418.27,One year,No,44.2,Card,1
+C00705,5,623.89,Month-to-month,No,38.5,E-wallet,0
+C00706,36,955.84,Month-to-month,Yes,38.7,Card,0
+C00707,46,324.74,Month-to-month,No,32.7,Debit order,0
+C00708,44,835.4,Two year,No,25.3,Card,0
+C00709,22,657.48,Month-to-month,Yes,25.7,E-wallet,1
+C00710,2,684.74,Two year,Yes,32.8,Card,1
+C00711,70,893.61,Month-to-month,No,19.0,E-wallet,1
+C00712,56,700.04,Two year,Yes,39.6,E-wallet,0
+C00713,66,694.75,Two year,Yes,37.7,Card,0
+C00714,31,952.62,One year,No,35.9,Debit order,1
+C00715,25,518.35,Month-to-month,No,29.0,E-wallet,1
+C00716,49,513.76,One year,Yes,28.7,Card,0
+C00717,43,682.25,One year,Yes,51.6,E-wallet,0
+C00718,23,713.83,One year,Yes,28.8,Card,0
+C00719,9,386.84,Month-to-month,Yes,34.4,Card,0
+C00720,52,711.32,One year,No,31.9,E-wallet,0
+C00721,34,911.2,One year,No,28.7,Debit order,0
+C00722,37,542.88,One year,No,13.5,Card,0
+C00723,64,677.6,Month-to-month,No,30.6,Debit order,0
+C00724,64,849.42,One year,Yes,41.2,Debit order,0
+C00725,49,663.81,Two year,No,30.7,Card,0
+C00726,27,661.71,Two year,Yes,33.2,Card,0
+C00727,24,716.73,Month-to-month,Yes,33.5,Card,0
+C00728,18,681.19,Month-to-month,Yes,23.2,Card,0
+C00729,57,265.58,Two year,Yes,16.4,E-wallet,0
+C00730,3,538.95,Two year,No,32.9,E-wallet,0
+C00731,54,851.25,One year,Yes,39.7,E-wallet,0
+C00732,49,509.03,Month-to-month,Yes,34.0,Card,0
+C00733,71,434.99,Two year,Yes,21.7,E-wallet,0
+C00734,15,647.02,Month-to-month,No,24.2,Debit order,1
+C00735,26,150.0,One year,No,50.7,E-wallet,0
+C00736,36,642.71,Two year,Yes,28.9,E-wallet,0
+C00737,28,738.0,Month-to-month,Yes,40.1,Card,0
+C00738,4,934.93,Two year,No,29.4,Debit order,0
+C00739,63,857.12,One year,Yes,29.6,E-wallet,0
+C00740,5,369.17,One year,No,48.5,E-wallet,1
+C00741,16,736.9,One year,No,56.0,E-wallet,0
+C00742,16,622.3,One year,No,38.2,E-wallet,0
+C00743,2,718.43,Month-to-month,No,34.1,Card,1
+C00744,51,774.81,Month-to-month,Yes,33.6,Card,0
+C00745,10,969.63,Month-to-month,Yes,48.8,E-wallet,1
+C00746,32,767.59,Month-to-month,No,17.7,E-wallet,0
+C00747,69,635.88,One year,Yes,53.7,Debit order,0
+C00748,46,721.75,One year,No,38.4,Card,0
+C00749,14,608.67,Month-to-month,Yes,45.4,Card,0
+C00750,20,749.18,Month-to-month,Yes,38.7,E-wallet,0
+C00751,48,595.92,One year,Yes,28.5,E-wallet,0
+C00752,44,624.43,Two year,Yes,24.3,E-wallet,0
+C00753,58,459.13,Month-to-month,Yes,39.9,E-wallet,0
+C00754,60,367.27,Month-to-month,Yes,38.0,Card,0
+C00755,3,466.41,Month-to-month,Yes,30.3,E-wallet,0
+C00756,15,677.83,Month-to-month,No,35.7,Debit order,0
+C00757,29,313.95,One year,Yes,18.7,E-wallet,0
+C00758,17,503.03,Month-to-month,No,66.8,Card,1
+C00759,20,483.26,Month-to-month,Yes,10.2,Card,1
+C00760,10,509.96,One year,Yes,48.9,Card,0
+C00761,67,516.74,Two year,Yes,40.7,Debit order,0
+C00762,43,393.18,Month-to-month,No,52.9,Card,1
+C00763,53,713.59,One year,No,43.1,Card,0
+C00764,3,690.34,One year,No,45.6,E-wallet,0
+C00765,26,347.2,Month-to-month,Yes,41.0,E-wallet,1
+C00766,1,626.66,Month-to-month,No,54.1,Card,1
+C00767,56,1039.71,One year,Yes,19.3,Card,0
+C00768,12,736.68,Month-to-month,No,35.6,Debit order,0
+C00769,57,150.0,Month-to-month,No,34.0,Card,0
+C00770,43,813.61,Month-to-month,No,27.9,Card,0
+C00771,4,872.71,One year,No,36.0,Card,0
+C00772,19,735.66,One year,Yes,41.6,Card,0
+C00773,14,820.53,One year,No,37.0,E-wallet,1
+C00774,18,236.68,Month-to-month,Yes,30.3,Debit order,1
+C00775,55,403.03,Month-to-month,Yes,31.1,Debit order,0
+C00776,57,771.04,Month-to-month,Yes,41.1,Debit order,0
+C00777,21,720.46,Month-to-month,Yes,3.7,E-wallet,1
+C00778,39,593.32,One year,No,25.1,Card,1
+C00779,34,718.08,Month-to-month,No,40.4,E-wallet,1
+C00780,47,677.14,Month-to-month,No,16.2,Debit order,1
+C00781,29,627.82,Month-to-month,Yes,18.1,Debit order,1
+C00782,35,561.65,Month-to-month,Yes,47.3,Debit order,0
+C00783,53,715.69,Month-to-month,Yes,38.2,Debit order,0
+C00784,50,692.87,Month-to-month,Yes,41.8,E-wallet,1
+C00785,22,688.66,Month-to-month,Yes,34.6,E-wallet,0
+C00786,41,872.67,One year,No,35.2,Debit order,1
+C00787,67,539.25,Month-to-month,No,23.6,Card,0
+C00788,26,740.72,Two year,Yes,32.4,Debit order,0
+C00789,53,828.92,One year,No,38.3,E-wallet,0
+C00790,5,489.62,Month-to-month,No,51.9,Debit order,0
+C00791,72,681.12,One year,Yes,45.1,E-wallet,0
+C00792,70,693.46,Two year,No,44.2,Card,0
+C00793,25,1005.56,Month-to-month,Yes,24.8,Debit order,1
+C00794,39,795.05,Two year,No,24.8,Card,0
+C00795,59,938.74,One year,Yes,45.0,Card,1
+C00796,29,454.44,Month-to-month,Yes,35.4,E-wallet,0
+C00797,2,433.87,One year,No,55.8,E-wallet,0
+C00798,63,854.44,Month-to-month,No,21.9,Debit order,0
+C00799,62,605.63,Two year,No,17.1,Card,0
+C00800,6,836.0,Month-to-month,Yes,37.4,E-wallet,1
+C00801,7,660.47,Two year,Yes,13.9,E-wallet,0
+C00802,69,718.88,Month-to-month,No,37.8,Debit order,0
+C00803,15,560.37,Month-to-month,No,45.9,Card,1
+C00804,8,644.68,Month-to-month,Yes,26.6,Debit order,0
+C00805,41,798.77,Two year,No,60.6,Card,0
+C00806,38,382.12,Two year,Yes,42.7,Debit order,0
+C00807,23,620.23,Two year,Yes,19.9,E-wallet,0
+C00808,9,648.98,Two year,Yes,22.5,E-wallet,1
+C00809,22,828.13,One year,Yes,7.3,Card,0
+C00810,32,758.09,One year,Yes,33.9,E-wallet,0
+C00811,60,527.89,Month-to-month,Yes,19.1,E-wallet,1
+C00812,32,584.19,One year,No,12.2,Debit order,0
+C00813,20,753.65,One year,No,28.7,Card,0
+C00814,33,701.83,One year,No,23.8,Debit order,0
+C00815,7,450.26,Two year,No,40.9,E-wallet,1
+C00816,58,980.15,Month-to-month,Yes,44.1,Card,1
+C00817,9,586.6,Month-to-month,No,44.1,Debit order,1
+C00818,6,369.6,Month-to-month,Yes,59.9,Card,0
+C00819,44,506.41,One year,Yes,25.1,Card,1
+C00820,27,832.75,Two year,Yes,51.8,Card,0
+C00821,27,885.08,One year,No,24.5,Card,1
+C00822,49,772.09,Two year,Yes,63.7,Card,0
+C00823,69,745.89,One year,No,37.3,Card,0
+C00824,58,480.33,Month-to-month,Yes,42.7,Card,0
+C00825,61,867.7,Month-to-month,No,13.3,E-wallet,0
+C00826,35,763.66,Two year,Yes,32.8,Card,0
+C00827,32,640.78,Month-to-month,No,45.2,Card,1
+C00828,54,788.79,Month-to-month,No,32.9,Card,0
+C00829,39,939.89,Two year,No,41.9,Debit order,0
+C00830,4,423.1,Month-to-month,No,40.1,Debit order,1
+C00831,34,662.95,One year,No,27.3,Card,0
+C00832,63,792.12,Month-to-month,Yes,23.2,Card,1
+C00833,14,548.5,Month-to-month,Yes,24.9,E-wallet,1
+C00834,32,351.39,One year,Yes,11.6,Debit order,0
+C00835,69,600.42,One year,Yes,31.8,Card,0
+C00836,60,495.63,One year,Yes,44.1,E-wallet,0
+C00837,3,800.07,Month-to-month,No,11.8,E-wallet,1
+C00838,55,652.31,Month-to-month,No,18.2,Card,0
+C00839,64,492.69,Month-to-month,Yes,18.3,Card,0
+C00840,57,1015.9,Two year,Yes,54.2,E-wallet,0
+C00841,40,814.51,Month-to-month,Yes,39.4,E-wallet,0
+C00842,41,696.62,Month-to-month,No,38.9,E-wallet,1
+C00843,41,530.3,Two year,Yes,41.8,Debit order,1
+C00844,24,849.93,Month-to-month,No,40.5,Card,1
+C00845,37,448.46,Two year,Yes,49.2,Card,0
+C00846,24,547.02,Month-to-month,No,21.2,E-wallet,1
+C00847,67,755.43,One year,No,21.7,E-wallet,0
+C00848,61,677.88,Two year,No,47.2,E-wallet,0
+C00849,22,483.3,Month-to-month,No,41.7,Debit order,1
+C00850,66,673.68,One year,No,42.7,Card,0
+C00851,23,534.71,One year,Yes,42.6,Debit order,0
+C00852,35,664.2,Month-to-month,No,46.1,Debit order,0
+C00853,3,523.37,Month-to-month,Yes,15.6,E-wallet,1
+C00854,7,251.15,One year,No,56.9,Debit order,0
+C00855,6,812.94,Month-to-month,Yes,27.2,Debit order,0
+C00856,60,604.33,One year,No,48.5,E-wallet,0
+C00857,64,677.52,Month-to-month,No,58.9,Debit order,0
+C00858,13,188.93,Month-to-month,No,46.4,E-wallet,0
+C00859,69,431.97,Two year,No,43.6,E-wallet,0
+C00860,43,553.11,Two year,Yes,42.7,E-wallet,0
+C00861,21,680.65,Month-to-month,No,39.5,Card,0
+C00862,69,767.34,Month-to-month,No,58.1,Debit order,0
+C00863,29,533.34,Month-to-month,No,30.7,Card,1
+C00864,19,529.1,One year,Yes,46.1,Card,0
+C00865,44,776.44,Month-to-month,No,44.9,E-wallet,1
+C00866,43,662.67,One year,No,31.7,Debit order,1
+C00867,21,940.51,Month-to-month,Yes,32.8,Card,1
+C00868,34,400.04,Month-to-month,No,29.2,E-wallet,0
+C00869,62,677.74,Month-to-month,Yes,41.8,Card,0
+C00870,14,676.55,One year,No,34.9,E-wallet,1
+C00871,24,683.44,One year,No,41.2,Card,0
+C00872,36,769.25,One year,No,28.7,Card,1
+C00873,29,813.65,Month-to-month,Yes,27.2,Card,0
+C00874,52,322.64,Two year,Yes,53.5,Card,0
+C00875,22,690.25,Month-to-month,No,52.4,Debit order,0
+C00876,45,695.49,One year,Yes,24.0,Debit order,1
+C00877,3,752.49,Month-to-month,Yes,22.3,E-wallet,0
+C00878,9,417.44,Month-to-month,No,40.4,Card,1
+C00879,46,830.78,Month-to-month,Yes,40.1,Card,1
+C00880,19,633.55,Month-to-month,No,37.1,Debit order,1
+C00881,55,601.51,Month-to-month,No,26.3,E-wallet,0
+C00882,39,655.58,Month-to-month,Yes,23.2,E-wallet,1
+C00883,66,562.81,Month-to-month,No,20.0,Debit order,0
+C00884,40,962.15,Two year,No,29.6,Debit order,0
+C00885,28,472.96,Month-to-month,No,28.7,Debit order,1
+C00886,7,454.78,One year,No,51.1,E-wallet,0
+C00887,41,661.96,Month-to-month,Yes,44.0,E-wallet,0
+C00888,72,620.32,Month-to-month,No,27.6,Debit order,0
+C00889,52,699.52,Month-to-month,Yes,23.4,E-wallet,1
+C00890,72,485.99,Month-to-month,Yes,24.9,Card,0
+C00891,49,546.98,One year,No,34.8,Debit order,1
+C00892,9,562.94,Two year,No,15.1,Card,0
+C00893,8,759.27,Month-to-month,No,31.2,Card,0
+C00894,56,355.08,One year,Yes,25.2,Card,0
+C00895,68,865.22,Month-to-month,Yes,23.8,E-wallet,0
+C00896,31,583.11,Month-to-month,No,33.0,Debit order,0
+C00897,70,789.86,Two year,Yes,15.3,Card,0
+C00898,12,402.76,Two year,No,47.0,E-wallet,1
+C00899,41,391.5,One year,No,24.4,Card,0
+C00900,28,678.25,One year,No,49.2,Debit order,0
+C00901,17,171.01,Two year,No,24.7,Card,0
+C00902,48,616.96,One year,Yes,18.1,Debit order,0
+C00903,61,978.77,Month-to-month,No,34.5,Card,0
+C00904,3,462.42,Month-to-month,Yes,48.7,E-wallet,0
+C00905,57,667.93,One year,Yes,56.4,E-wallet,1
+C00906,45,738.85,Month-to-month,No,33.8,E-wallet,1
+C00907,59,571.75,Two year,Yes,22.3,Card,0
+C00908,9,657.75,Month-to-month,Yes,34.5,E-wallet,1
+C00909,69,805.91,One year,Yes,22.2,Debit order,0
+C00910,47,757.95,Month-to-month,Yes,25.7,Debit order,1
+C00911,54,855.93,Month-to-month,Yes,35.3,Debit order,0
+C00912,39,1013.05,Month-to-month,Yes,34.5,Card,0
+C00913,40,1074.67,Two year,Yes,20.2,Card,0
+C00914,57,561.0,One year,No,58.3,Debit order,1
+C00915,5,790.66,Month-to-month,No,34.1,Debit order,0
+C00916,41,599.91,Month-to-month,No,47.3,E-wallet,1
+C00917,61,702.28,Month-to-month,No,14.7,Card,0
+C00918,45,786.52,One year,Yes,65.7,Debit order,1
+C00919,72,694.44,Two year,No,32.3,Card,0
+C00920,63,759.83,One year,Yes,42.6,Debit order,1
+C00921,3,583.32,Two year,No,36.6,E-wallet,0
+C00922,39,544.04,One year,Yes,51.8,E-wallet,0
+C00923,5,740.35,Month-to-month,Yes,18.0,E-wallet,0
+C00924,53,488.69,Two year,No,47.0,Card,0
+C00925,13,441.17,Month-to-month,Yes,43.7,E-wallet,0
+C00926,19,593.11,Month-to-month,Yes,18.7,Debit order,0
+C00927,16,699.72,One year,No,38.8,Card,0
+C00928,26,961.58,Month-to-month,No,19.5,Card,1
+C00929,50,643.06,Month-to-month,Yes,18.7,Card,1
+C00930,65,707.83,One year,No,30.2,Debit order,0
+C00931,61,632.91,Two year,No,16.2,Debit order,0
+C00932,70,474.96,Two year,No,29.0,Debit order,0
+C00933,23,381.96,Month-to-month,Yes,14.2,Card,0
+C00934,8,439.24,One year,No,40.8,Debit order,0
+C00935,35,796.37,Month-to-month,No,36.0,E-wallet,0
+C00936,43,883.98,One year,No,32.3,E-wallet,0
+C00937,50,702.81,One year,No,32.6,Debit order,0
+C00938,40,753.94,Month-to-month,Yes,49.2,Card,0
+C00939,33,745.11,One year,Yes,34.9,Card,0
+C00940,25,568.2,Two year,No,35.7,Card,0
+C00941,49,668.52,Month-to-month,No,19.0,Debit order,0
+C00942,50,349.14,One year,No,36.4,Card,1
+C00943,26,653.5,Two year,Yes,22.9,E-wallet,0
+C00944,11,1147.07,One year,No,47.7,Card,1
+C00945,66,890.14,Month-to-month,No,45.9,E-wallet,0
+C00946,40,666.63,Month-to-month,No,45.6,E-wallet,1
+C00947,9,580.19,One year,No,32.7,Debit order,0
+C00948,43,812.42,Month-to-month,No,21.6,Debit order,1
+C00949,12,736.93,Month-to-month,No,30.5,Card,0
+C00950,50,1060.57,Month-to-month,No,29.2,E-wallet,0
+C00951,12,306.82,Two year,No,28.9,Debit order,0
+C00952,32,670.58,Month-to-month,Yes,6.3,E-wallet,0
+C00953,58,830.79,One year,No,41.0,Card,0
+C00954,31,837.63,Month-to-month,Yes,40.1,Debit order,1
+C00955,56,888.24,One year,No,59.3,Debit order,0
+C00956,31,432.74,One year,Yes,53.2,Debit order,0
+C00957,52,499.73,Month-to-month,Yes,26.0,E-wallet,0
+C00958,42,504.36,Month-to-month,Yes,37.9,Card,0
+C00959,18,332.7,Month-to-month,No,55.5,Debit order,1
+C00960,19,1000.86,Two year,Yes,59.1,Debit order,0
+C00961,51,679.08,Two year,No,50.0,Debit order,0
+C00962,38,437.01,Month-to-month,No,26.3,E-wallet,0
+C00963,24,847.87,One year,No,19.3,E-wallet,1
+C00964,2,550.13,Month-to-month,No,35.1,Card,0
+C00965,62,517.87,Two year,Yes,40.7,Card,0
+C00966,1,1012.34,One year,Yes,39.1,E-wallet,0
+C00967,16,593.74,Month-to-month,No,19.0,Card,1
+C00968,17,896.81,Month-to-month,No,34.6,E-wallet,1
+C00969,26,546.4,Two year,Yes,56.2,Card,0
+C00970,44,669.89,Two year,No,40.0,E-wallet,0
+C00971,70,542.43,One year,Yes,21.7,Card,0
+C00972,10,342.68,Month-to-month,Yes,39.6,E-wallet,1
+C00973,38,533.71,Month-to-month,Yes,31.9,E-wallet,0
+C00974,28,466.0,One year,No,42.8,Card,0
+C00975,39,516.79,One year,No,30.5,Debit order,0
+C00976,29,675.95,One year,Yes,37.0,Debit order,0
+C00977,63,1006.95,One year,Yes,28.3,E-wallet,0
+C00978,68,478.17,Month-to-month,Yes,46.4,Debit order,1
+C00979,39,617.56,Two year,No,17.6,E-wallet,0
+C00980,33,439.89,Month-to-month,No,48.8,Card,0
+C00981,38,766.24,Month-to-month,No,44.0,Debit order,1
+C00982,41,683.22,Month-to-month,No,44.9,Debit order,1
+C00983,15,833.52,Month-to-month,No,44.8,Debit order,1
+C00984,12,517.52,One year,No,40.7,Card,0
+C00985,18,455.26,Month-to-month,No,44.6,Card,1
+C00986,37,676.5,Two year,No,45.2,Card,0
+C00987,70,720.92,Two year,Yes,57.0,Card,0
+C00988,56,947.56,Month-to-month,No,33.7,Debit order,0
+C00989,42,565.42,Month-to-month,Yes,45.8,Debit order,0
+C00990,24,513.52,One year,No,31.7,Debit order,1
+C00991,59,616.19,Month-to-month,No,32.6,Card,1
+C00992,22,458.27,One year,Yes,37.9,E-wallet,0
+C00993,52,537.89,Month-to-month,Yes,32.0,E-wallet,0
+C00994,28,974.73,Two year,Yes,51.1,Card,0
+C00995,21,450.37,One year,No,44.7,E-wallet,0
+C00996,23,566.77,Month-to-month,Yes,19.0,E-wallet,1
+C00997,14,727.52,One year,No,29.5,E-wallet,1
+C00998,16,611.78,One year,No,31.1,E-wallet,0
+C00999,41,751.26,One year,No,19.6,Debit order,0
+C01000,32,649.49,Month-to-month,No,56.7,E-wallet,0
+C01001,43,714.07,One year,No,43.9,Debit order,0
+C01002,48,797.48,Month-to-month,Yes,32.9,Card,0
+C01003,26,797.42,Month-to-month,No,55.7,E-wallet,1
+C01004,4,980.25,Month-to-month,Yes,45.0,Card,0
+C01005,56,761.28,One year,Yes,23.3,E-wallet,0
+C01006,16,1069.14,Two year,No,37.5,E-wallet,0
+C01007,20,1036.38,One year,No,10.2,Debit order,0
+C01008,52,626.82,Month-to-month,Yes,49.7,Debit order,0
+C01009,30,507.38,Month-to-month,No,22.6,Card,0
+C01010,58,766.96,Month-to-month,No,38.9,E-wallet,0
+C01011,7,659.12,One year,No,44.4,Card,1
+C01012,68,961.29,One year,Yes,40.5,E-wallet,0
+C01013,35,846.08,Month-to-month,Yes,30.2,Debit order,1
+C01014,5,925.66,Month-to-month,No,16.6,E-wallet,1
+C01015,14,545.6,Month-to-month,No,60.2,E-wallet,1
+C01016,35,750.1,One year,No,38.3,Debit order,1
+C01017,60,663.55,One year,No,40.2,E-wallet,0
+C01018,67,615.13,One year,Yes,38.3,Card,0
+C01019,36,733.35,Month-to-month,No,35.1,Card,1
+C01020,4,799.41,Month-to-month,Yes,33.0,E-wallet,0
+C01021,7,744.41,Month-to-month,No,16.7,E-wallet,0
+C01022,65,1029.53,Two year,No,18.2,Debit order,0
+C01023,9,395.69,Month-to-month,No,49.2,Card,0
+C01024,22,817.79,Month-to-month,Yes,8.3,E-wallet,1
+C01025,10,684.11,Month-to-month,Yes,29.0,E-wallet,1
+C01026,8,633.67,Two year,No,26.9,E-wallet,1
+C01027,68,797.46,Month-to-month,Yes,57.3,E-wallet,0
+C01028,43,622.56,Two year,Yes,38.2,E-wallet,0
+C01029,40,761.1,One year,Yes,14.1,Card,0
+C01030,68,710.42,One year,No,35.4,E-wallet,0
+C01031,28,261.71,One year,No,42.6,E-wallet,0
+C01032,70,996.94,Month-to-month,No,35.0,Debit order,0
+C01033,59,607.89,Month-to-month,No,35.8,Card,0
+C01034,20,877.81,Two year,No,21.2,Card,1
+C01035,34,923.93,Month-to-month,No,47.4,Debit order,1
+C01036,43,458.36,One year,No,34.2,E-wallet,1
+C01037,63,983.45,Month-to-month,Yes,50.2,E-wallet,0
+C01038,41,708.84,Month-to-month,Yes,41.7,Debit order,0
+C01039,53,935.49,Two year,No,26.0,Debit order,0
+C01040,63,785.88,Month-to-month,No,48.3,E-wallet,0
+C01041,12,525.06,Two year,No,14.1,Debit order,0
+C01042,31,591.97,Two year,No,47.9,Card,0
+C01043,66,918.7,Month-to-month,No,22.4,Card,0
+C01044,69,392.29,One year,No,53.7,E-wallet,1
+C01045,56,570.66,Month-to-month,Yes,12.1,E-wallet,1
+C01046,37,744.11,One year,Yes,22.1,Debit order,0
+C01047,53,650.73,Month-to-month,No,29.7,Card,0
+C01048,29,508.46,One year,No,40.1,Card,0
+C01049,38,738.82,One year,Yes,56.8,E-wallet,1
+C01050,44,774.33,Month-to-month,Yes,30.4,Card,0
+C01051,42,587.82,One year,Yes,2.0,Debit order,0
+C01052,15,843.87,Two year,No,56.8,E-wallet,0
+C01053,18,606.48,Month-to-month,No,47.8,Card,1
+C01054,72,349.54,Month-to-month,Yes,42.6,Card,0
+C01055,51,485.31,Month-to-month,Yes,25.6,Debit order,0
+C01056,3,432.85,Two year,Yes,30.4,Card,1
+C01057,13,683.88,Month-to-month,No,37.5,Card,0
+C01058,49,921.13,One year,No,39.2,Card,0
+C01059,47,386.98,One year,Yes,36.2,Debit order,0
+C01060,46,504.73,One year,Yes,33.9,E-wallet,1
+C01061,10,823.85,Month-to-month,Yes,44.9,Debit order,1
+C01062,24,498.49,Two year,No,32.2,E-wallet,0
+C01063,50,591.73,Month-to-month,Yes,56.2,Debit order,1
+C01064,45,1108.33,One year,Yes,45.5,Card,0
+C01065,43,485.54,Month-to-month,Yes,33.2,Debit order,0
+C01066,5,1012.96,Two year,No,41.1,E-wallet,1
+C01067,53,499.29,Month-to-month,Yes,33.0,Debit order,0
+C01068,48,640.87,One year,No,35.6,Card,0
+C01069,33,782.78,One year,Yes,30.7,Debit order,1
+C01070,68,677.44,Month-to-month,No,22.7,Card,0
+C01071,21,708.34,Month-to-month,No,24.5,Card,1
+C01072,6,705.5,Month-to-month,Yes,37.0,Card,1
+C01073,55,336.37,One year,Yes,42.6,Debit order,0
+C01074,55,1095.67,Two year,Yes,30.5,Debit order,0
+C01075,1,800.29,One year,No,37.2,Debit order,0
+C01076,7,522.56,One year,No,48.8,E-wallet,0
+C01077,62,792.5,One year,No,7.4,E-wallet,0
+C01078,65,545.95,Month-to-month,No,49.8,E-wallet,0
+C01079,23,646.09,Month-to-month,No,29.7,Debit order,1
+C01080,8,814.91,Month-to-month,No,42.1,E-wallet,0
+C01081,23,781.79,Month-to-month,Yes,58.7,E-wallet,1
+C01082,2,480.92,One year,No,49.0,Debit order,1
+C01083,28,625.69,One year,No,32.9,E-wallet,0
+C01084,64,644.4,Month-to-month,No,51.5,E-wallet,0
+C01085,4,704.41,Month-to-month,Yes,51.8,E-wallet,0
+C01086,10,617.14,Two year,Yes,41.5,Card,0
+C01087,3,590.63,One year,No,19.6,Debit order,1
+C01088,33,481.03,Month-to-month,Yes,30.3,E-wallet,0
+C01089,67,788.66,One year,No,39.5,Debit order,0
+C01090,66,835.85,Month-to-month,No,48.9,Card,1
+C01091,36,679.67,Month-to-month,Yes,31.1,E-wallet,1
+C01092,12,784.59,Month-to-month,No,37.6,Debit order,1
+C01093,71,988.99,Month-to-month,No,33.4,Card,1
+C01094,22,590.89,Month-to-month,No,20.9,Card,0
+C01095,11,1029.71,Month-to-month,Yes,39.6,E-wallet,0
+C01096,5,575.79,Two year,Yes,40.9,E-wallet,0
+C01097,2,800.65,Month-to-month,No,23.3,E-wallet,0
+C01098,17,768.41,One year,No,31.0,E-wallet,0
+C01099,43,804.16,Month-to-month,No,10.6,Card,0
+C01100,64,631.26,Month-to-month,No,22.7,Card,1
+C01101,11,509.09,Two year,Yes,49.5,E-wallet,0
+C01102,54,493.07,One year,Yes,36.2,Debit order,0
+C01103,63,562.14,One year,No,31.4,E-wallet,0
+C01104,25,902.19,Month-to-month,No,30.6,Card,0
+C01105,53,706.11,Month-to-month,Yes,42.2,Debit order,0
+C01106,47,872.64,Month-to-month,No,23.9,Card,1
+C01107,7,629.6,One year,No,41.0,E-wallet,1
+C01108,38,562.72,One year,Yes,21.0,E-wallet,0
+C01109,12,880.18,Month-to-month,Yes,39.4,E-wallet,1
+C01110,49,610.14,Month-to-month,No,60.3,E-wallet,1
+C01111,9,405.07,Two year,No,34.2,Card,0
+C01112,41,604.59,Month-to-month,No,52.1,Card,1
+C01113,40,859.91,Two year,Yes,51.2,Card,0
+C01114,54,571.32,One year,No,50.8,Card,1
+C01115,71,699.94,Month-to-month,No,27.9,Card,1
+C01116,18,668.3,Month-to-month,No,37.2,Card,0
+C01117,8,562.18,One year,No,19.6,Card,0
+C01118,25,493.1,One year,No,53.2,Debit order,1
+C01119,45,932.97,One year,No,38.3,Card,0
+C01120,27,403.9,Month-to-month,Yes,28.8,Card,0
+C01121,3,705.67,Month-to-month,No,40.7,Card,0
+C01122,29,940.72,Two year,Yes,10.1,E-wallet,0
+C01123,70,887.42,Month-to-month,No,20.4,Card,0
+C01124,54,489.9,One year,No,39.6,Debit order,1
+C01125,47,439.11,Month-to-month,No,19.1,E-wallet,1
+C01126,44,755.39,One year,No,60.9,E-wallet,0
+C01127,51,1087.51,Two year,No,35.8,E-wallet,0
+C01128,33,590.69,Two year,No,44.2,Card,0
+C01129,40,901.96,Two year,Yes,26.7,Debit order,0
+C01130,69,628.85,One year,Yes,48.3,E-wallet,0
+C01131,61,854.79,Month-to-month,No,41.5,Card,0
+C01132,67,773.84,Month-to-month,Yes,23.7,Card,0
+C01133,56,558.61,Month-to-month,Yes,35.8,E-wallet,0
+C01134,52,644.01,Two year,No,43.0,Card,0
+C01135,41,789.06,Month-to-month,Yes,43.6,Debit order,0
+C01136,15,430.1,One year,No,26.1,Debit order,1
+C01137,13,398.21,Month-to-month,Yes,22.1,E-wallet,0
+C01138,33,805.38,Two year,No,56.0,Debit order,0
+C01139,4,725.38,Month-to-month,No,65.6,Debit order,0
+C01140,2,778.98,Month-to-month,No,22.6,E-wallet,0
+C01141,55,318.3,Month-to-month,Yes,22.2,E-wallet,0
+C01142,24,439.83,Month-to-month,No,20.5,Card,1
+C01143,34,710.5,Month-to-month,Yes,31.3,Debit order,0
+C01144,27,738.08,One year,No,37.1,Debit order,0
+C01145,1,629.79,Month-to-month,No,42.9,Card,1
+C01146,32,599.11,One year,No,30.4,Card,1
+C01147,24,540.95,Two year,No,37.4,Card,0
+C01148,52,527.38,Month-to-month,Yes,36.9,E-wallet,1
+C01149,37,535.0,Month-to-month,No,26.7,E-wallet,1
+C01150,71,596.11,Two year,Yes,36.7,Card,0
+C01151,38,531.53,Month-to-month,No,41.2,Card,0
+C01152,28,486.7,Month-to-month,Yes,11.2,E-wallet,0
+C01153,32,586.22,One year,No,53.0,Card,0
+C01154,32,868.41,Month-to-month,No,39.8,Card,1
+C01155,50,816.15,Month-to-month,No,30.2,E-wallet,0
+C01156,65,747.05,Month-to-month,No,46.5,Debit order,0
+C01157,62,1028.29,One year,Yes,27.7,E-wallet,0
+C01158,3,628.52,Two year,Yes,44.0,Card,0
+C01159,54,958.2,One year,No,51.6,E-wallet,0
+C01160,54,1022.78,Two year,Yes,16.0,E-wallet,0
+C01161,37,703.81,One year,No,26.8,Card,1
+C01162,51,467.2,One year,Yes,45.8,E-wallet,1
+C01163,55,515.25,Month-to-month,Yes,41.8,Card,1
+C01164,72,896.6,Month-to-month,No,42.6,Debit order,0
+C01165,17,564.8,One year,No,35.7,Card,1
+C01166,29,738.19,Month-to-month,No,19.0,E-wallet,0
+C01167,42,723.79,One year,No,12.8,Card,0
+C01168,16,869.61,One year,No,2.3,Debit order,0
+C01169,31,596.0,Month-to-month,No,24.7,Card,0
+C01170,63,790.3,Two year,Yes,30.3,Card,0
+C01171,17,790.54,Month-to-month,Yes,42.4,E-wallet,0
+C01172,29,639.76,Month-to-month,Yes,40.0,E-wallet,1
+C01173,55,555.54,Two year,No,36.8,E-wallet,0
+C01174,9,714.29,Month-to-month,Yes,29.7,Debit order,0
+C01175,40,172.8,One year,No,27.7,Debit order,0
+C01176,28,533.38,Two year,No,54.2,Debit order,1
+C01177,27,942.66,Month-to-month,No,30.2,Debit order,1
+C01178,48,683.39,Two year,Yes,19.9,E-wallet,0
+C01179,17,410.18,Month-to-month,Yes,29.5,Card,1
+C01180,45,762.84,One year,No,34.2,Card,1
+C01181,63,834.19,One year,No,37.1,Card,0
+C01182,3,811.5,One year,Yes,22.2,Debit order,0
+C01183,63,468.89,Month-to-month,No,12.8,E-wallet,1
+C01184,17,686.34,Month-to-month,No,40.3,Debit order,1
+C01185,58,707.7,Two year,No,38.5,E-wallet,0
+C01186,40,200.03,Month-to-month,No,24.5,Debit order,0
+C01187,71,792.08,Month-to-month,No,35.1,Card,0
+C01188,14,750.33,Month-to-month,Yes,26.5,Card,1
+C01189,30,767.27,One year,No,43.9,Debit order,1
+C01190,39,915.16,Month-to-month,Yes,22.8,E-wallet,1
+C01191,29,900.59,One year,Yes,41.4,Debit order,0
+C01192,50,222.57,Month-to-month,No,39.3,E-wallet,0
+C01193,26,306.62,One year,No,45.4,Card,0
+C01194,68,354.91,Month-to-month,No,44.4,E-wallet,0
+C01195,54,625.53,Month-to-month,No,45.1,Card,0
+C01196,71,659.68,One year,No,42.5,Debit order,0
+C01197,61,862.11,Month-to-month,No,37.8,Debit order,1
+C01198,69,227.81,Two year,No,34.2,E-wallet,0
+C01199,8,389.29,Two year,No,37.8,Debit order,0
+C01200,68,641.17,Month-to-month,Yes,27.5,Card,0
+C01201,45,477.99,Month-to-month,Yes,32.9,Card,0
+C01202,46,860.99,One year,Yes,38.3,Debit order,0
+C01203,7,914.98,One year,Yes,25.4,E-wallet,0
+C01204,41,688.7,Month-to-month,No,38.9,E-wallet,1
+C01205,69,607.09,Two year,No,39.7,E-wallet,0
+C01206,11,862.01,One year,Yes,40.2,Card,0
+C01207,29,620.76,Month-to-month,Yes,38.8,E-wallet,0
+C01208,21,566.21,Two year,No,45.5,E-wallet,1
+C01209,1,739.91,Month-to-month,No,41.8,E-wallet,0
+C01210,16,460.69,Two year,No,30.5,Debit order,0
+C01211,69,739.71,Month-to-month,No,34.4,Debit order,1
+C01212,21,371.0,Two year,No,44.5,Card,0
+C01213,17,718.77,One year,Yes,30.5,Debit order,1
+C01214,29,329.71,Month-to-month,Yes,32.3,Debit order,0
+C01215,4,268.04,Two year,No,33.3,E-wallet,0
+C01216,59,366.58,Month-to-month,No,31.8,E-wallet,1
+C01217,58,449.32,Month-to-month,No,39.8,E-wallet,0
+C01218,12,564.1,One year,No,45.4,Debit order,0
+C01219,17,554.44,Month-to-month,Yes,47.1,Card,1
+C01220,47,630.91,Month-to-month,Yes,50.7,Card,1
+C01221,59,485.41,Month-to-month,Yes,33.3,Debit order,0
+C01222,34,472.75,Month-to-month,Yes,49.8,E-wallet,0
+C01223,41,929.87,Month-to-month,Yes,24.0,Debit order,0
+C01224,29,729.15,Month-to-month,Yes,9.7,Debit order,1
+C01225,70,668.87,One year,No,26.9,Card,0
+C01226,21,928.57,Month-to-month,No,7.7,Debit order,0
+C01227,28,742.61,Two year,Yes,27.8,E-wallet,0
+C01228,56,885.7,One year,No,50.5,Debit order,1
+C01229,16,933.02,One year,Yes,22.6,E-wallet,0
+C01230,45,403.96,Month-to-month,No,21.6,Debit order,0
+C01231,62,807.14,Month-to-month,No,46.7,Card,0
+C01232,12,724.08,Month-to-month,No,33.9,E-wallet,0
+C01233,48,790.73,Month-to-month,No,26.5,E-wallet,0
+C01234,49,658.92,Month-to-month,Yes,27.7,E-wallet,1
+C01235,62,463.17,Two year,Yes,47.8,E-wallet,0
+C01236,65,852.96,Month-to-month,No,53.1,Card,1
+C01237,43,707.97,Two year,Yes,29.8,Debit order,0
+C01238,22,572.5,Month-to-month,No,37.9,Debit order,0
+C01239,4,825.91,Month-to-month,No,49.0,Card,1
+C01240,60,594.96,Month-to-month,No,26.6,Card,0
+C01241,63,510.47,Two year,Yes,36.1,Card,0
+C01242,32,648.77,Month-to-month,Yes,41.7,Card,1
+C01243,34,546.63,Two year,No,30.0,Card,0
+C01244,59,469.7,Month-to-month,No,32.8,E-wallet,0
+C01245,21,510.99,One year,No,22.1,E-wallet,1
+C01246,6,708.63,One year,Yes,27.7,Debit order,0
+C01247,55,725.94,Month-to-month,No,36.0,Debit order,1
+C01248,32,515.08,Month-to-month,No,10.6,Debit order,0
+C01249,9,266.07,One year,No,37.5,Debit order,0
+C01250,3,787.09,Month-to-month,No,61.0,E-wallet,1
+C01251,71,661.51,Month-to-month,No,22.2,E-wallet,1
+C01252,22,556.27,Two year,No,31.0,Card,0
+C01253,22,655.98,Month-to-month,No,55.2,Debit order,1
+C01254,72,941.52,Month-to-month,Yes,31.2,Debit order,1
+C01255,72,723.14,Month-to-month,No,32.0,E-wallet,1
+C01256,60,647.51,Two year,No,50.7,Card,0
+C01257,65,601.26,Month-to-month,No,50.7,Card,1
+C01258,36,766.4,One year,Yes,27.3,E-wallet,0
+C01259,62,817.01,Month-to-month,No,45.5,Debit order,0
+C01260,42,682.06,One year,Yes,35.3,Debit order,0
+C01261,45,742.27,Month-to-month,Yes,42.8,Card,0
+C01262,5,466.82,Month-to-month,No,26.1,Debit order,0
+C01263,45,656.34,Month-to-month,No,22.5,Card,0
+C01264,64,150.0,Two year,Yes,31.0,Card,0
+C01265,72,700.58,One year,No,22.4,E-wallet,1
+C01266,21,338.18,Month-to-month,No,35.5,E-wallet,0
+C01267,63,781.48,Two year,Yes,62.3,Card,0
+C01268,1,467.22,Two year,No,17.7,E-wallet,0
+C01269,58,842.6,Two year,Yes,52.7,Debit order,0
+C01270,59,583.14,One year,No,34.8,E-wallet,0
+C01271,37,533.24,Two year,Yes,39.1,Card,0
+C01272,44,787.32,One year,No,27.0,Debit order,0
+C01273,51,456.55,One year,Yes,37.0,Card,0
+C01274,16,1112.09,One year,No,58.7,E-wallet,1
+C01275,39,714.87,One year,Yes,37.5,E-wallet,0
+C01276,25,849.02,Two year,No,30.1,Debit order,0
+C01277,60,419.92,Two year,No,32.1,Card,0
+C01278,64,698.25,Two year,Yes,43.5,E-wallet,0
+C01279,3,350.76,Month-to-month,Yes,33.3,Debit order,1
+C01280,18,641.4,Month-to-month,No,46.8,Debit order,0
+C01281,69,506.68,Month-to-month,Yes,16.7,Debit order,0
+C01282,20,573.49,Month-to-month,Yes,3.7,E-wallet,1
+C01283,63,804.33,Month-to-month,No,17.4,Card,0
+C01284,16,397.49,Month-to-month,Yes,49.4,Debit order,0
+C01285,47,150.0,Month-to-month,No,66.7,E-wallet,0
+C01286,32,421.95,Month-to-month,No,51.7,E-wallet,1
+C01287,25,542.93,Month-to-month,Yes,36.7,E-wallet,0
+C01288,27,568.53,Two year,No,29.1,Debit order,0
+C01289,21,773.19,Two year,No,16.4,E-wallet,0
+C01290,61,514.31,Two year,Yes,37.1,Debit order,0
+C01291,21,326.86,One year,No,36.2,Card,0
+C01292,43,436.05,Two year,No,51.1,E-wallet,0
+C01293,51,597.65,Month-to-month,No,27.0,Card,1
+C01294,9,788.03,One year,No,24.8,Debit order,0
+C01295,30,526.82,Two year,No,38.0,Debit order,0
+C01296,18,825.2,Two year,Yes,50.8,Debit order,0
+C01297,1,257.29,Month-to-month,No,33.6,E-wallet,1
+C01298,31,606.54,One year,No,43.9,Debit order,0
+C01299,24,589.39,Month-to-month,Yes,55.0,E-wallet,0
+C01300,55,660.08,Two year,No,43.1,Card,0
+C01301,16,668.34,Month-to-month,No,34.0,Card,1
+C01302,17,780.08,Month-to-month,No,34.7,Debit order,0
+C01303,42,886.97,One year,Yes,34.0,Debit order,0
+C01304,21,571.06,One year,No,26.7,Debit order,0
+C01305,41,842.07,Month-to-month,Yes,38.0,E-wallet,0
+C01306,5,598.07,Month-to-month,No,29.9,Card,0
+C01307,17,622.53,Month-to-month,Yes,54.3,Debit order,0
+C01308,42,731.56,Month-to-month,No,32.0,Debit order,1
+C01309,48,648.97,One year,Yes,37.5,Debit order,1
+C01310,9,509.15,One year,No,37.8,E-wallet,0
+C01311,57,777.19,Month-to-month,Yes,46.9,Debit order,0
+C01312,65,441.16,Month-to-month,Yes,36.6,E-wallet,0
+C01313,54,838.03,Two year,Yes,40.8,E-wallet,0
+C01314,22,735.29,Month-to-month,No,39.9,E-wallet,0
+C01315,59,606.49,Two year,No,46.3,E-wallet,0
+C01316,52,495.22,Month-to-month,No,17.0,Debit order,0
+C01317,23,743.04,Two year,Yes,29.3,Debit order,0
+C01318,33,1054.33,Month-to-month,No,33.0,E-wallet,1
+C01319,59,523.88,Two year,No,32.5,Card,0
+C01320,40,599.53,One year,Yes,24.4,Card,0
+C01321,66,534.43,Two year,Yes,42.3,Debit order,0
+C01322,2,504.77,Month-to-month,Yes,44.2,Card,0
+C01323,60,688.55,Month-to-month,No,52.4,E-wallet,0
+C01324,29,861.34,Two year,Yes,30.8,Debit order,0
+C01325,12,673.64,One year,No,37.8,Card,1
+C01326,46,504.12,Month-to-month,No,43.3,Card,0
+C01327,34,540.08,Month-to-month,No,29.6,Debit order,1
+C01328,54,677.83,Month-to-month,No,49.8,Debit order,1
+C01329,36,554.96,One year,No,24.8,E-wallet,0
+C01330,24,623.3,Month-to-month,Yes,53.6,Card,0
+C01331,41,243.07,Month-to-month,No,17.3,Card,1
+C01332,51,830.86,One year,Yes,21.3,E-wallet,0
+C01333,5,279.72,One year,No,63.0,Debit order,0
+C01334,51,611.3,One year,No,36.9,Card,0
+C01335,63,778.07,Month-to-month,No,37.2,Card,0
+C01336,56,609.87,Two year,Yes,42.9,Debit order,0
+C01337,59,609.05,Two year,No,17.5,Card,0
+C01338,54,685.5,Month-to-month,No,39.5,Debit order,0
+C01339,6,504.9,Two year,Yes,39.6,Card,0
+C01340,5,764.61,One year,No,44.9,Debit order,0
+C01341,44,738.34,One year,No,22.4,E-wallet,0
+C01342,29,503.29,Month-to-month,Yes,29.6,E-wallet,0
+C01343,29,406.01,One year,No,35.8,Debit order,1
+C01344,8,502.87,Month-to-month,Yes,41.6,Debit order,0
+C01345,39,843.62,One year,Yes,22.5,Card,0
+C01346,1,692.99,Two year,No,27.7,Debit order,0
+C01347,2,911.89,Two year,Yes,35.6,E-wallet,0
+C01348,22,608.55,Two year,Yes,10.1,Card,0
+C01349,46,769.37,Two year,No,14.5,Card,0
+C01350,52,679.88,Month-to-month,No,51.6,Card,1
+C01351,27,561.47,Month-to-month,Yes,31.7,Card,0
+C01352,40,696.58,Month-to-month,No,48.2,Card,0
+C01353,31,709.56,Two year,No,32.5,Debit order,0
+C01354,49,554.05,One year,No,35.5,E-wallet,0
+C01355,68,800.56,One year,Yes,35.1,Debit order,0
+C01356,51,504.51,Month-to-month,Yes,25.5,E-wallet,0
+C01357,8,651.68,One year,No,60.2,E-wallet,0
+C01358,70,748.4,One year,No,32.9,E-wallet,0
+C01359,41,958.61,One year,No,47.4,Debit order,0
+C01360,56,558.27,One year,No,16.2,E-wallet,0
+C01361,26,1128.06,Two year,Yes,25.5,E-wallet,0
+C01362,5,691.13,One year,Yes,23.8,Card,1
+C01363,48,529.13,Two year,No,40.5,E-wallet,0
+C01364,8,940.94,Month-to-month,Yes,31.6,Debit order,0
+C01365,58,719.6,Two year,No,53.3,E-wallet,1
+C01366,36,753.65,Two year,Yes,37.1,Card,0
+C01367,6,571.35,One year,Yes,28.6,Card,0
+C01368,3,360.8,One year,Yes,37.7,E-wallet,0
+C01369,10,784.03,One year,No,24.8,E-wallet,0
+C01370,50,782.97,Month-to-month,No,63.4,Card,1
+C01371,54,659.52,One year,No,32.1,Card,0
+C01372,45,619.16,Month-to-month,Yes,12.6,Card,0
+C01373,68,724.77,Month-to-month,No,40.9,Card,0
+C01374,45,635.05,One year,Yes,51.1,Card,0
+C01375,45,830.29,Month-to-month,No,24.9,Debit order,1
+C01376,53,403.68,Two year,No,61.5,Debit order,0
+C01377,71,720.31,Month-to-month,No,21.5,Debit order,0
+C01378,41,676.98,One year,Yes,37.3,Debit order,1
+C01379,68,541.85,One year,Yes,37.4,Debit order,0
+C01380,45,600.91,One year,No,41.4,Debit order,0
+C01381,49,876.38,Two year,No,32.5,Debit order,0
+C01382,9,815.55,One year,No,42.2,Card,1
+C01383,71,312.46,Month-to-month,Yes,44.0,Card,0
+C01384,2,456.45,Two year,No,37.6,Card,0
+C01385,57,575.77,Two year,Yes,37.8,E-wallet,0
+C01386,33,542.7,Month-to-month,No,35.3,E-wallet,0
+C01387,17,955.27,One year,No,27.2,E-wallet,0
+C01388,42,350.46,Month-to-month,Yes,22.2,E-wallet,0
+C01389,45,473.05,Month-to-month,Yes,42.1,Debit order,0
+C01390,62,496.64,Month-to-month,No,24.1,Card,0
+C01391,63,730.4,Month-to-month,No,26.0,Debit order,0
+C01392,13,800.29,One year,No,36.1,E-wallet,1
+C01393,1,746.57,Two year,No,34.9,Debit order,0
+C01394,43,709.59,Month-to-month,No,31.9,Card,0
+C01395,3,1048.13,Month-to-month,Yes,28.0,Debit order,1
+C01396,34,788.05,Month-to-month,Yes,32.1,E-wallet,1
+C01397,23,384.91,Month-to-month,No,36.9,Debit order,0
+C01398,24,318.9,One year,Yes,31.4,E-wallet,1
+C01399,61,438.06,Month-to-month,No,41.8,E-wallet,0
+C01400,52,659.79,Month-to-month,Yes,11.5,Card,1
+C01401,66,709.15,Month-to-month,No,44.8,Debit order,0
+C01402,43,647.82,Month-to-month,No,57.6,Card,0
+C01403,7,542.46,Month-to-month,Yes,47.3,E-wallet,1
+C01404,5,487.22,Month-to-month,No,32.9,Card,1
+C01405,52,675.46,Two year,No,46.0,Debit order,0
+C01406,35,346.21,Month-to-month,No,31.2,E-wallet,1
+C01407,62,711.78,Two year,No,50.7,Card,0
+C01408,72,774.92,Month-to-month,No,33.8,Card,0
+C01409,3,688.02,Month-to-month,No,43.5,E-wallet,0
+C01410,28,558.28,One year,Yes,42.5,Debit order,0
+C01411,43,540.0,One year,Yes,42.8,Card,1
+C01412,10,527.35,One year,Yes,40.0,Card,0
+C01413,46,627.64,Two year,No,18.1,Card,0
+C01414,64,569.94,One year,Yes,32.8,Card,0
+C01415,35,584.45,Month-to-month,Yes,47.7,Card,0
+C01416,11,1165.07,Month-to-month,No,26.2,Debit order,0
+C01417,58,530.33,Month-to-month,No,28.7,Debit order,1
+C01418,68,583.71,Month-to-month,No,14.0,E-wallet,1
+C01419,52,799.49,One year,No,53.8,Debit order,0
+C01420,13,896.02,Month-to-month,No,38.5,E-wallet,0
+C01421,70,478.95,Month-to-month,No,53.3,E-wallet,1
+C01422,1,759.04,Month-to-month,Yes,35.9,E-wallet,0
+C01423,71,284.88,Month-to-month,No,22.4,Card,0
+C01424,8,975.59,Month-to-month,Yes,47.0,Card,1
+C01425,43,517.2,One year,Yes,50.2,Card,0
+C01426,68,557.15,Month-to-month,No,50.3,Card,0
+C01427,29,890.61,Two year,No,31.4,E-wallet,0
+C01428,7,559.38,Month-to-month,No,31.9,E-wallet,0
+C01429,31,694.83,Two year,No,64.2,Debit order,0
+C01430,43,598.93,Month-to-month,No,37.9,Card,0
+C01431,26,569.48,Month-to-month,No,61.6,E-wallet,1
+C01432,54,940.25,Month-to-month,No,62.1,E-wallet,1
+C01433,58,635.97,One year,Yes,37.2,E-wallet,0
+C01434,11,735.05,Two year,Yes,44.2,Debit order,0
+C01435,44,332.39,One year,No,41.9,E-wallet,0
+C01436,45,664.35,Month-to-month,Yes,35.2,Card,0
+C01437,69,608.66,One year,Yes,25.9,Debit order,0
+C01438,17,513.49,Month-to-month,No,40.0,Card,0
+C01439,9,665.32,Two year,Yes,34.5,Card,0
+C01440,23,689.32,Month-to-month,Yes,49.2,E-wallet,1
+C01441,36,877.27,Month-to-month,No,27.5,Card,0
+C01442,55,931.25,Month-to-month,No,37.8,Debit order,0
+C01443,30,1088.86,One year,Yes,18.1,Card,0
+C01444,40,417.91,One year,No,33.1,Card,0
+C01445,18,728.48,One year,No,40.9,Card,0
+C01446,17,454.94,One year,No,38.6,Card,1
+C01447,38,631.87,Two year,No,29.6,Debit order,0
+C01448,28,575.99,Month-to-month,No,31.1,Debit order,0
+C01449,62,601.37,Month-to-month,No,24.3,Card,0
+C01450,24,736.68,One year,No,50.4,E-wallet,1
+C01451,41,743.51,Month-to-month,Yes,18.5,E-wallet,0
+C01452,65,1072.76,Month-to-month,Yes,15.0,Debit order,0
+C01453,25,503.61,Month-to-month,Yes,63.3,Card,1
+C01454,12,891.09,Month-to-month,No,12.2,E-wallet,1
+C01455,36,960.82,One year,No,31.6,Debit order,1
+C01456,58,1018.91,One year,No,33.7,E-wallet,0
+C01457,67,807.54,Month-to-month,No,46.6,E-wallet,0
+C01458,67,573.95,Month-to-month,No,38.0,Debit order,0
+C01459,57,720.03,One year,Yes,37.3,Card,0
+C01460,53,1046.19,Two year,Yes,35.2,Debit order,0
+C01461,64,150.0,Month-to-month,Yes,32.2,Debit order,0
+C01462,26,746.4,Month-to-month,No,40.2,Debit order,1
+C01463,37,627.75,Two year,Yes,31.6,Debit order,0
+C01464,27,734.21,Two year,No,15.3,Debit order,0
+C01465,64,773.04,Two year,No,32.1,Debit order,0
+C01466,15,795.73,Two year,Yes,44.2,E-wallet,0
+C01467,51,725.22,Two year,No,32.7,Card,0
+C01468,12,405.2,One year,No,43.6,Card,0
+C01469,60,790.91,One year,No,29.0,Debit order,0
+C01470,41,839.92,One year,Yes,35.7,E-wallet,1
+C01471,59,475.86,Month-to-month,No,55.2,Card,0
+C01472,46,607.9,Month-to-month,No,20.7,Debit order,1
+C01473,33,688.63,Month-to-month,No,47.9,Debit order,1
+C01474,36,495.03,Month-to-month,No,18.4,Card,0
+C01475,61,434.14,One year,Yes,46.9,Debit order,0
+C01476,29,640.28,Month-to-month,No,37.1,E-wallet,1
+C01477,32,699.21,One year,No,31.0,Card,0
+C01478,32,629.89,Two year,No,42.3,Card,0
+C01479,38,500.69,One year,Yes,49.7,Card,0
+C01480,54,890.49,One year,Yes,49.6,Card,0
+C01481,38,753.15,Two year,Yes,22.5,Card,0
+C01482,28,520.18,One year,Yes,42.8,E-wallet,0
+C01483,10,719.81,One year,Yes,31.8,E-wallet,0
+C01484,69,1073.46,One year,No,51.1,Debit order,0
+C01485,39,919.67,One year,No,22.3,Card,1
+C01486,8,582.2,One year,Yes,10.1,Debit order,1
+C01487,25,773.43,One year,No,45.4,Card,1
+C01488,52,282.79,Month-to-month,Yes,42.5,Debit order,0
+C01489,34,521.77,Month-to-month,No,38.3,Card,0
+C01490,56,171.31,Month-to-month,No,68.4,E-wallet,0
+C01491,66,578.12,Two year,Yes,24.3,E-wallet,0
+C01492,28,756.62,Two year,No,33.6,E-wallet,1
+C01493,9,552.83,Month-to-month,Yes,46.3,Debit order,1
+C01494,7,565.63,Month-to-month,Yes,48.0,Debit order,0
+C01495,18,803.58,Two year,Yes,48.8,Card,1
+C01496,49,492.34,One year,Yes,28.7,Card,0
+C01497,26,348.93,Month-to-month,No,18.1,Card,1
+C01498,40,512.37,One year,No,37.8,E-wallet,0
+C01499,26,781.64,One year,No,56.0,E-wallet,0
+C01500,44,615.11,Month-to-month,No,30.7,E-wallet,0
+C01501,69,525.12,Month-to-month,No,30.8,Card,0
+C01502,68,645.25,Month-to-month,No,32.9,Debit order,0
+C01503,51,609.02,One year,No,39.6,E-wallet,0
+C01504,14,394.54,One year,No,17.9,Debit order,0
+C01505,8,619.2,One year,No,48.5,E-wallet,0
+C01506,4,632.14,One year,Yes,33.0,Debit order,0
+C01507,47,547.66,Month-to-month,Yes,62.0,Debit order,0
+C01508,1,726.42,Month-to-month,No,38.2,Card,1
+C01509,69,620.59,Month-to-month,Yes,43.2,Card,0
+C01510,58,851.84,Two year,Yes,42.0,Card,0
+C01511,17,728.18,One year,No,33.0,Card,0
+C01512,53,692.92,Two year,Yes,23.8,Debit order,0
+C01513,19,1008.02,Month-to-month,Yes,36.6,E-wallet,0
+C01514,35,494.32,One year,Yes,13.2,Debit order,1
+C01515,56,680.22,Two year,No,39.3,Debit order,0
+C01516,16,551.49,Month-to-month,No,9.3,E-wallet,1
+C01517,34,526.13,One year,No,30.4,E-wallet,0
+C01518,18,653.81,Month-to-month,No,32.9,Card,1
+C01519,27,606.86,Month-to-month,No,29.8,Debit order,0
+C01520,61,708.92,One year,No,31.2,Debit order,0
+C01521,64,635.84,One year,No,31.7,Debit order,0
+C01522,32,706.85,Month-to-month,Yes,53.7,Debit order,1
+C01523,35,584.57,One year,Yes,12.1,E-wallet,1
+C01524,12,868.82,Month-to-month,Yes,26.6,Debit order,0
+C01525,42,636.82,Two year,Yes,31.7,Card,0
+C01526,21,727.0,Month-to-month,Yes,52.1,E-wallet,0
+C01527,8,579.58,Two year,No,46.8,Debit order,0
+C01528,16,196.57,Two year,No,34.0,E-wallet,1
+C01529,10,467.8,Month-to-month,No,20.4,Debit order,1
+C01530,12,606.56,Two year,No,32.6,E-wallet,0
+C01531,37,317.11,Two year,No,25.5,E-wallet,0
+C01532,59,540.32,Two year,Yes,31.3,Card,0
+C01533,51,634.32,One year,No,28.7,Debit order,0
+C01534,69,957.84,Month-to-month,No,43.6,Card,0
+C01535,59,599.06,One year,No,37.5,Card,0
+C01536,13,1028.69,Month-to-month,No,9.2,Card,1
+C01537,10,618.66,Month-to-month,Yes,46.3,Card,0
+C01538,65,298.73,Month-to-month,No,33.0,Debit order,0
+C01539,65,663.03,Month-to-month,Yes,27.5,E-wallet,0
+C01540,17,629.17,One year,No,40.1,Card,0
+C01541,25,635.58,Month-to-month,Yes,52.1,Card,0
+C01542,51,330.15,One year,No,25.8,Card,0
+C01543,25,825.21,Month-to-month,No,17.1,Card,1
+C01544,20,495.39,Month-to-month,No,27.3,Debit order,1
+C01545,33,612.88,One year,Yes,32.1,E-wallet,1
+C01546,14,597.29,One year,No,21.1,E-wallet,0
+C01547,30,688.98,Month-to-month,No,30.9,E-wallet,1
+C01548,69,569.34,Two year,No,27.4,Card,0
+C01549,7,770.21,One year,No,23.8,Debit order,0
+C01550,54,1068.86,Month-to-month,No,20.6,E-wallet,1
+C01551,16,797.32,One year,Yes,32.8,E-wallet,0
+C01552,9,787.38,Month-to-month,Yes,50.2,E-wallet,0
+C01553,39,518.14,Two year,No,39.2,Debit order,0
+C01554,64,554.9,Month-to-month,Yes,23.4,Card,0
+C01555,62,843.86,One year,Yes,34.9,Debit order,0
+C01556,49,312.2,Month-to-month,Yes,48.4,Card,0
+C01557,25,720.76,One year,Yes,44.5,Card,0
+C01558,35,576.69,Month-to-month,Yes,50.0,Debit order,1
+C01559,37,600.53,One year,No,24.1,Card,0
+C01560,32,677.84,One year,No,42.4,Card,1
+C01561,61,823.22,Month-to-month,No,35.3,E-wallet,0
+C01562,68,859.69,Month-to-month,Yes,39.4,Card,0
+C01563,64,991.22,Month-to-month,No,50.5,Debit order,1
+C01564,36,579.56,Two year,No,48.0,Card,0
+C01565,5,839.08,Two year,No,13.9,Debit order,1
+C01566,55,869.99,Two year,Yes,24.1,Card,0
+C01567,17,826.94,Month-to-month,No,20.4,E-wallet,1
+C01568,42,764.15,Month-to-month,Yes,52.1,E-wallet,0
+C01569,69,254.1,Two year,Yes,48.1,Card,0
+C01570,49,807.7,Month-to-month,Yes,32.6,Debit order,0
+C01571,13,510.47,One year,Yes,44.7,E-wallet,0
+C01572,56,707.66,One year,No,35.8,Card,0
+C01573,71,390.09,One year,No,48.4,Card,0
+C01574,12,311.64,One year,No,15.0,Card,1
+C01575,54,591.48,One year,No,25.0,E-wallet,0
+C01576,36,632.17,One year,No,29.7,Debit order,0
+C01577,12,764.7,Month-to-month,Yes,54.8,Debit order,1
+C01578,17,693.21,Month-to-month,Yes,22.2,Debit order,1
+C01579,5,789.83,Two year,Yes,28.7,Card,0
+C01580,9,696.59,One year,No,37.5,Debit order,1
+C01581,9,364.57,Two year,No,41.7,E-wallet,0
+C01582,71,606.36,One year,No,43.4,Debit order,0
+C01583,30,864.96,Month-to-month,No,35.5,Debit order,0
+C01584,4,503.69,Two year,No,45.7,E-wallet,0
+C01585,49,828.22,Month-to-month,No,41.9,E-wallet,0
+C01586,14,657.67,Month-to-month,No,54.4,E-wallet,0
+C01587,49,825.0,Month-to-month,No,11.2,E-wallet,0
+C01588,24,494.56,Two year,No,31.6,E-wallet,0
+C01589,66,367.33,Month-to-month,Yes,32.3,E-wallet,0
+C01590,62,444.51,One year,No,16.3,E-wallet,0
+C01591,13,766.96,Month-to-month,No,52.6,Card,1
+C01592,5,804.23,Month-to-month,Yes,28.1,Card,1
+C01593,28,772.67,Month-to-month,Yes,15.6,Card,0
+C01594,43,379.92,One year,Yes,50.0,E-wallet,0
+C01595,33,972.72,Month-to-month,Yes,55.5,Debit order,0
+C01596,5,442.0,Month-to-month,Yes,34.1,Debit order,0
+C01597,36,746.62,Month-to-month,Yes,37.3,E-wallet,0
+C01598,18,847.08,Two year,No,23.2,Debit order,0
+C01599,44,859.04,One year,No,63.1,E-wallet,0
+C01600,41,998.36,One year,No,26.3,Card,0
+C01601,18,492.79,Month-to-month,No,49.4,Card,0
+C01602,6,760.44,Month-to-month,Yes,33.8,E-wallet,1
+C01603,37,736.11,One year,Yes,64.9,Debit order,0
+C01604,45,713.25,Month-to-month,No,38.8,Debit order,0
+C01605,45,270.82,Month-to-month,No,14.6,Debit order,1
+C01606,31,825.68,Month-to-month,No,40.3,E-wallet,1
+C01607,5,583.69,Month-to-month,Yes,48.3,Debit order,0
+C01608,29,617.18,Month-to-month,Yes,30.5,Card,1
+C01609,41,705.33,Month-to-month,No,50.5,E-wallet,1
+C01610,42,523.33,Two year,No,42.9,Debit order,1
+C01611,55,637.68,Month-to-month,No,24.1,E-wallet,1
+C01612,42,317.82,One year,Yes,38.2,Card,1
+C01613,33,831.52,Two year,No,47.9,E-wallet,0
+C01614,1,683.93,One year,No,53.8,Debit order,1
+C01615,39,711.91,Month-to-month,No,48.2,E-wallet,1
+C01616,46,772.32,Two year,No,26.0,Card,0
+C01617,7,878.78,One year,No,40.6,Debit order,1
+C01618,55,901.49,Two year,No,39.3,Card,0
+C01619,40,340.71,Month-to-month,No,43.0,E-wallet,1
+C01620,64,764.82,Month-to-month,No,38.9,E-wallet,0
+C01621,44,600.27,One year,Yes,69.9,E-wallet,0
+C01622,52,832.1,Month-to-month,Yes,22.2,E-wallet,0
+C01623,23,761.25,One year,No,7.6,Debit order,0
+C01624,69,505.74,Two year,No,53.8,E-wallet,0
+C01625,65,485.42,Month-to-month,No,20.1,E-wallet,0
+C01626,56,803.77,Month-to-month,No,55.1,Debit order,0
+C01627,7,935.36,One year,No,40.8,Debit order,0
+C01628,19,454.61,One year,Yes,20.4,E-wallet,0
+C01629,23,771.62,One year,Yes,22.7,E-wallet,0
+C01630,70,733.19,Two year,Yes,48.1,E-wallet,0
+C01631,68,464.42,Month-to-month,No,51.0,Debit order,1
+C01632,41,345.8,One year,No,51.1,E-wallet,0
+C01633,9,1022.55,Month-to-month,No,28.4,Debit order,1
+C01634,2,884.04,Month-to-month,No,45.1,Debit order,0
+C01635,12,555.64,One year,No,21.3,E-wallet,1
+C01636,29,460.12,Month-to-month,No,36.2,Debit order,0
+C01637,8,679.85,Month-to-month,No,42.8,E-wallet,0
+C01638,43,722.12,One year,Yes,13.6,Debit order,0
+C01639,61,323.45,Month-to-month,Yes,43.3,E-wallet,0
+C01640,41,517.07,Month-to-month,No,54.4,E-wallet,0
+C01641,71,793.32,Month-to-month,No,30.3,Debit order,0
+C01642,55,763.02,Two year,Yes,35.4,E-wallet,0
+C01643,71,655.69,One year,No,52.8,Card,0
+C01644,15,748.34,Month-to-month,Yes,22.5,Debit order,0
+C01645,31,543.23,Month-to-month,Yes,17.6,Debit order,1
+C01646,42,627.21,Month-to-month,No,60.2,Card,0
+C01647,11,650.76,Month-to-month,No,29.9,E-wallet,1
+C01648,29,898.21,Month-to-month,No,33.7,E-wallet,1
+C01649,27,449.81,One year,No,38.4,E-wallet,0
+C01650,8,595.42,Two year,No,28.0,E-wallet,0
+C01651,41,886.02,One year,No,40.4,Debit order,0
+C01652,8,254.05,One year,No,37.9,Card,0
+C01653,57,578.4,Month-to-month,No,16.8,E-wallet,0
+C01654,6,676.3,Two year,Yes,49.7,Card,0
+C01655,27,458.04,Two year,No,49.9,E-wallet,0
+C01656,56,629.73,Two year,No,31.7,Card,0
+C01657,28,934.9,Month-to-month,No,21.0,Debit order,1
+C01658,12,835.14,Two year,Yes,34.9,Card,0
+C01659,56,526.96,Month-to-month,No,26.9,Card,0
+C01660,28,453.65,Month-to-month,No,42.6,E-wallet,1
+C01661,55,910.41,One year,No,18.7,E-wallet,0
+C01662,12,395.73,Month-to-month,Yes,27.7,Debit order,0
+C01663,68,356.69,Month-to-month,No,42.4,Debit order,1
+C01664,23,740.37,One year,Yes,37.8,Card,0
+C01665,55,326.85,Two year,No,52.6,E-wallet,0
+C01666,32,560.11,Two year,No,25.7,Card,0
+C01667,51,536.84,Two year,Yes,30.4,E-wallet,0
+C01668,2,539.97,One year,No,16.0,Card,0
+C01669,41,659.47,One year,No,46.9,Debit order,0
+C01670,10,391.3,Month-to-month,Yes,26.4,Debit order,0
+C01671,72,510.36,Month-to-month,No,2.0,Debit order,0
+C01672,19,308.95,Month-to-month,Yes,28.5,Card,1
+C01673,38,567.8,One year,No,36.9,Debit order,0
+C01674,59,340.44,One year,No,27.8,E-wallet,0
+C01675,31,455.8,Month-to-month,No,47.2,Debit order,0
+C01676,4,650.94,Month-to-month,No,28.7,E-wallet,1
+C01677,41,422.89,Month-to-month,Yes,29.8,E-wallet,1
+C01678,72,667.84,One year,No,47.8,Debit order,0
+C01679,52,766.64,One year,No,47.0,Card,0
+C01680,37,719.36,One year,No,39.2,E-wallet,0
+C01681,25,764.7,Two year,Yes,57.3,Debit order,1
+C01682,53,708.26,Month-to-month,No,17.1,E-wallet,1
+C01683,34,616.31,One year,Yes,40.5,Card,0
+C01684,55,393.72,Month-to-month,Yes,22.5,E-wallet,0
+C01685,22,445.68,One year,Yes,32.9,Card,1
+C01686,27,750.25,Two year,No,2.0,Debit order,0
+C01687,22,786.32,Two year,Yes,7.4,Card,0
+C01688,3,269.02,Month-to-month,No,22.3,E-wallet,1
+C01689,34,711.56,Month-to-month,Yes,43.6,Card,1
+C01690,55,658.36,One year,No,27.0,Card,0
+C01691,39,370.91,One year,Yes,14.6,Debit order,0
+C01692,11,601.28,Month-to-month,No,23.2,Card,0
+C01693,59,750.32,Two year,No,38.8,Card,0
+C01694,45,429.72,Month-to-month,No,36.4,Card,1
+C01695,46,584.93,Month-to-month,Yes,40.2,Debit order,0
+C01696,41,520.22,Two year,Yes,24.7,Debit order,0
+C01697,52,500.54,One year,No,29.7,Debit order,0
+C01698,5,651.27,One year,Yes,49.0,Debit order,0
+C01699,44,681.68,One year,No,17.2,Debit order,0
+C01700,2,391.06,Month-to-month,No,42.0,E-wallet,1
+C01701,10,479.28,One year,No,55.3,Card,1
+C01702,37,643.38,Month-to-month,Yes,51.5,Debit order,0
+C01703,24,755.44,Month-to-month,Yes,35.0,E-wallet,1
+C01704,43,608.01,Month-to-month,Yes,52.8,Debit order,0
+C01705,14,603.13,One year,No,46.1,E-wallet,0
+C01706,41,419.64,Month-to-month,No,43.8,Card,1
+C01707,9,180.33,Two year,No,54.3,E-wallet,0
+C01708,47,652.33,Month-to-month,Yes,41.1,E-wallet,0
+C01709,22,730.1,Month-to-month,No,39.8,E-wallet,1
+C01710,2,811.99,Month-to-month,No,50.6,E-wallet,0
+C01711,23,554.93,One year,Yes,51.6,E-wallet,0
+C01712,46,399.45,One year,Yes,23.0,Debit order,0
+C01713,61,1004.73,One year,Yes,17.9,E-wallet,0
+C01714,18,721.19,Two year,No,54.3,Card,0
+C01715,17,519.26,One year,No,31.9,E-wallet,1
+C01716,28,469.89,One year,Yes,28.4,Card,0
+C01717,7,232.75,Month-to-month,Yes,29.9,E-wallet,1
+C01718,61,636.67,Month-to-month,No,33.7,Card,0
+C01719,61,754.54,Month-to-month,Yes,46.0,Debit order,1
+C01720,34,345.29,One year,Yes,45.4,Card,0
+C01721,16,762.49,One year,No,37.6,E-wallet,0
+C01722,56,484.42,Month-to-month,No,37.7,E-wallet,0
+C01723,27,833.25,Month-to-month,No,44.2,Card,1
+C01724,26,952.59,Two year,No,21.7,Card,0
+C01725,21,754.83,Month-to-month,Yes,59.9,Debit order,0
+C01726,48,891.66,Month-to-month,No,45.5,E-wallet,0
+C01727,13,459.22,Month-to-month,No,28.0,Card,1
+C01728,21,641.47,Two year,No,20.4,E-wallet,0
+C01729,15,477.26,Two year,No,18.5,Card,0
+C01730,52,306.54,Two year,No,11.3,E-wallet,0
+C01731,57,721.9,Month-to-month,No,7.8,Debit order,1
+C01732,27,763.07,One year,No,21.4,Debit order,1
+C01733,31,438.87,One year,No,31.5,E-wallet,0
+C01734,30,797.56,Month-to-month,No,22.6,Card,0
+C01735,44,746.35,One year,Yes,45.1,Card,0
+C01736,34,640.79,One year,Yes,20.9,E-wallet,0
+C01737,36,586.43,One year,No,24.2,E-wallet,1
+C01738,2,512.0,Month-to-month,Yes,39.5,E-wallet,1
+C01739,35,605.24,Two year,Yes,35.3,E-wallet,0
+C01740,71,313.6,Two year,Yes,22.5,E-wallet,1
+C01741,25,752.16,Month-to-month,Yes,33.8,Debit order,1
+C01742,10,684.5,Two year,Yes,41.6,E-wallet,1
+C01743,66,705.15,Two year,No,28.2,E-wallet,0
+C01744,72,952.04,One year,No,10.1,E-wallet,0
+C01745,37,964.59,Month-to-month,No,50.3,E-wallet,0
+C01746,50,527.1,One year,No,29.3,E-wallet,0
+C01747,50,408.68,Month-to-month,No,48.4,Card,1
+C01748,48,545.79,One year,No,50.7,E-wallet,0
+C01749,46,768.79,Month-to-month,Yes,46.6,Card,0
+C01750,13,650.81,One year,No,29.7,Debit order,1
+C01751,9,874.11,Two year,Yes,31.7,Debit order,1
+C01752,6,658.01,Month-to-month,Yes,38.0,Card,0
+C01753,1,762.0,Month-to-month,No,20.1,Card,1
+C01754,63,432.63,Month-to-month,No,46.9,Card,1
+C01755,36,553.27,Month-to-month,Yes,20.7,Debit order,0
+C01756,62,488.92,Two year,No,32.3,E-wallet,0
+C01757,72,616.51,Two year,Yes,32.2,Card,0
+C01758,19,369.49,Two year,Yes,41.1,Card,0
+C01759,20,334.51,One year,Yes,24.0,Card,0
+C01760,70,688.75,One year,Yes,31.8,Card,0
+C01761,26,802.54,Two year,Yes,39.4,Card,0
+C01762,35,719.74,One year,Yes,3.1,E-wallet,0
+C01763,3,651.64,Month-to-month,No,14.2,Debit order,1
+C01764,2,546.83,One year,No,16.1,Debit order,0
+C01765,16,747.1,One year,No,39.7,E-wallet,1
+C01766,57,524.09,Month-to-month,Yes,46.4,Card,0
+C01767,17,844.6,Two year,Yes,41.7,Debit order,1
+C01768,45,793.14,Month-to-month,No,44.9,Card,0
+C01769,33,355.72,One year,Yes,33.9,Card,0
+C01770,6,713.63,Month-to-month,No,24.9,Debit order,1
+C01771,72,958.04,Month-to-month,No,34.9,E-wallet,0
+C01772,1,592.59,Two year,Yes,15.3,Card,0
+C01773,59,818.6,Month-to-month,Yes,33.3,Debit order,1
+C01774,2,648.13,One year,Yes,13.5,Debit order,1
+C01775,14,522.53,Month-to-month,No,24.4,Card,1
+C01776,56,588.84,One year,No,26.2,E-wallet,0
+C01777,28,856.23,Month-to-month,Yes,31.5,Card,1
+C01778,33,666.97,One year,No,24.0,Card,1
+C01779,46,535.34,Month-to-month,No,33.3,E-wallet,1
+C01780,57,530.6,Month-to-month,Yes,52.2,E-wallet,0
+C01781,2,562.97,Month-to-month,Yes,33.2,Debit order,1
+C01782,44,969.32,Two year,No,36.5,E-wallet,1
+C01783,49,572.24,Month-to-month,No,45.6,Debit order,1
+C01784,51,457.51,Two year,No,40.6,Card,0
+C01785,22,546.82,One year,No,20.5,E-wallet,0
+C01786,10,438.76,Month-to-month,No,57.9,E-wallet,1
+C01787,7,528.19,Month-to-month,Yes,40.2,E-wallet,0
+C01788,59,537.5,Month-to-month,Yes,27.2,E-wallet,0
+C01789,68,602.86,One year,Yes,32.5,E-wallet,0
+C01790,14,612.7,Two year,Yes,26.3,E-wallet,0
+C01791,53,705.62,Two year,No,28.8,E-wallet,0
+C01792,26,405.83,Two year,No,45.9,Card,0
+C01793,7,719.05,Two year,Yes,44.3,E-wallet,0
+C01794,49,821.91,One year,Yes,14.4,Card,0
+C01795,9,333.98,One year,No,21.8,Card,1
+C01796,6,941.05,Month-to-month,No,38.6,E-wallet,1
+C01797,55,651.18,Month-to-month,Yes,13.0,E-wallet,0
+C01798,61,652.83,Month-to-month,Yes,38.7,E-wallet,1
+C01799,13,732.91,Month-to-month,No,33.7,Debit order,1
+C01800,23,751.33,Month-to-month,Yes,45.7,E-wallet,0
+C01801,43,1014.35,Month-to-month,No,36.3,Card,1
+C01802,52,892.5,Two year,No,16.3,Card,0
+C01803,37,939.21,Two year,No,46.3,E-wallet,0
+C01804,12,529.32,One year,Yes,48.0,Debit order,0
+C01805,36,627.91,Month-to-month,No,19.2,Card,0
+C01806,42,681.47,Month-to-month,No,36.0,Debit order,0
+C01807,25,652.98,One year,Yes,33.8,E-wallet,0
+C01808,2,670.71,Month-to-month,Yes,54.7,E-wallet,0
+C01809,40,987.44,One year,No,21.6,E-wallet,1
+C01810,68,909.77,Month-to-month,Yes,40.5,Debit order,0
+C01811,72,425.55,Month-to-month,No,21.0,Debit order,0
+C01812,64,531.02,Month-to-month,No,53.7,E-wallet,1
+C01813,23,572.85,One year,No,51.3,Card,0
+C01814,60,847.66,Month-to-month,Yes,38.6,E-wallet,0
+C01815,61,710.77,Month-to-month,No,37.6,E-wallet,1
+C01816,52,507.57,Two year,No,15.3,E-wallet,0
+C01817,44,685.13,Month-to-month,Yes,44.7,E-wallet,0
+C01818,32,793.7,One year,No,21.3,Card,1
+C01819,14,713.16,One year,No,21.6,Debit order,1
+C01820,45,826.0,Month-to-month,No,5.6,Debit order,1
+C01821,18,682.63,Month-to-month,No,22.6,E-wallet,1
+C01822,52,454.05,One year,No,52.5,Debit order,0
+C01823,72,750.56,Two year,Yes,24.4,Debit order,0
+C01824,4,697.47,One year,Yes,43.1,Debit order,0
+C01825,35,337.41,Month-to-month,Yes,41.2,Debit order,1
+C01826,30,712.54,Month-to-month,No,36.7,Debit order,0
+C01827,63,739.83,One year,No,35.1,E-wallet,0
+C01828,31,834.95,One year,Yes,42.3,E-wallet,1
+C01829,52,558.99,Month-to-month,No,26.8,Debit order,1
+C01830,1,702.86,Month-to-month,No,57.2,Card,0
+C01831,42,664.15,One year,No,41.1,Card,0
+C01832,22,810.27,Month-to-month,Yes,36.4,Debit order,0
+C01833,49,379.97,Month-to-month,Yes,21.2,Debit order,0
+C01834,46,679.85,Month-to-month,No,37.5,Card,0
+C01835,55,801.12,Month-to-month,Yes,41.9,E-wallet,0
+C01836,57,694.82,Month-to-month,Yes,33.2,E-wallet,0
+C01837,23,712.84,Month-to-month,No,47.1,Debit order,1
+C01838,2,760.85,One year,No,31.4,E-wallet,0
+C01839,37,806.55,One year,No,23.8,E-wallet,0
+C01840,27,491.57,Two year,Yes,48.3,Debit order,0
+C01841,10,484.99,One year,No,41.3,Card,1
+C01842,56,543.35,Month-to-month,No,62.8,E-wallet,0
+C01843,7,512.72,One year,No,43.3,Card,1
+C01844,4,716.85,Two year,Yes,40.3,E-wallet,1
+C01845,51,645.82,Month-to-month,No,20.3,E-wallet,0
+C01846,66,534.21,Two year,No,27.4,Card,1
+C01847,56,420.4,One year,No,25.0,E-wallet,0
+C01848,45,505.5,Two year,Yes,27.2,E-wallet,0
+C01849,21,721.1,Month-to-month,No,39.3,E-wallet,1
+C01850,48,594.04,Month-to-month,No,56.6,Debit order,1
+C01851,30,467.33,Month-to-month,No,54.9,Card,1
+C01852,52,699.96,One year,No,28.5,Card,0
+C01853,51,392.01,One year,No,38.9,E-wallet,0
+C01854,19,574.39,Month-to-month,Yes,21.7,Card,1
+C01855,17,762.99,Month-to-month,No,31.6,Card,1
+C01856,8,791.27,Month-to-month,Yes,41.1,Card,0
+C01857,4,577.11,One year,No,24.2,Card,1
+C01858,20,852.93,Month-to-month,No,55.0,Card,1
+C01859,55,523.6,Month-to-month,Yes,28.2,Card,0
+C01860,4,590.49,Month-to-month,Yes,37.2,E-wallet,0
+C01861,32,509.11,Month-to-month,Yes,40.3,Debit order,1
+C01862,57,782.26,Month-to-month,No,32.4,E-wallet,0
+C01863,39,640.86,Two year,Yes,31.6,Card,0
+C01864,29,720.32,Two year,Yes,38.8,Card,0
+C01865,22,445.7,Month-to-month,No,40.8,Card,0
+C01866,43,444.79,One year,No,15.0,Debit order,0
+C01867,32,891.03,Month-to-month,No,32.9,Card,1
+C01868,38,292.67,Month-to-month,Yes,39.7,E-wallet,1
+C01869,31,440.35,Month-to-month,No,31.1,Card,1
+C01870,30,733.22,One year,Yes,25.3,Debit order,0
+C01871,18,971.41,One year,No,40.0,Card,0
+C01872,14,592.78,Month-to-month,No,34.0,Card,1
+C01873,38,535.42,Month-to-month,No,23.5,Debit order,0
+C01874,48,713.18,Two year,No,36.3,Card,0
+C01875,6,476.94,Month-to-month,No,16.0,Card,1
+C01876,35,558.64,Month-to-month,Yes,31.1,E-wallet,0
+C01877,44,775.41,Two year,Yes,48.6,Card,0
+C01878,72,365.03,Month-to-month,Yes,32.2,Card,0
+C01879,28,505.91,One year,No,9.3,Card,0
+C01880,50,693.63,Two year,No,32.9,Debit order,0
+C01881,26,575.38,Two year,No,32.2,Card,0
+C01882,1,665.31,One year,No,54.6,Card,0
+C01883,39,799.47,Month-to-month,Yes,36.9,Debit order,0
+C01884,55,746.3,One year,No,42.4,Debit order,0
+C01885,68,561.97,Two year,No,26.6,Debit order,0
+C01886,1,670.69,Month-to-month,No,39.6,Debit order,1
+C01887,9,382.76,Month-to-month,Yes,32.6,E-wallet,1
+C01888,2,789.76,One year,No,19.9,Card,1
+C01889,38,471.26,One year,No,32.1,Debit order,0
+C01890,9,456.83,Month-to-month,No,38.7,E-wallet,0
+C01891,40,758.63,Month-to-month,Yes,19.3,Card,1
+C01892,12,462.96,One year,Yes,34.4,Card,1
+C01893,8,713.39,One year,No,21.1,Card,0
+C01894,64,357.68,Month-to-month,Yes,66.1,Card,0
+C01895,49,448.62,Month-to-month,No,21.0,E-wallet,1
+C01896,25,358.76,Two year,Yes,46.0,Debit order,0
+C01897,54,652.73,Two year,Yes,16.8,E-wallet,0
+C01898,56,728.84,Month-to-month,No,40.0,Debit order,0
+C01899,33,547.84,Month-to-month,Yes,39.9,Card,1
+C01900,48,653.14,Month-to-month,Yes,37.2,Debit order,0
+C01901,63,421.07,Month-to-month,No,38.5,E-wallet,0
+C01902,48,494.88,Month-to-month,No,23.3,E-wallet,0
+C01903,67,599.76,Month-to-month,Yes,43.4,Debit order,0
+C01904,1,723.78,Two year,No,42.1,Debit order,1
+C01905,18,721.57,One year,No,46.9,E-wallet,1
+C01906,24,527.82,Month-to-month,Yes,32.7,Card,0
+C01907,23,712.13,Month-to-month,Yes,44.1,Card,1
+C01908,10,869.65,Month-to-month,Yes,26.3,E-wallet,0
+C01909,60,546.92,One year,Yes,44.3,Card,1
+C01910,48,644.69,Two year,No,49.5,Card,0
+C01911,68,818.76,Month-to-month,No,31.2,Debit order,1
+C01912,35,591.87,Two year,No,18.9,Debit order,0
+C01913,45,652.09,Month-to-month,Yes,44.3,Card,0
+C01914,30,663.57,Two year,No,28.0,E-wallet,0
+C01915,8,356.99,Month-to-month,No,52.9,Debit order,0
+C01916,54,448.7,Month-to-month,Yes,44.0,Debit order,0
+C01917,60,664.42,Month-to-month,No,8.7,Card,1
+C01918,62,715.6,Month-to-month,No,42.8,Debit order,0
+C01919,62,768.0,Month-to-month,No,47.7,Debit order,0
+C01920,9,843.49,Month-to-month,Yes,55.0,Card,0
+C01921,4,773.7,Month-to-month,No,33.6,Debit order,0
+C01922,23,1043.62,Two year,No,42.7,E-wallet,1
+C01923,43,900.61,Month-to-month,No,36.3,E-wallet,1
+C01924,46,1031.47,Month-to-month,Yes,47.5,Card,1
+C01925,34,561.36,One year,No,19.6,E-wallet,0
+C01926,31,728.89,Month-to-month,No,25.0,Debit order,1
+C01927,19,515.77,One year,No,43.8,Card,0
+C01928,59,413.83,Month-to-month,No,44.6,Debit order,0
+C01929,17,876.1,One year,Yes,20.4,Debit order,0
+C01930,56,739.52,Month-to-month,No,12.7,E-wallet,1
+C01931,33,997.02,Month-to-month,No,7.4,Debit order,0
+C01932,30,620.53,Month-to-month,No,39.7,Debit order,0
+C01933,45,764.27,Month-to-month,No,47.7,Card,1
+C01934,52,557.39,Month-to-month,No,6.6,Debit order,0
+C01935,18,394.27,Month-to-month,Yes,37.3,Debit order,0
+C01936,50,547.73,Month-to-month,No,53.9,E-wallet,0
+C01937,47,630.65,Month-to-month,Yes,29.2,E-wallet,0
+C01938,45,662.92,One year,Yes,40.9,E-wallet,0
+C01939,17,334.6,Two year,No,18.0,Debit order,0
+C01940,22,702.06,Month-to-month,Yes,41.5,Card,0
+C01941,21,463.84,Month-to-month,No,20.2,E-wallet,1
+C01942,9,437.75,One year,No,16.5,E-wallet,0
+C01943,7,787.26,Month-to-month,Yes,35.2,E-wallet,0
+C01944,11,909.09,One year,No,24.9,E-wallet,0
+C01945,31,613.76,Month-to-month,Yes,46.4,Debit order,0
+C01946,31,902.3,Month-to-month,No,27.4,Card,0
+C01947,39,881.69,Month-to-month,No,34.6,E-wallet,1
+C01948,15,1060.61,One year,No,25.1,E-wallet,0
+C01949,47,292.37,Month-to-month,No,27.5,Card,1
+C01950,2,933.04,Month-to-month,Yes,39.6,Debit order,1
+C01951,24,1083.77,Month-to-month,No,30.4,E-wallet,1
+C01952,41,846.86,Two year,No,43.2,E-wallet,0
+C01953,28,402.9,One year,No,36.8,Card,0
+C01954,10,500.31,Month-to-month,No,51.2,E-wallet,0
+C01955,42,389.15,Two year,No,17.9,Debit order,0
+C01956,50,938.63,Month-to-month,No,38.4,E-wallet,1
+C01957,72,678.25,Month-to-month,Yes,38.9,Card,1
+C01958,56,656.28,Two year,No,46.7,Debit order,0
+C01959,31,1029.1,Month-to-month,No,30.0,Card,1
+C01960,20,433.77,One year,No,36.1,E-wallet,0
+C01961,46,425.55,Two year,No,34.8,Card,0
+C01962,42,751.11,Month-to-month,No,38.5,Debit order,1
+C01963,21,671.23,Month-to-month,Yes,44.7,Debit order,0
+C01964,31,538.33,Month-to-month,No,35.8,Debit order,0
+C01965,35,328.31,Month-to-month,No,39.0,E-wallet,1
+C01966,49,526.76,Two year,No,29.5,Card,0
+C01967,9,203.85,Month-to-month,Yes,29.6,Debit order,1
+C01968,53,762.31,Month-to-month,No,38.1,E-wallet,1
+C01969,12,728.68,Month-to-month,No,40.6,Card,1
+C01970,66,573.24,Two year,Yes,40.7,E-wallet,0
+C01971,60,439.38,Two year,Yes,60.9,Card,0
+C01972,4,533.29,One year,Yes,7.2,Debit order,0
+C01973,40,652.1,One year,No,47.9,Debit order,0
+C01974,38,741.58,Month-to-month,No,38.8,E-wallet,1
+C01975,56,603.84,Month-to-month,Yes,20.9,Card,0
+C01976,3,955.59,Month-to-month,Yes,54.1,E-wallet,1
+C01977,63,328.26,Two year,Yes,33.3,Card,0
+C01978,39,793.45,Month-to-month,Yes,44.1,E-wallet,1
+C01979,41,602.57,Month-to-month,Yes,65.9,Debit order,0
+C01980,25,687.13,Two year,Yes,21.8,E-wallet,0
+C01981,3,642.14,Two year,No,45.3,Debit order,0
+C01982,48,646.01,One year,No,38.5,Debit order,0
+C01983,68,310.6,Two year,Yes,22.1,Card,0
+C01984,20,572.44,Two year,No,43.2,Card,0
+C01985,19,828.94,Month-to-month,No,18.9,E-wallet,0
+C01986,57,633.0,One year,No,33.2,E-wallet,0
+C01987,42,346.87,Month-to-month,No,32.1,Debit order,0
+C01988,66,585.89,Two year,No,36.3,Card,0
+C01989,36,471.78,Two year,No,41.6,E-wallet,0
+C01990,1,630.78,Month-to-month,Yes,32.2,Debit order,1
+C01991,21,615.04,Month-to-month,No,6.5,Debit order,0
+C01992,55,739.16,One year,No,48.3,E-wallet,1
+C01993,71,831.39,One year,No,13.6,Debit order,1
+C01994,71,529.24,Two year,Yes,52.4,Card,0
+C01995,13,703.09,Month-to-month,Yes,2.0,Card,1
+C01996,23,581.04,One year,No,34.1,E-wallet,0
+C01997,12,746.47,One year,No,10.8,Debit order,0
+C01998,58,833.12,Two year,No,36.0,Debit order,0
+C01999,6,824.71,Month-to-month,No,46.7,Card,1
+C02000,57,714.34,Month-to-month,No,29.3,E-wallet,0
+C02001,68,529.54,Month-to-month,No,7.2,E-wallet,1
+C02002,18,441.29,Month-to-month,No,2.0,E-wallet,0
+C02003,9,568.38,Month-to-month,No,42.9,E-wallet,0
+C02004,69,285.15,Month-to-month,No,57.1,Card,0
+C02005,67,747.18,One year,No,29.0,E-wallet,0
+C02006,47,563.72,One year,Yes,21.3,Card,0
+C02007,16,671.35,One year,Yes,26.3,Card,1
+C02008,43,1106.03,One year,No,31.9,Debit order,1
+C02009,22,337.49,Month-to-month,No,21.2,Debit order,1
+C02010,37,729.66,Month-to-month,Yes,38.9,Debit order,0
+C02011,30,548.76,Month-to-month,Yes,53.5,Card,0
+C02012,57,624.98,Month-to-month,Yes,47.7,E-wallet,0
+C02013,58,594.05,Month-to-month,No,26.2,Card,1
+C02014,2,345.67,Month-to-month,No,45.4,Card,1
+C02015,67,450.26,Two year,No,46.4,Debit order,0
+C02016,14,259.64,Month-to-month,No,42.3,E-wallet,1
+C02017,47,586.13,Month-to-month,Yes,21.7,Debit order,1
+C02018,30,402.74,Two year,No,53.2,Debit order,0
+C02019,64,687.3,Two year,Yes,18.1,Card,0
+C02020,20,712.63,One year,Yes,28.1,Debit order,0
+C02021,71,742.01,One year,Yes,26.3,Debit order,0
+C02022,47,781.28,Month-to-month,No,39.7,E-wallet,0
+C02023,42,908.43,Month-to-month,No,15.7,Debit order,1
+C02024,42,732.51,Month-to-month,No,14.5,Debit order,0
+C02025,32,354.11,Month-to-month,No,40.0,E-wallet,1
+C02026,45,590.77,Two year,No,30.5,E-wallet,0
+C02027,54,572.56,Month-to-month,Yes,35.0,E-wallet,1
+C02028,8,630.82,Month-to-month,No,36.7,E-wallet,1
+C02029,60,916.53,Month-to-month,No,53.1,Debit order,1
+C02030,21,557.04,Month-to-month,No,28.3,Card,1
+C02031,46,777.75,Two year,Yes,36.7,Debit order,0
+C02032,61,681.56,Two year,Yes,39.2,E-wallet,0
+C02033,13,721.09,One year,No,21.4,Card,1
+C02034,31,779.86,Month-to-month,No,36.6,Card,0
+C02035,48,447.11,Two year,No,35.9,E-wallet,0
+C02036,42,395.77,One year,Yes,28.2,E-wallet,0
+C02037,34,803.76,One year,No,28.4,Card,0
+C02038,5,583.86,One year,No,21.1,E-wallet,0
+C02039,46,421.44,Two year,No,48.9,E-wallet,0
+C02040,34,826.32,Two year,Yes,43.6,Debit order,0
+C02041,44,689.48,Month-to-month,No,29.6,Card,0
+C02042,13,968.14,Month-to-month,No,15.5,E-wallet,1
+C02043,24,773.14,Month-to-month,Yes,14.5,Card,1
+C02044,10,374.72,Two year,No,34.2,Debit order,1
+C02045,48,746.89,Month-to-month,Yes,44.7,Debit order,0
+C02046,49,861.42,Month-to-month,No,37.6,E-wallet,0
+C02047,56,370.02,Two year,Yes,17.6,Debit order,0
+C02048,50,578.15,One year,Yes,46.1,Card,0
+C02049,8,867.33,One year,No,41.1,E-wallet,1
+C02050,15,914.21,Two year,Yes,47.8,Card,0
+C02051,43,982.26,Month-to-month,No,22.2,Debit order,1
+C02052,20,449.63,Month-to-month,No,21.8,Debit order,0
+C02053,23,721.71,Two year,Yes,53.0,Debit order,0
+C02054,7,593.41,Month-to-month,No,30.3,Card,1
+C02055,3,391.35,Month-to-month,No,21.8,Card,1
+C02056,64,402.57,Month-to-month,Yes,38.6,E-wallet,1
+C02057,57,727.76,Month-to-month,No,8.9,Card,1
+C02058,20,696.57,Two year,Yes,30.1,E-wallet,0
+C02059,2,530.37,Month-to-month,No,36.0,Card,1
+C02060,70,707.53,Month-to-month,No,56.3,E-wallet,0
+C02061,40,389.52,One year,Yes,22.5,Card,0
+C02062,17,794.54,Two year,Yes,34.4,E-wallet,0
+C02063,9,750.46,Two year,No,24.4,E-wallet,0
+C02064,34,490.79,Month-to-month,No,42.6,Card,1
+C02065,14,507.01,Month-to-month,No,25.0,Card,0
+C02066,16,702.37,Two year,No,53.6,Debit order,0
+C02067,60,645.96,Two year,Yes,34.1,Debit order,0
+C02068,39,739.35,Month-to-month,No,47.2,E-wallet,1
+C02069,44,733.66,Month-to-month,No,35.1,Card,1
+C02070,53,854.51,Two year,No,37.9,Card,0
+C02071,32,731.3,One year,Yes,25.0,Card,0
+C02072,31,489.78,One year,Yes,30.9,Debit order,0
+C02073,60,502.96,Month-to-month,Yes,31.9,Card,0
+C02074,12,372.58,Month-to-month,No,29.7,Card,0
+C02075,7,836.8,Month-to-month,Yes,37.4,Debit order,1
+C02076,62,779.19,Month-to-month,No,25.7,E-wallet,1
+C02077,17,545.42,One year,Yes,31.0,Debit order,0
+C02078,30,717.0,Two year,No,13.5,Debit order,0
+C02079,14,796.43,Month-to-month,No,45.5,Debit order,1
+C02080,21,594.17,Month-to-month,No,15.2,Card,0
+C02081,35,741.31,Month-to-month,No,14.4,Debit order,0
+C02082,29,396.05,Month-to-month,No,49.2,Card,1
+C02083,50,661.56,One year,No,31.6,E-wallet,0
+C02084,9,692.91,Month-to-month,Yes,33.5,Debit order,1
+C02085,16,809.16,One year,No,28.2,Debit order,0
+C02086,1,571.16,Two year,Yes,50.2,E-wallet,0
+C02087,19,607.38,One year,Yes,40.0,E-wallet,0
+C02088,16,281.14,Two year,Yes,42.1,Card,0
+C02089,24,782.56,Month-to-month,No,34.1,Debit order,1
+C02090,1,451.58,One year,No,39.1,Debit order,1
+C02091,41,643.35,One year,Yes,19.5,Debit order,0
+C02092,61,695.27,Two year,No,14.7,E-wallet,0
+C02093,55,717.16,Month-to-month,No,37.4,E-wallet,0
+C02094,61,679.16,Month-to-month,No,27.6,Debit order,0
+C02095,11,599.54,Two year,Yes,36.0,E-wallet,0
+C02096,25,949.85,One year,No,42.6,E-wallet,0
+C02097,71,566.5,Two year,Yes,39.1,E-wallet,0
+C02098,70,615.38,Month-to-month,Yes,54.5,Debit order,0
+C02099,4,477.65,Month-to-month,No,41.3,Card,1
+C02100,47,696.86,One year,Yes,28.2,Card,0
+C02101,54,563.12,One year,Yes,4.6,Card,1
+C02102,41,1127.24,Two year,No,42.3,Debit order,1
+C02103,62,924.75,Month-to-month,No,32.6,Card,1
+C02104,70,560.01,Month-to-month,No,22.7,Card,1
+C02105,19,985.66,Month-to-month,Yes,44.1,E-wallet,0
+C02106,21,714.33,Month-to-month,No,37.3,Debit order,0
+C02107,66,641.64,Month-to-month,No,44.7,Card,0
+C02108,2,1018.32,Month-to-month,No,36.2,Debit order,1
+C02109,53,752.52,One year,No,16.4,Card,0
+C02110,8,528.57,Two year,Yes,24.5,Card,0
+C02111,14,1016.13,Month-to-month,No,20.1,Debit order,1
+C02112,12,597.53,Month-to-month,Yes,41.2,Debit order,0
+C02113,72,650.36,One year,Yes,53.5,Debit order,0
+C02114,67,677.26,Month-to-month,No,25.0,Debit order,0
+C02115,8,447.05,Two year,Yes,49.4,Card,0
+C02116,5,843.47,One year,No,37.4,E-wallet,1
+C02117,5,556.74,Month-to-month,No,23.6,Card,1
+C02118,4,775.27,Month-to-month,Yes,35.9,Debit order,1
+C02119,69,303.54,Month-to-month,Yes,41.0,E-wallet,0
+C02120,48,685.64,Month-to-month,Yes,26.4,Card,0
+C02121,33,638.5,One year,Yes,43.7,E-wallet,0
+C02122,48,725.68,Month-to-month,Yes,32.3,E-wallet,1
+C02123,32,393.39,One year,No,23.5,Card,0
+C02124,45,776.36,Month-to-month,No,56.9,E-wallet,0
+C02125,71,637.25,Month-to-month,No,58.5,Debit order,0
+C02126,69,641.28,One year,Yes,40.8,E-wallet,0
+C02127,38,920.18,One year,Yes,43.2,E-wallet,0
+C02128,20,736.32,Month-to-month,No,22.0,E-wallet,0
+C02129,63,634.33,Two year,No,44.1,Card,0
+C02130,42,489.61,One year,No,43.3,Card,0
+C02131,17,565.98,Two year,No,32.6,Debit order,1
+C02132,70,511.13,One year,Yes,28.5,Card,0
+C02133,70,840.87,One year,No,14.0,Card,0
+C02134,66,619.22,One year,Yes,37.8,Debit order,0
+C02135,11,818.76,Two year,Yes,40.3,E-wallet,1
+C02136,4,597.83,One year,Yes,25.4,E-wallet,0
+C02137,34,744.66,Month-to-month,Yes,18.0,Debit order,1
+C02138,18,735.65,Two year,No,47.3,E-wallet,1
+C02139,7,962.87,One year,Yes,49.7,Debit order,1
+C02140,46,628.14,One year,No,50.0,Card,0
+C02141,6,920.38,One year,Yes,31.0,Debit order,0
+C02142,61,619.02,One year,No,43.2,E-wallet,0
+C02143,24,659.26,Month-to-month,No,39.5,E-wallet,1
+C02144,67,410.34,Month-to-month,Yes,14.9,Debit order,0
+C02145,15,517.86,Month-to-month,Yes,38.9,Card,0
+C02146,38,826.6,Month-to-month,Yes,44.1,Card,1
+C02147,26,719.14,Month-to-month,Yes,38.5,E-wallet,1
+C02148,49,713.05,Month-to-month,Yes,35.5,Debit order,0
+C02149,12,636.42,One year,Yes,48.9,Debit order,0
+C02150,39,385.28,Two year,No,40.3,E-wallet,0
+C02151,18,876.24,Two year,No,44.9,E-wallet,0
+C02152,18,657.85,Month-to-month,No,27.8,E-wallet,0
+C02153,72,925.55,Month-to-month,No,52.9,Card,1
+C02154,70,523.13,One year,No,33.0,Card,0
+C02155,69,763.11,Month-to-month,Yes,13.8,Card,1
+C02156,20,683.41,One year,No,39.8,E-wallet,1
+C02157,52,883.37,Month-to-month,No,37.7,Card,0
+C02158,13,230.73,One year,Yes,43.4,Card,0
+C02159,27,776.64,Month-to-month,No,24.9,Debit order,0
+C02160,58,600.02,Month-to-month,Yes,36.3,E-wallet,0
+C02161,72,606.83,Month-to-month,No,29.9,Debit order,0
+C02162,68,356.16,Two year,Yes,7.7,E-wallet,0
+C02163,33,505.0,Two year,Yes,4.8,Card,0
+C02164,23,829.88,One year,No,27.0,E-wallet,0
+C02165,39,908.25,One year,No,48.0,Card,0
+C02166,32,711.06,Month-to-month,Yes,52.8,Card,0
+C02167,58,514.05,Month-to-month,Yes,42.5,Debit order,0
+C02168,20,641.72,Two year,No,42.6,Card,1
+C02169,44,692.07,One year,No,53.0,Card,0
+C02170,43,536.56,Month-to-month,Yes,28.3,E-wallet,0
+C02171,24,722.59,One year,No,40.2,E-wallet,1
+C02172,53,734.94,Month-to-month,Yes,39.4,E-wallet,1
+C02173,32,694.0,One year,Yes,39.6,Card,1
+C02174,70,586.19,Two year,Yes,36.2,E-wallet,0
+C02175,38,806.52,Two year,No,27.3,E-wallet,0
+C02176,50,548.02,Two year,No,32.0,Card,0
+C02177,36,660.81,Month-to-month,No,21.6,Card,1
+C02178,23,502.75,Month-to-month,No,34.0,Debit order,0
+C02179,44,857.61,Two year,No,44.7,E-wallet,1
+C02180,14,735.23,Month-to-month,No,23.9,E-wallet,1
+C02181,57,398.54,Month-to-month,No,43.8,Card,1
+C02182,71,674.57,Two year,Yes,36.0,Card,0
+C02183,35,264.82,One year,No,40.7,E-wallet,0
+C02184,26,923.17,One year,Yes,43.9,Card,0
+C02185,26,676.46,Two year,No,34.4,Card,0
+C02186,40,939.36,Month-to-month,Yes,50.7,Debit order,0
+C02187,57,925.8,Month-to-month,Yes,37.3,Card,1
+C02188,40,542.36,One year,Yes,28.1,Card,0
+C02189,45,747.3,Month-to-month,Yes,55.1,E-wallet,1
+C02190,18,708.2,Two year,No,22.2,Card,0
+C02191,31,482.34,Month-to-month,No,35.0,E-wallet,0
+C02192,57,580.76,Month-to-month,No,41.8,Card,1
+C02193,21,771.75,One year,No,29.0,Card,1
+C02194,25,582.85,Month-to-month,No,25.4,Debit order,1
+C02195,2,662.12,Two year,Yes,39.5,Card,0
+C02196,65,411.98,Month-to-month,Yes,29.9,E-wallet,1
+C02197,49,822.81,Two year,Yes,49.1,E-wallet,0
+C02198,9,824.56,One year,No,46.4,E-wallet,1
+C02199,41,370.7,Month-to-month,No,43.7,Card,0
+C02200,70,719.15,Month-to-month,No,14.8,E-wallet,1
+C02201,31,528.27,One year,Yes,44.2,E-wallet,0
+C02202,24,693.64,Month-to-month,No,38.7,E-wallet,1
+C02203,15,470.98,One year,No,42.9,E-wallet,0
+C02204,12,804.0,Month-to-month,No,47.2,Debit order,0
+C02205,41,659.23,Month-to-month,No,31.8,E-wallet,0
+C02206,39,935.1,Month-to-month,No,33.0,Debit order,1
+C02207,6,604.97,Two year,No,14.7,Debit order,1
+C02208,45,670.9,One year,No,36.2,Card,0
+C02209,54,649.31,Two year,No,45.6,Debit order,0
+C02210,43,627.31,Month-to-month,No,46.8,E-wallet,0
+C02211,6,1117.58,Month-to-month,No,46.9,Debit order,1
+C02212,24,467.89,Month-to-month,No,40.2,E-wallet,1
+C02213,15,625.04,Month-to-month,No,40.3,Debit order,1
+C02214,1,588.52,Month-to-month,No,46.8,Debit order,1
+C02215,31,726.78,Two year,No,35.6,E-wallet,0
+C02216,20,1031.67,One year,No,47.4,Card,1
+C02217,16,716.02,Month-to-month,No,35.9,Debit order,1
+C02218,17,989.76,One year,Yes,29.1,E-wallet,1
+C02219,16,844.59,One year,Yes,16.9,Card,1
+C02220,21,507.31,Two year,No,30.9,Debit order,0
+C02221,52,932.84,Month-to-month,No,31.9,Debit order,0
+C02222,32,567.3,One year,Yes,17.2,E-wallet,1
+C02223,37,465.18,One year,Yes,40.5,E-wallet,0
+C02224,66,985.32,Month-to-month,No,27.1,E-wallet,0
+C02225,16,652.6,One year,No,23.1,Debit order,0
+C02226,61,677.19,Two year,No,41.7,E-wallet,0
+C02227,39,769.19,One year,No,43.4,E-wallet,0
+C02228,43,719.85,One year,No,45.2,E-wallet,0
+C02229,70,626.84,Two year,Yes,44.8,E-wallet,0
+C02230,72,331.65,One year,No,35.4,Debit order,0
+C02231,38,561.35,Month-to-month,Yes,23.4,E-wallet,1
+C02232,40,647.77,Month-to-month,Yes,16.1,Debit order,1
+C02233,2,754.05,One year,Yes,47.1,Debit order,0
+C02234,47,575.39,Two year,No,51.5,Debit order,0
+C02235,48,540.84,Month-to-month,Yes,30.3,Card,1
+C02236,11,806.18,Month-to-month,No,40.0,Debit order,0
+C02237,25,447.27,Month-to-month,Yes,28.0,Card,1
+C02238,30,1103.03,Two year,Yes,36.2,Card,0
+C02239,10,539.5,Month-to-month,Yes,5.4,Card,0
+C02240,34,459.57,Two year,No,46.6,Debit order,0
+C02241,25,459.24,Month-to-month,No,68.4,E-wallet,0
+C02242,28,788.79,Month-to-month,No,47.1,E-wallet,0
+C02243,3,478.84,One year,No,26.5,E-wallet,1
+C02244,7,698.54,Month-to-month,Yes,36.4,Card,1
+C02245,34,379.3,Month-to-month,Yes,59.3,E-wallet,0
+C02246,17,606.4,Month-to-month,Yes,27.0,E-wallet,1
+C02247,12,581.64,Month-to-month,Yes,42.0,E-wallet,1
+C02248,37,597.96,Two year,No,19.2,Debit order,0
+C02249,19,527.71,Month-to-month,No,24.3,Debit order,0
+C02250,59,475.56,One year,No,22.1,E-wallet,0
+C02251,67,590.35,Month-to-month,No,47.0,Debit order,0
+C02252,67,452.81,Month-to-month,No,23.3,Card,1
+C02253,60,1029.57,Two year,Yes,39.4,Debit order,1
+C02254,61,637.61,Month-to-month,Yes,32.5,E-wallet,0
+C02255,71,860.66,Month-to-month,No,39.7,E-wallet,0
+C02256,11,759.16,One year,Yes,41.7,E-wallet,0
+C02257,53,381.58,Two year,Yes,9.6,E-wallet,0
+C02258,58,792.47,Month-to-month,No,41.5,E-wallet,0
+C02259,30,798.32,Two year,No,37.4,Card,0
+C02260,63,310.53,Month-to-month,No,34.7,Card,1
+C02261,47,560.66,Month-to-month,No,22.8,Debit order,0
+C02262,22,409.89,One year,Yes,31.7,Card,1
+C02263,64,881.85,Month-to-month,Yes,45.4,Debit order,0
+C02264,34,639.38,Month-to-month,No,36.9,Debit order,1
+C02265,36,637.81,One year,Yes,35.9,Debit order,0
+C02266,53,826.35,One year,No,35.1,Card,0
+C02267,44,540.26,Month-to-month,No,31.3,Debit order,0
+C02268,48,631.3,Month-to-month,No,38.1,E-wallet,1
+C02269,4,694.63,One year,Yes,31.0,Card,0
+C02270,32,572.51,Two year,No,31.3,E-wallet,0
+C02271,30,642.98,Month-to-month,Yes,52.0,Debit order,0
+C02272,55,632.04,Two year,No,26.8,Card,0
+C02273,68,489.6,Month-to-month,No,22.4,Card,0
+C02274,68,760.37,One year,No,4.3,Card,0
+C02275,58,874.84,One year,No,44.5,Debit order,0
+C02276,61,187.94,Month-to-month,No,39.0,Debit order,0
+C02277,1,561.07,Month-to-month,No,21.5,Card,0
+C02278,23,535.85,One year,Yes,45.6,Card,0
+C02279,69,413.63,Month-to-month,Yes,48.8,Card,0
+C02280,46,738.58,Month-to-month,No,34.7,Debit order,0
+C02281,68,662.85,Month-to-month,No,42.3,Debit order,1
+C02282,35,920.08,Two year,Yes,8.9,E-wallet,0
+C02283,51,528.47,Month-to-month,Yes,26.6,E-wallet,1
+C02284,26,814.79,One year,Yes,42.0,E-wallet,0
+C02285,57,684.43,Month-to-month,No,22.7,E-wallet,1
+C02286,29,618.58,Month-to-month,No,37.7,Card,1
+C02287,39,766.69,One year,Yes,30.9,E-wallet,1
+C02288,8,599.91,Month-to-month,Yes,54.2,E-wallet,0
+C02289,58,556.3,Month-to-month,Yes,29.2,Card,0
+C02290,38,440.9,One year,Yes,36.6,Card,0
+C02291,4,784.08,Month-to-month,Yes,42.7,Debit order,0
+C02292,28,719.87,One year,No,35.3,Card,0
+C02293,5,1269.58,One year,Yes,33.2,E-wallet,0
+C02294,69,631.81,Month-to-month,No,34.6,E-wallet,1
+C02295,64,488.8,Month-to-month,No,20.4,Card,0
+C02296,5,876.71,One year,No,39.0,E-wallet,1
+C02297,28,507.42,One year,Yes,28.7,Card,0
+C02298,62,437.11,Month-to-month,No,27.5,Debit order,0
+C02299,13,717.88,One year,Yes,37.4,E-wallet,0
+C02300,40,830.08,Month-to-month,Yes,28.6,Debit order,1
+C02301,27,481.83,Month-to-month,No,28.6,Card,1
+C02302,56,671.52,Month-to-month,Yes,33.9,Debit order,0
+C02303,9,687.74,Month-to-month,Yes,3.3,Debit order,0
+C02304,53,466.5,Month-to-month,Yes,48.8,Debit order,0
+C02305,23,798.55,Month-to-month,Yes,37.1,E-wallet,1
+C02306,42,324.07,One year,No,39.9,Card,0
+C02307,40,716.9,Month-to-month,No,25.8,E-wallet,0
+C02308,37,527.35,Month-to-month,Yes,28.2,E-wallet,0
+C02309,28,251.59,Two year,Yes,31.3,Debit order,0
+C02310,19,831.44,Month-to-month,Yes,40.3,Card,1
+C02311,67,655.62,Month-to-month,No,14.9,Card,0
+C02312,58,705.7,Month-to-month,No,48.1,Card,1
+C02313,59,883.96,Month-to-month,No,36.5,Card,1
+C02314,45,251.2,Month-to-month,Yes,15.3,Card,0
+C02315,45,703.94,Two year,Yes,45.5,E-wallet,1
+C02316,52,825.44,One year,No,45.1,Debit order,0
+C02317,41,841.22,One year,No,27.1,Debit order,0
+C02318,24,988.47,One year,Yes,32.0,Debit order,1
+C02319,28,208.0,Month-to-month,Yes,19.2,Card,1
+C02320,72,801.72,Month-to-month,No,26.5,Card,0
+C02321,62,345.2,Two year,No,45.0,E-wallet,1
+C02322,60,961.41,One year,No,44.5,E-wallet,0
+C02323,23,650.12,Month-to-month,No,24.9,E-wallet,1
+C02324,62,662.85,Month-to-month,No,24.8,E-wallet,0
+C02325,42,817.53,Two year,Yes,26.9,Debit order,0
+C02326,34,807.94,One year,Yes,25.1,E-wallet,0
+C02327,5,853.47,Month-to-month,Yes,41.8,E-wallet,0
+C02328,53,932.91,Month-to-month,No,36.9,E-wallet,0
+C02329,18,674.37,One year,Yes,44.1,E-wallet,0
+C02330,12,727.46,Month-to-month,Yes,27.1,Debit order,0
+C02331,14,680.27,One year,No,34.8,Card,0
+C02332,27,735.64,One year,Yes,45.7,Debit order,0
+C02333,63,853.47,Month-to-month,Yes,29.0,Debit order,0
+C02334,71,750.95,Two year,Yes,28.0,Debit order,0
+C02335,72,638.17,Month-to-month,No,48.4,Card,0
+C02336,32,609.17,One year,Yes,45.5,Debit order,1
+C02337,36,547.66,Month-to-month,No,26.8,Card,0
+C02338,13,703.27,One year,No,21.3,Debit order,1
+C02339,53,561.35,One year,No,39.0,Debit order,0
+C02340,42,527.96,Month-to-month,Yes,28.3,Card,1
+C02341,30,762.76,One year,Yes,25.3,E-wallet,0
+C02342,55,717.03,One year,No,44.2,Debit order,0
+C02343,63,322.84,Two year,No,36.1,Debit order,0
+C02344,28,466.91,Month-to-month,Yes,20.7,Card,0
+C02345,38,827.96,Month-to-month,No,44.4,Debit order,0
+C02346,16,541.73,Month-to-month,No,34.7,Debit order,1
+C02347,15,793.64,Two year,No,27.0,E-wallet,1
+C02348,49,791.77,One year,No,31.1,Card,0
+C02349,54,688.55,Month-to-month,No,27.9,Card,0
+C02350,49,780.1,Month-to-month,Yes,52.4,Card,1
+C02351,4,618.01,Month-to-month,Yes,37.8,Debit order,0
+C02352,70,475.3,Month-to-month,Yes,6.1,Card,0
+C02353,59,609.06,Month-to-month,No,36.3,Debit order,0
+C02354,65,740.33,One year,Yes,41.4,Debit order,0
+C02355,22,678.13,One year,No,35.3,Debit order,1
+C02356,64,913.96,Two year,No,15.8,E-wallet,0
+C02357,3,177.51,One year,No,40.4,Debit order,1
+C02358,1,722.61,Month-to-month,No,37.6,E-wallet,0
+C02359,7,634.14,One year,Yes,48.6,E-wallet,0
+C02360,2,690.23,Month-to-month,No,25.4,Debit order,0
+C02361,27,553.33,Month-to-month,Yes,3.3,Debit order,1
+C02362,36,504.76,Two year,Yes,40.2,Debit order,0
+C02363,33,633.28,Month-to-month,No,11.1,Card,1
+C02364,41,496.13,Month-to-month,No,46.9,Debit order,0
+C02365,50,926.02,Month-to-month,No,25.2,E-wallet,0
+C02366,24,472.94,Month-to-month,Yes,48.8,Debit order,0
+C02367,53,552.45,Month-to-month,No,30.4,Debit order,0
+C02368,39,840.43,Two year,Yes,40.8,E-wallet,0
+C02369,62,621.54,One year,No,15.4,E-wallet,0
+C02370,67,821.98,One year,Yes,43.1,E-wallet,0
+C02371,12,481.17,One year,No,14.7,Card,0
+C02372,50,642.51,Month-to-month,Yes,29.4,Card,1
+C02373,57,720.31,Month-to-month,No,37.0,Debit order,0
+C02374,72,329.83,Two year,Yes,45.6,Card,0
+C02375,34,525.21,Month-to-month,Yes,49.3,E-wallet,1
+C02376,41,932.53,Month-to-month,Yes,26.2,Debit order,0
+C02377,66,270.26,One year,No,33.2,Card,0
+C02378,4,388.15,Two year,Yes,50.4,Debit order,0
+C02379,53,652.84,Two year,Yes,22.9,Card,0
+C02380,50,639.2,Two year,Yes,48.5,E-wallet,0
+C02381,14,569.33,One year,Yes,20.2,Card,0
+C02382,48,668.71,Month-to-month,No,32.2,Card,0
+C02383,14,771.06,One year,Yes,27.6,E-wallet,1
+C02384,61,806.62,Month-to-month,No,42.7,Debit order,1
+C02385,30,683.65,Month-to-month,No,36.5,E-wallet,1
+C02386,63,546.99,Month-to-month,No,25.1,E-wallet,0
+C02387,58,528.34,Month-to-month,No,24.8,Debit order,1
+C02388,59,367.97,Month-to-month,No,25.4,Card,0
+C02389,41,702.05,One year,No,39.9,Card,1
+C02390,53,750.95,Two year,Yes,39.5,Debit order,0
+C02391,49,719.15,Two year,No,16.7,Card,0
+C02392,42,542.1,Month-to-month,Yes,48.9,Card,0
+C02393,32,551.42,One year,Yes,51.2,Card,0
+C02394,66,766.67,Month-to-month,Yes,32.2,Debit order,0
+C02395,27,765.97,Month-to-month,No,38.7,E-wallet,0
+C02396,56,488.86,Month-to-month,No,43.8,Debit order,1
+C02397,32,534.07,One year,No,13.1,Card,1
+C02398,18,715.73,Month-to-month,Yes,68.3,Debit order,1
+C02399,60,798.81,Month-to-month,No,26.9,Debit order,1
+C02400,41,336.49,One year,Yes,27.3,E-wallet,0
+C02401,55,403.61,One year,Yes,48.3,E-wallet,0
+C02402,4,936.57,Month-to-month,Yes,26.3,E-wallet,0
+C02403,20,538.15,Month-to-month,Yes,51.3,E-wallet,1
+C02404,48,743.68,Month-to-month,No,14.3,E-wallet,0
+C02405,51,204.93,One year,No,49.2,Card,0
+C02406,28,413.1,Two year,Yes,21.4,E-wallet,0
+C02407,45,661.19,Month-to-month,Yes,44.8,Card,1
+C02408,27,1037.23,Two year,No,27.1,Card,0
+C02409,23,546.38,Month-to-month,No,36.4,E-wallet,1
+C02410,37,391.95,Month-to-month,Yes,46.6,Debit order,0
+C02411,50,312.48,Month-to-month,No,48.6,E-wallet,1
+C02412,38,459.97,One year,No,34.4,E-wallet,0
+C02413,32,794.61,Two year,Yes,25.6,Card,0
+C02414,15,933.12,Month-to-month,Yes,20.4,Debit order,0
+C02415,53,805.69,Month-to-month,No,29.6,Debit order,1
+C02416,45,402.77,Month-to-month,Yes,22.1,E-wallet,0
+C02417,63,614.5,Month-to-month,No,24.4,Debit order,0
+C02418,33,352.09,Two year,Yes,32.9,Card,0
+C02419,57,705.01,One year,No,32.4,Debit order,0
+C02420,11,484.08,Two year,No,45.7,Debit order,0
+C02421,6,576.57,One year,Yes,25.7,Card,0
+C02422,35,687.03,Month-to-month,No,47.3,Card,1
+C02423,9,859.02,Month-to-month,No,25.6,E-wallet,1
+C02424,18,370.79,Month-to-month,No,42.9,E-wallet,0
+C02425,21,590.06,Month-to-month,Yes,47.6,Card,0
+C02426,70,573.45,One year,Yes,30.1,Card,0
+C02427,27,854.53,Month-to-month,No,12.4,Card,0
+C02428,23,534.09,Two year,No,48.1,Card,0
+C02429,35,723.08,One year,Yes,50.4,Debit order,0
+C02430,30,711.6,Month-to-month,Yes,30.3,E-wallet,0
+C02431,41,738.27,Month-to-month,No,36.6,Card,1
+C02432,50,694.12,Two year,No,24.8,E-wallet,1
+C02433,8,669.39,Month-to-month,No,53.2,Card,0
+C02434,18,652.97,Two year,No,42.2,Card,1
+C02435,4,578.54,Month-to-month,Yes,32.5,Debit order,0
+C02436,45,843.42,Month-to-month,No,2.0,Card,1
+C02437,54,397.15,Two year,No,31.7,Debit order,0
+C02438,36,776.78,Month-to-month,Yes,34.3,Debit order,1
+C02439,62,201.27,Two year,Yes,42.8,Debit order,0
+C02440,27,585.33,Month-to-month,No,48.7,E-wallet,0
+C02441,3,499.75,One year,No,46.6,Card,1
+C02442,66,818.05,Month-to-month,Yes,38.2,Card,0
+C02443,64,698.05,Month-to-month,No,36.8,Debit order,0
+C02444,71,374.05,Two year,No,29.4,Debit order,0
+C02445,65,662.42,One year,Yes,41.0,Debit order,1
+C02446,19,493.26,Month-to-month,Yes,48.6,E-wallet,1
+C02447,36,238.24,Month-to-month,No,50.5,Debit order,1
+C02448,56,610.88,One year,No,24.7,Debit order,0
+C02449,14,387.86,One year,No,29.9,Card,0
+C02450,46,530.04,Two year,Yes,49.1,Debit order,0
+C02451,29,644.05,Month-to-month,Yes,36.2,E-wallet,0
+C02452,52,684.02,Month-to-month,No,16.4,E-wallet,1
+C02453,19,669.61,One year,No,47.3,E-wallet,0
+C02454,71,910.59,One year,No,44.8,Card,0
+C02455,10,898.56,Month-to-month,No,33.3,E-wallet,1
+C02456,9,700.11,Month-to-month,Yes,21.9,Debit order,1
+C02457,58,670.2,Month-to-month,No,32.8,Debit order,0
+C02458,4,522.01,One year,No,28.4,Card,0
+C02459,18,713.21,Month-to-month,Yes,31.3,E-wallet,1
+C02460,47,709.26,Month-to-month,Yes,43.6,Card,0
+C02461,12,662.73,Month-to-month,Yes,32.9,Debit order,1
+C02462,31,710.94,Month-to-month,No,53.8,E-wallet,0
+C02463,5,582.81,Month-to-month,Yes,38.2,Card,1
+C02464,37,359.06,One year,No,17.5,Card,1
+C02465,12,765.99,Month-to-month,Yes,27.1,Debit order,0
+C02466,9,812.5,Month-to-month,Yes,5.3,Debit order,0
+C02467,38,431.15,Month-to-month,Yes,16.9,Debit order,1
+C02468,18,534.98,Month-to-month,Yes,46.1,Card,0
+C02469,25,1005.27,Month-to-month,No,57.6,Debit order,0
+C02470,54,592.17,Two year,Yes,35.0,E-wallet,0
+C02471,37,543.62,Month-to-month,Yes,20.7,Debit order,0
+C02472,44,433.29,Month-to-month,Yes,22.1,Debit order,0
+C02473,19,497.59,One year,Yes,37.3,Debit order,1
+C02474,29,296.1,One year,Yes,31.6,Card,1
+C02475,14,716.82,Month-to-month,No,45.6,Debit order,0
+C02476,24,555.51,One year,Yes,16.6,E-wallet,0
+C02477,49,809.42,Month-to-month,No,48.2,Card,1
+C02478,44,315.49,Month-to-month,Yes,42.7,Debit order,1
+C02479,11,621.39,One year,Yes,35.5,E-wallet,1
+C02480,10,652.51,Two year,Yes,56.0,Card,0
+C02481,60,925.87,Month-to-month,Yes,56.2,E-wallet,0
+C02482,4,571.59,Month-to-month,No,19.8,E-wallet,0
+C02483,24,638.69,One year,Yes,47.0,E-wallet,0
+C02484,24,727.03,One year,No,38.9,E-wallet,1
+C02485,25,564.65,Month-to-month,No,48.7,Debit order,0
+C02486,69,354.29,Month-to-month,No,46.9,Debit order,1
+C02487,30,838.25,Month-to-month,No,42.9,Debit order,0
+C02488,67,912.13,Month-to-month,Yes,32.3,E-wallet,0
+C02489,48,178.82,One year,Yes,25.7,Debit order,0
+C02490,31,1156.26,Two year,Yes,25.5,Debit order,0
+C02491,1,753.68,Month-to-month,Yes,28.6,Card,0
+C02492,62,467.15,Two year,Yes,24.8,E-wallet,0
+C02493,26,481.39,One year,Yes,31.8,E-wallet,0
+C02494,19,462.16,Two year,No,30.6,Debit order,1
+C02495,54,497.31,One year,No,45.6,Debit order,0
+C02496,67,422.99,Month-to-month,No,40.7,Debit order,0
+C02497,20,418.84,Two year,No,26.5,Debit order,0
+C02498,68,973.76,Month-to-month,No,13.4,E-wallet,0
+C02499,12,670.18,Month-to-month,No,25.4,Debit order,1
+C02500,55,699.61,Month-to-month,Yes,46.8,Card,0
+C02501,61,693.33,Two year,Yes,32.6,Debit order,0
+C02502,31,952.65,Month-to-month,No,28.6,Debit order,1
+C02503,62,1030.65,Two year,No,30.0,E-wallet,0
+C02504,60,590.18,Month-to-month,No,27.4,Debit order,0
+C02505,45,462.43,Month-to-month,No,37.0,Card,1
+C02506,24,773.55,Month-to-month,No,17.1,E-wallet,0
+C02507,49,551.19,Month-to-month,Yes,45.1,E-wallet,0
+C02508,37,506.03,Month-to-month,No,22.6,Card,1
+C02509,67,688.93,One year,Yes,49.7,Debit order,0
+C02510,33,451.3,One year,Yes,45.7,E-wallet,0
+C02511,66,705.45,Month-to-month,Yes,18.0,Card,0
+C02512,48,750.67,One year,No,38.5,E-wallet,0
+C02513,57,685.83,Month-to-month,Yes,34.6,Debit order,0
+C02514,45,860.2,Month-to-month,Yes,46.5,Card,0
+C02515,34,525.26,Two year,No,11.4,E-wallet,0
+C02516,8,317.59,One year,Yes,29.7,Debit order,1
+C02517,6,571.07,Two year,No,19.6,E-wallet,0
+C02518,17,858.08,One year,Yes,33.8,Card,0
+C02519,14,703.08,Month-to-month,No,41.8,Debit order,1
+C02520,5,469.86,Month-to-month,Yes,42.4,E-wallet,0
+C02521,49,552.32,Month-to-month,Yes,26.8,Debit order,0
+C02522,46,340.78,Month-to-month,No,36.3,Card,0
+C02523,72,841.73,One year,Yes,19.6,Card,0
+C02524,55,684.3,Month-to-month,No,31.4,Debit order,0
+C02525,23,812.8,Two year,Yes,42.7,Debit order,1
+C02526,53,837.56,Month-to-month,Yes,48.0,Card,0
+C02527,57,654.67,One year,Yes,45.8,E-wallet,0
+C02528,1,348.1,Month-to-month,No,50.3,Debit order,1
+C02529,71,637.2,One year,Yes,25.9,E-wallet,0
+C02530,55,609.83,Month-to-month,Yes,14.6,Debit order,0
+C02531,25,600.92,Month-to-month,No,15.4,Card,1
+C02532,30,585.45,Month-to-month,No,40.8,E-wallet,1
+C02533,23,470.5,Month-to-month,No,27.6,Card,0
+C02534,30,630.1,One year,No,48.8,Debit order,0
+C02535,66,744.23,Two year,Yes,29.0,E-wallet,0
+C02536,61,513.49,Two year,Yes,29.3,Debit order,0
+C02537,21,795.68,One year,Yes,50.1,Card,1
+C02538,36,565.01,Month-to-month,No,22.5,E-wallet,1
+C02539,7,1040.94,Month-to-month,No,35.9,Card,1
+C02540,18,535.83,One year,Yes,40.3,Debit order,1
+C02541,66,804.42,Month-to-month,Yes,25.1,Debit order,0
+C02542,38,755.26,Month-to-month,No,31.1,Debit order,1
+C02543,51,739.58,Month-to-month,No,41.8,E-wallet,0
+C02544,2,416.71,Month-to-month,No,17.5,Debit order,0
+C02545,26,917.82,Month-to-month,No,30.8,Card,1
+C02546,54,800.04,Month-to-month,Yes,48.9,E-wallet,0
+C02547,54,701.11,Two year,No,29.0,E-wallet,0
+C02548,44,702.85,Month-to-month,Yes,46.2,E-wallet,0
+C02549,17,899.55,Month-to-month,No,24.3,E-wallet,0
+C02550,63,603.23,Month-to-month,No,16.4,Card,0
+C02551,1,629.76,Month-to-month,No,42.7,E-wallet,0
+C02552,44,634.15,One year,Yes,39.1,E-wallet,0
+C02553,29,795.32,Month-to-month,No,24.1,Card,1
+C02554,43,772.21,Month-to-month,Yes,19.2,Debit order,0
+C02555,57,822.62,Month-to-month,No,30.5,E-wallet,0
+C02556,43,1103.73,Month-to-month,No,45.9,Debit order,1
+C02557,19,802.37,Month-to-month,No,47.6,Debit order,0
+C02558,62,538.09,Two year,No,36.6,Card,0
+C02559,61,596.77,One year,Yes,34.2,Debit order,0
+C02560,54,687.84,One year,No,28.5,Debit order,1
+C02561,15,810.46,Two year,Yes,10.4,Debit order,0
+C02562,14,694.44,Month-to-month,Yes,11.0,Debit order,0
+C02563,37,428.3,Two year,No,38.3,E-wallet,0
+C02564,17,926.95,Month-to-month,Yes,29.5,Card,0
+C02565,28,694.4,Month-to-month,Yes,30.0,E-wallet,1
+C02566,36,695.34,Month-to-month,No,34.5,Debit order,1
+C02567,34,521.7,Month-to-month,Yes,30.6,Card,1
+C02568,67,386.61,Two year,No,2.0,Debit order,0
+C02569,26,735.6,One year,No,27.7,Debit order,1
+C02570,20,815.1,Month-to-month,Yes,35.0,Debit order,1
+C02571,47,716.09,One year,Yes,49.9,Card,0
+C02572,66,557.26,One year,Yes,14.3,Card,0
+C02573,19,496.62,Two year,No,33.3,Card,0
+C02574,70,441.9,Month-to-month,No,38.9,Card,0
+C02575,61,745.03,One year,No,38.1,E-wallet,0
+C02576,11,818.19,One year,No,34.4,Card,1
+C02577,5,626.97,Month-to-month,No,26.2,E-wallet,1
+C02578,33,705.04,Month-to-month,Yes,42.8,Debit order,1
+C02579,17,607.2,Two year,Yes,43.6,Card,0
+C02580,15,638.75,Month-to-month,Yes,24.2,Debit order,1
+C02581,36,708.85,Month-to-month,Yes,50.7,Debit order,1
+C02582,34,817.51,One year,Yes,40.4,E-wallet,0
+C02583,22,551.91,Month-to-month,No,40.3,Debit order,0
+C02584,49,455.8,One year,Yes,12.7,Card,0
+C02585,52,548.52,Two year,No,33.1,Debit order,0
+C02586,19,744.44,Two year,Yes,31.6,Debit order,0
+C02587,1,818.76,One year,No,38.0,Card,1
+C02588,40,712.28,Month-to-month,Yes,60.9,Card,0
+C02589,32,637.89,Month-to-month,Yes,42.9,Debit order,0
+C02590,11,712.96,Two year,Yes,41.2,Card,0
+C02591,14,575.22,Month-to-month,No,36.6,Debit order,1
+C02592,56,516.9,One year,Yes,8.0,E-wallet,0
+C02593,60,629.93,Month-to-month,Yes,33.4,Card,1
+C02594,24,571.75,Month-to-month,Yes,12.8,Debit order,1
+C02595,49,653.97,Two year,Yes,41.2,Card,0
+C02596,67,731.74,One year,No,41.8,Card,1
+C02597,5,821.13,Month-to-month,Yes,28.8,Debit order,1
+C02598,61,581.94,Month-to-month,Yes,29.4,Debit order,0
+C02599,35,718.19,One year,No,2.0,E-wallet,0
+C02600,48,843.58,One year,Yes,31.2,Card,0
+C02601,24,734.16,One year,Yes,17.4,Card,1
+C02602,72,1045.76,Month-to-month,Yes,33.0,Card,0
+C02603,58,569.81,Month-to-month,No,52.7,Card,0
+C02604,1,474.02,Month-to-month,Yes,55.4,Card,0
+C02605,16,508.89,Month-to-month,No,26.4,Card,0
+C02606,26,506.39,Month-to-month,No,10.7,Debit order,0
+C02607,54,536.78,One year,Yes,42.6,Card,0
+C02608,57,779.37,Month-to-month,No,40.9,Debit order,1
+C02609,4,658.05,One year,No,36.5,E-wallet,1
+C02610,49,615.64,Month-to-month,Yes,53.0,Debit order,0
+C02611,27,335.6,Month-to-month,No,34.0,Card,1
+C02612,59,687.42,One year,Yes,2.0,E-wallet,0
+C02613,20,689.55,Month-to-month,Yes,27.9,Debit order,0
+C02614,36,380.47,Month-to-month,Yes,46.3,E-wallet,1
+C02615,59,685.38,One year,Yes,29.5,E-wallet,0
+C02616,47,580.43,Month-to-month,No,58.1,Debit order,0
+C02617,39,691.2,Two year,No,32.5,Card,0
+C02618,64,828.49,Two year,No,29.8,Debit order,0
+C02619,60,509.11,Month-to-month,Yes,39.5,E-wallet,0
+C02620,40,604.58,Two year,No,45.8,Debit order,0
+C02621,13,468.13,Month-to-month,No,40.7,Card,1
+C02622,22,721.97,One year,Yes,36.7,Debit order,1
+C02623,22,560.77,Two year,No,17.2,Card,0
+C02624,39,893.74,Month-to-month,No,38.1,E-wallet,0
+C02625,10,385.69,Two year,No,42.3,Card,0
+C02626,63,594.49,One year,No,62.2,Debit order,0
+C02627,63,708.37,Month-to-month,Yes,46.2,Card,0
+C02628,37,917.81,One year,No,32.4,Debit order,0
+C02629,17,699.98,One year,No,27.8,E-wallet,1
+C02630,33,671.17,Month-to-month,No,26.3,Debit order,0
+C02631,70,561.67,One year,Yes,29.3,Debit order,0
+C02632,53,516.39,Month-to-month,Yes,20.9,Debit order,0
+C02633,59,558.35,One year,Yes,30.3,Debit order,0
+C02634,46,746.78,One year,Yes,43.1,Debit order,0
+C02635,39,793.02,Month-to-month,No,29.1,E-wallet,1
+C02636,18,914.41,Month-to-month,No,33.8,Card,1
+C02637,45,476.85,Month-to-month,No,39.1,E-wallet,1
+C02638,24,605.79,One year,No,45.3,Debit order,1
+C02639,61,513.31,Month-to-month,Yes,55.8,E-wallet,0
+C02640,13,781.84,Month-to-month,Yes,37.5,Card,0
+C02641,42,549.77,Two year,Yes,46.0,Card,1
+C02642,52,453.78,Month-to-month,No,52.1,E-wallet,1
+C02643,29,639.51,Month-to-month,Yes,24.1,Debit order,0
+C02644,25,766.9,Two year,No,26.6,E-wallet,0
+C02645,10,589.14,One year,No,25.0,Debit order,0
+C02646,58,442.15,One year,No,22.7,Debit order,0
+C02647,10,493.53,One year,Yes,32.4,Debit order,0
+C02648,8,792.31,Month-to-month,No,27.6,Card,1
+C02649,63,883.84,One year,No,22.7,Card,0
+C02650,67,955.85,Two year,Yes,43.8,Debit order,0
+C02651,55,779.49,Month-to-month,No,35.5,E-wallet,1
+C02652,66,671.28,One year,No,40.6,Debit order,0
+C02653,48,893.42,Month-to-month,No,32.9,E-wallet,0
+C02654,24,756.42,Month-to-month,No,30.0,E-wallet,0
+C02655,3,817.2,One year,Yes,27.1,E-wallet,0
+C02656,20,459.95,Month-to-month,Yes,46.5,Card,1
+C02657,56,427.17,Month-to-month,No,16.8,Card,1
+C02658,43,816.35,Month-to-month,No,43.1,E-wallet,1
+C02659,66,493.74,One year,Yes,30.4,E-wallet,0
+C02660,15,666.2,Month-to-month,Yes,39.3,E-wallet,1
+C02661,7,838.18,Month-to-month,Yes,34.7,Card,1
+C02662,54,572.01,Two year,Yes,45.6,Card,0
+C02663,49,517.45,Month-to-month,No,61.4,E-wallet,0
+C02664,6,433.91,One year,Yes,14.9,Card,1
+C02665,66,542.6,Month-to-month,No,42.8,Debit order,0
+C02666,40,738.1,Month-to-month,Yes,42.4,E-wallet,0
+C02667,28,567.55,One year,Yes,21.3,Card,1
+C02668,40,657.46,One year,Yes,54.1,E-wallet,0
+C02669,32,748.43,Two year,No,31.0,E-wallet,0
+C02670,68,708.98,Month-to-month,No,23.7,E-wallet,0
+C02671,25,934.63,One year,No,25.6,E-wallet,0
+C02672,1,650.21,Month-to-month,No,34.9,Card,1
+C02673,67,391.53,Two year,Yes,44.0,Card,0
+C02674,50,542.84,Month-to-month,No,18.6,Debit order,0
+C02675,52,624.52,Month-to-month,No,36.6,Card,0
+C02676,16,634.51,Month-to-month,No,38.4,Card,1
+C02677,71,438.87,Month-to-month,No,44.3,E-wallet,1
+C02678,72,541.39,Month-to-month,No,47.9,Card,0
+C02679,50,458.47,Month-to-month,Yes,34.5,Debit order,0
+C02680,23,613.71,Month-to-month,Yes,35.7,Debit order,0
+C02681,32,533.32,Month-to-month,No,35.7,E-wallet,1
+C02682,71,652.45,Two year,No,25.6,E-wallet,0
+C02683,13,928.06,Month-to-month,No,33.6,Debit order,1
+C02684,11,588.82,One year,No,42.9,Card,0
+C02685,50,927.43,Month-to-month,Yes,34.7,E-wallet,0
+C02686,59,618.62,Month-to-month,Yes,37.2,E-wallet,1
+C02687,34,358.94,One year,Yes,42.0,E-wallet,0
+C02688,57,413.99,Month-to-month,No,27.4,Card,0
+C02689,59,995.56,Month-to-month,No,32.6,Card,1
+C02690,37,895.24,Month-to-month,Yes,35.8,E-wallet,0
+C02691,44,465.51,Two year,Yes,19.9,Debit order,0
+C02692,51,704.12,Two year,Yes,44.3,Debit order,0
+C02693,46,416.73,One year,No,21.5,E-wallet,0
+C02694,36,762.52,Month-to-month,No,42.4,Card,1
+C02695,39,1006.95,One year,No,22.7,Card,0
+C02696,39,818.77,Two year,No,38.5,Card,0
+C02697,47,587.19,One year,Yes,61.6,Debit order,0
+C02698,69,553.89,One year,No,46.4,E-wallet,0
+C02699,19,779.48,One year,Yes,37.5,Debit order,0
+C02700,8,712.02,Two year,No,56.7,E-wallet,1
+C02701,53,718.28,One year,No,16.1,Debit order,0
+C02702,26,421.32,One year,No,21.3,E-wallet,0
+C02703,29,460.74,Month-to-month,Yes,57.0,Debit order,0
+C02704,53,534.57,Month-to-month,No,24.8,E-wallet,0
+C02705,16,588.25,Two year,No,46.2,Card,0
+C02706,65,1028.74,Month-to-month,No,44.5,Debit order,0
+C02707,67,742.1,Two year,No,28.5,Card,0
+C02708,54,843.48,One year,Yes,55.7,Debit order,0
+C02709,62,867.26,Month-to-month,No,38.6,Card,0
+C02710,69,669.23,Month-to-month,No,27.5,Debit order,0
+C02711,16,589.21,One year,Yes,55.3,Card,1
+C02712,56,188.91,One year,No,67.4,Card,0
+C02713,56,413.89,One year,No,22.7,Debit order,0
+C02714,7,868.76,Month-to-month,No,30.1,E-wallet,1
+C02715,12,771.04,Two year,No,17.3,E-wallet,0
+C02716,66,718.1,One year,No,35.3,Card,1
+C02717,72,504.47,Two year,Yes,35.8,Card,0
+C02718,9,844.19,Month-to-month,No,35.6,E-wallet,1
+C02719,13,370.7,Month-to-month,No,24.1,Debit order,0
+C02720,5,940.8,Month-to-month,No,60.7,E-wallet,1
+C02721,37,731.21,Two year,Yes,44.0,E-wallet,0
+C02722,43,640.24,Month-to-month,Yes,24.1,E-wallet,1
+C02723,58,826.96,One year,No,34.8,Card,0
+C02724,59,325.96,Month-to-month,No,17.9,Debit order,0
+C02725,22,818.76,Month-to-month,No,44.9,Debit order,0
+C02726,63,667.42,Month-to-month,No,47.8,Debit order,0
+C02727,39,643.24,One year,No,25.4,Debit order,0
+C02728,59,795.83,Two year,Yes,18.2,E-wallet,0
+C02729,19,333.42,One year,Yes,2.3,Card,0
+C02730,21,859.54,Two year,No,44.6,E-wallet,0
+C02731,41,767.61,Month-to-month,No,39.9,Card,0
+C02732,21,725.12,Month-to-month,No,45.5,Debit order,1
+C02733,22,807.39,Month-to-month,No,31.4,Debit order,1
+C02734,23,346.92,Two year,Yes,44.6,E-wallet,0
+C02735,26,777.75,Month-to-month,No,24.7,Debit order,0
+C02736,7,870.82,Month-to-month,Yes,33.7,Card,0
+C02737,5,643.03,Month-to-month,No,47.5,Debit order,0
+C02738,23,470.93,Two year,Yes,24.3,E-wallet,0
+C02739,54,512.44,One year,Yes,39.8,Card,0
+C02740,45,558.81,Month-to-month,No,34.9,E-wallet,1
+C02741,33,894.62,Month-to-month,No,52.7,Card,1
+C02742,11,856.42,Month-to-month,No,13.6,Card,1
+C02743,58,794.29,Two year,Yes,49.2,E-wallet,0
+C02744,3,614.54,Month-to-month,Yes,40.7,E-wallet,0
+C02745,35,876.15,Month-to-month,No,52.8,E-wallet,1
+C02746,28,503.52,One year,No,24.7,E-wallet,0
+C02747,66,602.87,Two year,No,25.3,Debit order,0
+C02748,30,714.09,One year,No,29.7,E-wallet,0
+C02749,47,882.9,One year,No,27.1,E-wallet,1
+C02750,49,849.56,Month-to-month,Yes,29.1,Card,1
+C02751,54,382.64,Two year,No,38.9,Debit order,0
+C02752,15,747.48,One year,Yes,35.9,Card,0
+C02753,23,625.5,Month-to-month,No,64.1,Card,1
+C02754,37,605.66,One year,No,37.9,Debit order,1
+C02755,15,387.0,Month-to-month,No,13.7,Card,0
+C02756,30,657.77,Month-to-month,No,42.9,E-wallet,1
+C02757,24,803.17,One year,Yes,32.2,Card,0
+C02758,60,611.07,Month-to-month,No,36.7,Card,0
+C02759,33,778.97,Two year,No,50.3,Card,0
+C02760,19,882.28,Month-to-month,No,32.4,Card,0
+C02761,4,429.55,Month-to-month,No,9.2,Debit order,1
+C02762,57,935.11,Two year,No,14.8,Debit order,1
+C02763,57,482.13,Month-to-month,Yes,45.8,E-wallet,0
+C02764,23,477.41,Month-to-month,No,32.3,E-wallet,1
+C02765,23,604.15,One year,No,32.3,Card,0
+C02766,32,963.18,Two year,No,51.6,Debit order,0
+C02767,13,828.83,Month-to-month,No,12.6,E-wallet,0
+C02768,61,780.6,Month-to-month,No,47.6,E-wallet,1
+C02769,56,723.53,Month-to-month,Yes,27.4,Debit order,1
+C02770,6,541.88,Month-to-month,No,27.7,Card,1
+C02771,45,723.63,Month-to-month,No,20.5,Card,0
+C02772,53,539.89,One year,No,36.2,Card,0
+C02773,2,325.46,Month-to-month,No,46.6,Debit order,0
+C02774,2,954.79,Month-to-month,Yes,37.7,Card,1
+C02775,38,475.23,Month-to-month,No,26.2,Card,0
+C02776,1,441.06,One year,No,51.4,E-wallet,0
+C02777,19,606.58,Month-to-month,No,35.8,Debit order,0
+C02778,27,756.36,Month-to-month,No,17.0,Debit order,0
+C02779,53,683.0,Two year,Yes,38.1,Card,0
+C02780,28,693.1,Two year,No,44.9,Card,0
+C02781,62,864.0,Month-to-month,Yes,44.3,E-wallet,0
+C02782,40,845.27,Month-to-month,Yes,15.6,Debit order,1
+C02783,50,594.67,Month-to-month,No,22.0,E-wallet,0
+C02784,72,553.16,Month-to-month,Yes,25.5,E-wallet,0
+C02785,50,800.57,Month-to-month,No,39.5,Debit order,0
+C02786,25,612.6,Two year,No,46.3,Card,1
+C02787,37,754.22,One year,No,37.0,E-wallet,0
+C02788,40,619.44,Two year,No,41.9,Debit order,0
+C02789,43,567.87,Month-to-month,No,20.8,Card,0
+C02790,13,930.87,One year,Yes,34.8,Debit order,0
+C02791,70,864.57,Month-to-month,Yes,32.6,Debit order,1
+C02792,3,604.48,One year,No,38.4,Card,1
+C02793,22,431.41,Two year,Yes,29.0,Card,0
+C02794,8,463.59,Month-to-month,No,33.7,Card,0
+C02795,53,318.03,Month-to-month,No,28.0,E-wallet,0
+C02796,29,257.44,Month-to-month,No,39.3,Card,1
+C02797,26,379.93,Month-to-month,Yes,15.0,Card,0
+C02798,60,745.15,Two year,Yes,18.0,Debit order,0
+C02799,19,613.29,Month-to-month,No,26.9,Card,1
+C02800,38,668.39,Month-to-month,Yes,32.1,Card,0
+C02801,26,703.91,Month-to-month,Yes,26.4,E-wallet,0
+C02802,19,618.56,Month-to-month,Yes,30.5,Debit order,0
+C02803,65,843.3,One year,Yes,34.2,Debit order,0
+C02804,45,680.68,Month-to-month,Yes,39.6,Card,1
+C02805,20,260.57,One year,Yes,3.8,E-wallet,0
+C02806,38,822.41,Two year,No,49.6,Card,0
+C02807,59,907.34,One year,No,24.3,Debit order,0
+C02808,71,1034.8,Month-to-month,No,36.7,E-wallet,0
+C02809,34,431.97,One year,Yes,28.4,Debit order,1
+C02810,67,423.4,One year,No,43.8,E-wallet,0
+C02811,60,682.04,Two year,Yes,40.8,Debit order,0
+C02812,70,700.8,Two year,Yes,25.3,Debit order,0
+C02813,57,485.86,Month-to-month,Yes,33.8,Card,1
+C02814,53,821.34,One year,Yes,54.0,E-wallet,0
+C02815,33,701.29,One year,No,28.8,E-wallet,1
+C02816,32,619.72,Month-to-month,Yes,27.0,E-wallet,1
+C02817,9,624.27,One year,No,27.5,Card,0
+C02818,65,643.09,Month-to-month,No,35.0,Debit order,0
+C02819,17,527.47,Two year,Yes,31.7,Debit order,0
+C02820,22,559.35,Month-to-month,No,45.4,Card,1
+C02821,33,479.98,Two year,No,19.3,Debit order,0
+C02822,26,703.24,Month-to-month,No,24.1,Debit order,0
+C02823,6,533.54,One year,No,32.6,Card,1
+C02824,33,623.2,Month-to-month,Yes,39.9,Debit order,1
+C02825,63,505.57,Month-to-month,No,36.5,Card,0
+C02826,46,763.41,Month-to-month,No,47.3,E-wallet,0
+C02827,8,489.32,Two year,No,25.7,E-wallet,1
+C02828,43,715.69,Two year,No,28.8,Debit order,0
+C02829,71,699.54,Month-to-month,No,52.3,E-wallet,1
+C02830,20,693.16,One year,No,34.8,Card,0
+C02831,64,625.06,One year,No,42.7,E-wallet,0
+C02832,16,799.41,One year,Yes,39.2,E-wallet,0
+C02833,50,647.99,One year,Yes,33.8,E-wallet,0
+C02834,38,774.68,Month-to-month,No,55.7,Debit order,1
+C02835,14,201.97,One year,No,48.0,Card,0
+C02836,5,611.88,One year,No,21.5,Card,0
+C02837,43,520.54,Month-to-month,No,49.6,Debit order,1
+C02838,39,581.05,Month-to-month,No,6.3,Card,1
+C02839,68,458.66,Month-to-month,Yes,42.0,Card,1
+C02840,44,832.61,Month-to-month,Yes,40.1,Debit order,0
+C02841,33,491.19,Month-to-month,Yes,25.0,E-wallet,0
+C02842,35,615.81,One year,No,30.8,E-wallet,0
+C02843,2,704.58,One year,Yes,41.1,E-wallet,0
+C02844,2,367.78,Month-to-month,Yes,45.3,Debit order,0
+C02845,47,296.13,Two year,Yes,39.4,E-wallet,0
+C02846,23,271.67,One year,No,41.6,E-wallet,0
+C02847,72,922.97,Two year,Yes,28.1,E-wallet,0
+C02848,63,923.27,Month-to-month,No,19.1,Card,1
+C02849,65,959.54,One year,No,37.7,E-wallet,0
+C02850,68,463.44,Month-to-month,No,41.7,Debit order,0
+C02851,31,710.62,One year,No,22.1,E-wallet,0
+C02852,7,612.93,Two year,No,22.8,Debit order,0
+C02853,9,1044.96,One year,Yes,27.9,Card,1
+C02854,13,801.29,One year,Yes,43.8,E-wallet,0
+C02855,62,810.12,Month-to-month,Yes,43.0,Card,0
+C02856,8,881.98,Two year,No,36.0,E-wallet,1
+C02857,20,416.22,Month-to-month,No,21.2,Debit order,0
+C02858,29,674.43,Two year,Yes,45.2,Card,0
+C02859,58,688.25,Two year,Yes,29.9,E-wallet,0
+C02860,30,483.45,One year,Yes,33.6,Debit order,0
+C02861,24,652.75,Month-to-month,No,35.0,Card,1
+C02862,26,744.48,One year,No,30.3,Debit order,0
+C02863,63,846.83,One year,Yes,26.8,Card,0
+C02864,25,559.41,One year,No,31.2,Card,0
+C02865,70,695.47,One year,No,33.9,Card,0
+C02866,7,797.71,Two year,No,12.7,Debit order,1
+C02867,67,611.25,Month-to-month,Yes,42.1,E-wallet,0
+C02868,1,352.71,Month-to-month,No,33.3,Debit order,1
+C02869,49,430.19,One year,No,36.5,Card,0
+C02870,62,510.17,One year,Yes,37.5,Card,0
+C02871,16,578.97,Month-to-month,No,17.1,Debit order,1
+C02872,22,897.89,One year,Yes,15.0,Debit order,0
+C02873,46,398.3,Month-to-month,No,32.2,E-wallet,0
+C02874,6,971.84,Month-to-month,No,20.9,Card,0
+C02875,66,656.15,Month-to-month,Yes,27.1,E-wallet,0
+C02876,12,747.04,Month-to-month,No,41.7,E-wallet,0
+C02877,66,948.09,Month-to-month,No,47.5,Debit order,0
+C02878,4,625.19,One year,Yes,40.2,Card,0
+C02879,66,487.66,Month-to-month,No,25.6,E-wallet,0
+C02880,8,634.36,Two year,Yes,39.9,Debit order,0
+C02881,56,704.47,Month-to-month,No,14.5,Card,0
+C02882,25,613.42,One year,No,42.7,Debit order,1
+C02883,27,746.14,One year,Yes,14.2,E-wallet,0
+C02884,11,604.33,Month-to-month,No,18.9,Debit order,1
+C02885,6,588.79,Month-to-month,No,37.7,Card,0
+C02886,35,806.46,Month-to-month,Yes,12.1,Debit order,1
+C02887,10,830.21,Month-to-month,Yes,28.4,Debit order,1
+C02888,14,1105.34,One year,No,22.7,Card,1
+C02889,62,289.29,One year,No,25.4,E-wallet,0
+C02890,43,409.22,Two year,Yes,31.3,Card,0
+C02891,58,652.56,Month-to-month,Yes,23.8,Card,0
+C02892,43,723.69,Two year,No,42.7,E-wallet,1
+C02893,5,449.78,Month-to-month,Yes,44.9,Debit order,0
+C02894,39,952.35,Two year,Yes,35.1,Card,0
+C02895,53,675.2,One year,Yes,19.1,Debit order,0
+C02896,15,965.19,One year,Yes,41.9,E-wallet,1
+C02897,19,429.14,Two year,Yes,40.7,Debit order,0
+C02898,40,693.67,Two year,Yes,44.3,Debit order,0
+C02899,27,314.5,Month-to-month,Yes,57.6,E-wallet,1
+C02900,20,564.93,Two year,No,31.0,Card,0
+C02901,20,534.04,Two year,Yes,34.8,Debit order,0
+C02902,28,370.35,Month-to-month,Yes,13.7,Card,0
+C02903,47,555.0,Two year,No,34.0,Debit order,1
+C02904,13,600.74,One year,Yes,34.3,E-wallet,0
+C02905,19,722.1,Month-to-month,No,31.2,Debit order,1
+C02906,54,351.73,One year,Yes,19.4,E-wallet,0
+C02907,44,876.71,Month-to-month,No,41.8,E-wallet,1
+C02908,38,895.4,Month-to-month,No,44.7,Debit order,1
+C02909,35,657.86,Month-to-month,Yes,21.6,E-wallet,0
+C02910,52,634.98,One year,No,38.5,Card,1
+C02911,57,680.52,Month-to-month,Yes,36.4,Debit order,0
+C02912,12,326.74,One year,No,78.2,Card,0
+C02913,38,633.0,One year,Yes,43.8,Card,1
+C02914,33,758.41,Month-to-month,No,51.7,Debit order,0
+C02915,18,590.52,One year,Yes,19.0,E-wallet,0
+C02916,5,548.88,Month-to-month,No,31.1,E-wallet,0
+C02917,11,698.77,One year,No,58.9,Card,0
+C02918,20,883.82,One year,Yes,51.0,Card,0
+C02919,4,745.57,Two year,No,39.4,Card,1
+C02920,3,801.46,Month-to-month,Yes,49.0,E-wallet,0
+C02921,47,338.64,Month-to-month,No,45.7,Debit order,0
+C02922,54,996.97,Month-to-month,Yes,53.8,Card,0
+C02923,19,936.08,One year,No,39.1,Card,0
+C02924,59,557.1,Two year,Yes,22.2,Card,0
+C02925,26,706.13,One year,Yes,37.1,Debit order,0
+C02926,18,385.34,One year,No,40.0,E-wallet,0
+C02927,31,859.7,Month-to-month,Yes,43.0,Debit order,1
+C02928,5,827.54,Two year,No,19.3,E-wallet,0
+C02929,18,763.95,One year,No,27.3,Debit order,1
+C02930,62,429.86,One year,Yes,20.2,E-wallet,0
+C02931,4,635.21,One year,Yes,38.8,Debit order,0
+C02932,3,462.96,Month-to-month,No,8.8,Card,1
+C02933,25,414.77,Month-to-month,Yes,41.8,Debit order,0
+C02934,38,745.33,Month-to-month,Yes,25.9,Card,1
+C02935,7,775.22,One year,No,35.8,Debit order,0
+C02936,29,735.54,One year,Yes,43.2,Card,0
+C02937,40,771.43,One year,Yes,29.0,E-wallet,1
+C02938,42,549.36,Month-to-month,Yes,20.5,Debit order,0
+C02939,28,598.69,Month-to-month,Yes,25.1,E-wallet,1
+C02940,60,777.9,One year,Yes,22.0,Card,0
+C02941,43,687.95,One year,Yes,24.3,Card,0
+C02942,44,671.78,Month-to-month,No,18.5,Debit order,1
+C02943,45,637.01,Month-to-month,No,45.4,E-wallet,0
+C02944,53,794.52,Month-to-month,Yes,22.7,Debit order,0
+C02945,38,919.32,Month-to-month,No,34.9,E-wallet,1
+C02946,3,557.45,Month-to-month,Yes,51.9,E-wallet,1
+C02947,67,469.26,Two year,No,58.5,E-wallet,0
+C02948,4,388.74,Two year,Yes,20.8,Debit order,0
+C02949,48,701.55,Two year,No,40.3,E-wallet,1
+C02950,36,539.33,Two year,No,38.7,Card,0
+C02951,42,631.37,One year,Yes,21.1,Card,0
+C02952,8,958.11,Month-to-month,No,38.2,Debit order,1
+C02953,70,547.16,Month-to-month,No,33.1,Debit order,1
+C02954,71,399.01,Month-to-month,No,30.0,Debit order,0
+C02955,16,488.26,Month-to-month,No,24.7,Debit order,1
+C02956,13,440.61,One year,Yes,35.1,Debit order,1
+C02957,54,720.62,Month-to-month,Yes,66.3,Card,0
+C02958,18,704.11,One year,No,61.0,E-wallet,0
+C02959,9,847.1,Month-to-month,Yes,28.2,Card,1
+C02960,58,1008.96,One year,Yes,19.2,E-wallet,1
+C02961,45,907.92,Month-to-month,No,53.3,Card,1
+C02962,65,689.87,Month-to-month,No,55.8,Card,0
+C02963,14,1046.08,Two year,No,29.8,Card,0
+C02964,19,332.42,One year,Yes,26.7,E-wallet,0
+C02965,46,414.33,Two year,No,30.5,Debit order,0
+C02966,47,586.68,One year,No,27.3,Debit order,1
+C02967,33,728.79,One year,Yes,55.6,Card,1
+C02968,54,659.01,Month-to-month,Yes,59.8,Card,0
+C02969,47,455.08,Two year,No,17.0,Card,0
+C02970,55,1004.81,Month-to-month,No,29.9,Debit order,0
+C02971,29,454.84,One year,Yes,46.2,E-wallet,0
+C02972,21,494.12,One year,No,36.6,E-wallet,1
+C02973,65,652.23,Two year,Yes,50.5,Card,0
+C02974,56,819.72,Two year,No,35.2,Card,0
+C02975,51,468.36,Two year,No,57.8,Card,0
+C02976,41,597.22,Month-to-month,Yes,33.5,Debit order,0
+C02977,33,700.98,Two year,No,35.9,Debit order,0
+C02978,2,392.4,Two year,No,65.5,E-wallet,0
+C02979,52,511.92,Month-to-month,Yes,32.3,E-wallet,0
+C02980,64,647.64,Two year,No,38.3,E-wallet,0
+C02981,25,492.52,Month-to-month,No,40.0,Card,1
+C02982,32,744.28,Month-to-month,No,31.2,Card,0
+C02983,36,669.19,Two year,No,69.5,E-wallet,0
+C02984,63,659.39,Month-to-month,No,32.5,E-wallet,0
+C02985,11,677.84,One year,No,62.7,Card,0
+C02986,28,1025.1,Month-to-month,No,29.7,Card,0
+C02987,41,783.02,Month-to-month,No,50.9,Debit order,1
+C02988,41,926.17,One year,No,54.8,Card,0
+C02989,9,477.3,Two year,No,49.9,Card,0
+C02990,48,1059.73,Month-to-month,No,16.8,Card,0
+C02991,68,396.16,One year,No,32.2,E-wallet,0
+C02992,4,490.23,Two year,No,59.0,E-wallet,0
+C02993,38,599.1,One year,No,49.2,Card,1
+C02994,34,346.3,One year,Yes,42.6,Debit order,0
+C02995,54,700.89,Month-to-month,No,40.4,E-wallet,0
+C02996,31,920.03,One year,Yes,37.3,Debit order,0
+C02997,62,633.85,One year,Yes,32.0,Debit order,0
+C02998,21,777.28,One year,No,30.3,Card,0
+C02999,12,540.98,Month-to-month,No,18.5,E-wallet,0

@@ -1,0 +1,1 @@
+CREATE TABLE customer_churn (customer_id TEXT PRIMARY KEY, tenure_months INTEGER, monthly_charge REAL, contract_type TEXT, support_plan TEXT, monthly_usage_hours REAL, payment_method TEXT, churned INTEGER);
